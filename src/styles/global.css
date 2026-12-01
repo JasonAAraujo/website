@@ -1,0 +1,153 @@
+/* =====================================================================
+   IEA Montevideo — site styles
+   This one file controls how EVERY page looks.
+   Change a value here and it changes everywhere.
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. Design "tokens": the Institute's colours, fonts and sizes,
+      each given a name. The rest of the file uses the names,
+      never the raw values, so each value lives in exactly one place.
+   --------------------------------------------------------------------- */
+:root {
+  /* Colours */
+  --color-background: #FFFFFF;   /* page background: white */
+  --color-ink:        #111111;   /* main text: near-black */
+  --color-body:       #2E2E2B;   /* longer paragraphs: very dark grey */
+  --color-muted:      #6B6B66;   /* small labels and secondary text */
+  --color-rule:       #E4E4E0;   /* thin dividing lines */
+  --color-panel:      #F4F4F0;   /* pale grey panels */
+  --color-link-hover: #555555;   /* links when the mouse is over them */
+
+  /* Fonts */
+  --font-display: 'Inter Tight', Inter, system-ui, sans-serif; /* headings */
+  --font-text:    Inter, system-ui, sans-serif;                /* everything else */
+  --font-serif:   'Source Serif 4', Georgia, serif;            /* italic accents */
+
+  /* Layout */
+  --page-width:  1360px;   /* the content never gets wider than this */
+  --page-gutter: 40px;     /* space between content and screen edge */
+}
+
+/* On phones, use a narrower gutter so text has room. */
+@media (max-width: 700px) {
+  :root { --page-gutter: 16px; }
+}
+
+/* ---------------------------------------------------------------------
+   2. Basics: the whole page
+   --------------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+a { color: var(--color-ink); }
+a:hover { color: var(--color-link-hover); }
+
+/* A centred column used by every section. */
+.container {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding-left: var(--page-gutter);
+  padding-right: var(--page-gutter);
+}
+
+/* ---------------------------------------------------------------------
+   3. Announcement bar (black strip at the very top)
+   --------------------------------------------------------------------- */
+.announcement {
+  display: block;
+  background: var(--color-ink);
+  color: var(--color-background);
+  text-decoration: none;
+  text-align: center;
+  padding: 12px var(--page-gutter);
+  font-size: 14px;
+}
+.announcement:hover { color: var(--color-background); }
+.announcement span { text-decoration: underline; }
+
+/* ---------------------------------------------------------------------
+   4. Header: Institute name, cities, menu
+   --------------------------------------------------------------------- */
+.site-header { border-bottom: 1px solid var(--color-rule); }
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+.brand { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; }
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+.brand-cities { font-size: 14px; color: var(--color-muted); }
+.main-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-size: 15px; }
+.main-nav a { text-decoration: none; }
+
+/* ---------------------------------------------------------------------
+   5. Text styles
+   --------------------------------------------------------------------- */
+/* The big opening statement. It shrinks smoothly on smaller screens. */
+.hero-title {
+  margin: 0;
+  max-width: 1100px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(36px, 5vw, 68px);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+/* Small lowercase labels above sections, e.g. "qué hacemos". */
+.section-label {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+/* Section headings. */
+.section-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+/* Longer reading text. */
+.prose { display: flex; flex-direction: column; gap: 18px; font-size: 18px; color: var(--color-body); }
+.prose p { margin: 0; }
+.prose a { font-size: 16px; font-weight: 500; }
+
+/* ---------------------------------------------------------------------
+   6. Page sections
+   --------------------------------------------------------------------- */
+.hero { padding-top: 72px; padding-bottom: 40px; }
+
+/* Two columns side by side on wide screens, stacked on phones. */
+.two-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 48px;
+  padding-top: 56px;
+  padding-bottom: 88px;
+  border-bottom: 1px solid var(--color-rule);
+}
+.stack { display: flex; flex-direction: column; gap: 14px; }

@@ -56,6 +56,58 @@ the **Actions** tab of the repository.
 
 ---
 
+## Stage 2 — The look
+
+**Content and appearance are kept apart.** The page file
+(`src/pages/index.astro`) says *what* each piece is. The style file
+(`src/styles/global.css`) says *how it looks*. The page only points to the
+style file, with one line at the top:
+
+```
+import '../styles/global.css';
+```
+
+**CSS** is the language of the style file. A rule has two parts: *which
+things* it applies to, then *what they look like*, between curly braces:
+
+```
+.section-label {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+```
+
+Read it as: "everything labelled `section-label` is 14 pixels tall and
+uses the muted colour". In the page, a piece of text gets that label with
+`class="section-label"`.
+
+**Design tokens: one value, one place.** At the top of the style file, each
+of the Institute's colours, fonts and sizes is given a *name*:
+
+```
+--color-ink: #111111;   /* main text: near-black */
+```
+
+The rest of the file only ever uses the name, `var(--color-ink)`, never
+`#111111` itself. Change the value once at the top and every heading, link
+and line that uses it changes on every page.
+
+**Colours as codes.** `#111111` is a colour written as a code: the six
+characters are three pairs giving the amount of red, green and blue, from
+`00` (none) to `FF` (full). `#FFFFFF` is white, `#000000` is black, and
+`#111111` is a black softened very slightly, which is easier on the eyes.
+
+**Screens of every size.** Some rules only apply on narrow screens:
+
+```
+@media (max-width: 700px) { ... }
+```
+
+means "on screens up to 700 pixels wide, do this instead". That is how the
+same page reflows for phones without a separate phone version.
+
+---
+
 ## Glossary
 
 - **Repository (repo):** the project folder on GitHub, with its full history.
@@ -66,3 +118,10 @@ the **Actions** tab of the repository.
 - **GitHub Pages:** GitHub's free service that publishes a repository as a website.
 - **Workflow / GitHub Actions:** a robot on GitHub that runs a list of steps
   automatically, for example "every time something changes, rebuild the site".
+- **CSS:** the language that describes how a page looks (fonts, colours, spacing).
+- **Class:** a label given to a piece of a page, e.g. `class="section-label"`,
+  so a style rule can find it.
+- **Design token:** a named value (a colour, a font, a size) defined once and
+  reused everywhere.
+- **Hex colour code:** a colour written as `#` plus six characters, e.g. `#111111`.
+- **Responsive design:** one page that adapts its layout to any screen size.
