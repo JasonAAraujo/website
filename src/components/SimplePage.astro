@@ -1,0 +1,26 @@
+---
+// A simple page: label, title, then the text of its Markdown file.
+import { render, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import EventList from './EventList.astro';
+import { routes, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; entry: CollectionEntry<'pages'> }
+const { lang, entry } = Astro.props;
+const { Content } = await render(entry);
+const other: Lang = lang === 'es' ? 'en' : 'es';
+const { key, label, title, description } = entry.data;
+---
+<Base lang={lang} title={title} description={description} alternate={routes[key][other]} current={key}>
+  <section class="container page-head">
+    {label && <p class="section-label">{label}</p>}
+    <h1 class="page-title">{title}</h1>
+  </section>
+  <section class="container page-body">
+    <div class="prose"><Content /></div>
+  </section>
+  {key === 'events' && (
+    <section class="container section-block">
+      <EventList lang={lang} />
+    </section>
+  )}
+</Base>

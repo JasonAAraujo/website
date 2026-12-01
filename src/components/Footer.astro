@@ -1,0 +1,42 @@
+---
+import LangSwitch from './LangSwitch.astro';
+import { ui, routes, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+interface Props { lang: Lang; alternate: string }
+const { lang, alternate } = Astro.props;
+const t = ui[lang];
+const l = t.footerLinks;
+---
+<footer class="site-footer">
+  <div class="container footer-columns">
+    <div class="footer-column">
+      <span class="brand-name">{t.siteName}</span>
+      <span class="footer-text">{t.fullName}</span>
+      <span class="footer-text">{t.cities}</span>
+    </div>
+    <div class="footer-column">
+      <span class="footer-heading">{t.footerResearch}</span>
+      <a href={url(routes.research[lang])}>{l.program}</a>
+      <a href={url(routes.research[lang]) + '#ejes'}>{l.sections}</a>
+      <a href={url(routes.journal[lang])}>{l.journal}</a>
+      <a href={url(routes.events[lang])}>{l.events}</a>
+    </div>
+    <div class="footer-column">
+      <span class="footer-heading">{t.footerInstitute}</span>
+      <a href={url(routes.about[lang])}>{l.about}</a>
+      <a href={url(routes.people[lang])}>{l.people}</a>
+      <a href={url(routes.council[lang])}>{l.council}</a>
+      <a href={url(routes.support[lang])}>{l.support}</a>
+      <a href={url(routes.contact[lang])}>{l.contact}</a>
+    </div>
+    <div class="footer-column">
+      <span class="footer-heading">{t.footerContact}</span>
+      <a href="mailto:info@ieamontevideo.org">info@ieamontevideo.org</a>
+      <a href="https://x.com/ieamontevideo">X · @ieamontevideo</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>{t.copyright}</span>
+    <LangSwitch lang={lang} alternate={alternate} />
+  </div>
+</footer>

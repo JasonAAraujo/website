@@ -1,0 +1,13 @@
+---
+// "ES · EN": the current language in bold, the other one links to
+// the same page in that language.
+import type { Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+interface Props { lang: Lang; alternate: string }
+const { lang, alternate } = Astro.props;
+---
+<span class="lang-switch">
+  {lang === 'es'
+    ? <><span class="lang-current" aria-current="true">ES</span> · <a href={url(alternate)} hreflang="en" lang="en" aria-label="English">EN</a></>
+    : <><a href={url(alternate)} hreflang="es" lang="es" aria-label="Español">ES</a> · <span class="lang-current" aria-current="true">EN</span></>}
+</span>

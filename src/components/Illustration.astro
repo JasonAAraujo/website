@@ -1,0 +1,13 @@
+---
+// Draws one of the illustrations from the design, with its description
+// for screen readers in the page's language.
+import hero from '../assets/illustrations/hero-arches.svg?raw';
+import program from '../assets/illustrations/program-punchcard.svg?raw';
+import journal from '../assets/illustrations/revista-contours.svg?raw';
+import { illustrationLabels, type Lang } from '../i18n/ui';
+interface Props { name: 'hero' | 'program' | 'journal'; lang: Lang }
+const { name, lang } = Astro.props;
+const svg = { hero, program, journal }[name]
+  .replace(/aria-label="[^"]*"/, `aria-label="${illustrationLabels[name][lang]}"`);
+---
+<Fragment set:html={svg} />

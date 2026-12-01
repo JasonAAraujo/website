@@ -1,0 +1,26 @@
+---
+// The research program page, with the list of its five sections.
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ProgramSections from './ProgramSections.astro';
+import { ui, routes, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'es' ? 'en' : 'es';
+const entry = (await getCollection('pages', (e) => e.id.startsWith(lang + '/') && e.data.key === 'research'))[0];
+const { Content } = await render(entry);
+---
+<Base lang={lang} title={entry.data.title} description={entry.data.description} alternate={routes.research[other]} current="research">
+  <section class="container page-head">
+    {entry.data.label && <p class="section-label">{entry.data.label}</p>}
+    <h1 class="serif-title">{entry.data.title}</h1>
+  </section>
+  <section class="container page-body">
+    <div class="prose"><Content /></div>
+  </section>
+  <section class="container section-block" id="ejes">
+    <p class="section-label">{t.sectionsTitle}</p>
+    <ProgramSections lang={lang} />
+  </section>
+</Base>

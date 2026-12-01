@@ -108,6 +108,63 @@ same page reflows for phones without a separate phone version.
 
 ---
 
+## Stage 3 — Pages and two languages
+
+**Write once, use everywhere: templates.** Every page shares the same
+announcement bar, header and footer. Instead of copying them into thirty
+pages, they live in one *template*, `src/layouts/Base.astro`. Each page
+fills in only its middle part. The template marks that spot with `<slot />`,
+like a picture frame with an empty space for the picture.
+
+**Page text is written in Markdown.** Markdown is plain text with a few
+simple signs. Every page's words are in a file under `src/content/`:
+
+| You type | You get |
+|---|---|
+| A blank line between two blocks of text | two separate paragraphs |
+| `[info@ieamontevideo.org](mailto:info@ieamontevideo.org)` | a link: the words in `[ ]`, the address in `( )` |
+| `**important**` | **bold** |
+| `*Revista IdEA*` | *italics* |
+| `> Pendiente: ...` | a dashed box marking text still to be written |
+
+**The top of each file: details between `---` lines.** For example:
+
+```
+---
+key: about
+label: acerca
+title: Acerca del Instituto
+description: One sentence shown in search engine results.
+---
+```
+
+This block is called *frontmatter*. `title` and `label` appear on the page.
+`key` pairs the Spanish file with its English twin, so the ES · EN switch
+knows where to go. **Keep the `---` lines and the word before each colon
+exactly as they are**; change only what comes after the colon. If a value
+contains a colon itself, put it in "double quotes".
+
+**Two languages: two folders.** Spanish texts live in `es/` folders and
+English texts in `en/` folders. Spanish pages are at the main address
+(`/acerca/`); English ones start with `/en/` (`/en/about/`).
+
+**Where things live:**
+
+| To change... | Edit... |
+|---|---|
+| the text of a page | `src/content/pages/es/` or `.../en/` |
+| a program section | `src/content/program/es/` or `.../en/` |
+| an event | `src/content/events/` (one file per event, both languages inside) |
+| menu words, buttons, homepage text | `src/i18n/ui.ts` |
+| page addresses | the `routes` list at the top of `src/i18n/ui.ts` |
+| colours, fonts, spacing | `src/styles/global.css` |
+
+**Pending text.** Wherever real content is still missing, there is either a
+dashed "Pendiente" box or text in [square brackets], shown in grey. None of
+these should remain when the site moves to ieamontevideo.org (Stage 5).
+
+---
+
 ## Glossary
 
 - **Repository (repo):** the project folder on GitHub, with its full history.
@@ -125,3 +182,8 @@ same page reflows for phones without a separate phone version.
   reused everywhere.
 - **Hex colour code:** a colour written as `#` plus six characters, e.g. `#111111`.
 - **Responsive design:** one page that adapts its layout to any screen size.
+- **Template (layout):** a shared frame (header, footer) that every page uses.
+- **Markdown:** plain text with a few signs for links, bold and italics; easy to read even unformatted.
+- **Frontmatter:** the details block between `---` lines at the top of a Markdown file.
+- **Collection:** a folder of similar content files (pages, program sections, events).
+- **URL / address:** where a page lives on the internet, e.g. `/en/about/`.

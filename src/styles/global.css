@@ -151,3 +151,137 @@ a:hover { color: var(--color-link-hover); }
   border-bottom: 1px solid var(--color-rule);
 }
 .stack { display: flex; flex-direction: column; gap: 14px; }
+
+/* ---------------------------------------------------------------------
+   7. More text styles
+   --------------------------------------------------------------------- */
+.muted { color: var(--color-muted); }
+
+/* Big italic serif titles, e.g. "Inteligencia artificial y cultura". */
+.serif-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(36px, 4.5vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+/* Links that stand on their own line, e.g. "Leer el programa". */
+.strong-link { font-size: 15px; font-weight: 500; }
+
+/* Text still to be written. In Markdown files, a line starting with ">"
+   becomes one of these dashed boxes, so missing text is easy to spot. */
+.prose blockquote {
+  margin: 0;
+  padding: 14px 18px;
+  border: 1px dashed var(--color-muted);
+  color: var(--color-muted);
+  font-size: 15px;
+}
+.prose blockquote p { margin: 0; }
+.is-pending { color: var(--color-muted); }
+
+/* ---------------------------------------------------------------------
+   8. More page sections
+   --------------------------------------------------------------------- */
+.no-rule { border-bottom: none; padding-top: 88px; }
+.rule-top { border-top: 1px solid var(--color-rule); }
+.section-block { display: flex; flex-direction: column; gap: 32px; padding-top: 88px; padding-bottom: 88px; }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; }
+
+/* Opening illustration, wide format. */
+.hero { display: flex; flex-direction: column; gap: 40px; }
+.hero-figure { margin: 0; }
+.hero-image { aspect-ratio: 21 / 9; overflow: hidden; background: var(--color-panel); }
+.hero-image svg, .card-image svg { display: block; width: 100%; height: 100%; }
+
+/* The animated drawing in the opening illustration. */
+.ia-c, .ia-f, .ia-a, .ia-d {
+  stroke-dasharray: 1; stroke-dashoffset: 1;
+  animation-duration: 18s; animation-iteration-count: infinite; animation-timing-function: ease-in-out;
+}
+.ia-c { animation-name: ia-c; } .ia-f { animation-name: ia-f; }
+.ia-a { animation-name: ia-a; } .ia-d { animation-name: ia-d; }
+.ia-t { animation: ia-t 18s infinite; }
+@keyframes ia-c { 0% { stroke-dashoffset: 1; opacity: 1 } 14% { stroke-dashoffset: 0 } 86% { stroke-dashoffset: 0; opacity: 1 } 96%, 100% { stroke-dashoffset: 0; opacity: 0 } }
+@keyframes ia-f { 0%, 12% { stroke-dashoffset: 1; opacity: 1 } 32% { stroke-dashoffset: 0 } 86% { stroke-dashoffset: 0; opacity: 1 } 96%, 100% { stroke-dashoffset: 0; opacity: 0 } }
+@keyframes ia-a { 0%, 28% { stroke-dashoffset: 1; opacity: 1 } 58% { stroke-dashoffset: 0 } 86% { stroke-dashoffset: 0; opacity: 1 } 96%, 100% { stroke-dashoffset: 0; opacity: 0 } }
+@keyframes ia-d { 0%, 56% { stroke-dashoffset: 1; opacity: 1 } 66% { stroke-dashoffset: 0 } 86% { stroke-dashoffset: 0; opacity: 1 } 96%, 100% { stroke-dashoffset: 0; opacity: 0 } }
+@keyframes ia-t { 0%, 8% { opacity: 0 } 14%, 86% { opacity: 1 } 96%, 100% { opacity: 0 } }
+/* People who ask their device for less motion see the finished drawing. */
+@media (prefers-reduced-motion: reduce) {
+  .ia-c, .ia-f, .ia-a, .ia-d, .ia-t { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; opacity: 1; }
+}
+
+/* Image cards ("destacado"). */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 48px 32px; }
+.card { display: flex; flex-direction: column; gap: 14px; text-decoration: none; }
+.card-image { aspect-ratio: 4 / 3; overflow: hidden; }
+.card-image-dark { background: var(--color-ink); }
+.card-image-empty { background: #E9E9E4; display: flex; align-items: center; justify-content: center; color: var(--color-muted); font-size: 14px; }
+.card-label { font-size: 13px; color: var(--color-muted); }
+.card-title { font-family: var(--font-display); font-weight: 500; font-size: 26px; line-height: 1.15; letter-spacing: -0.01em; }
+.card-text { color: var(--color-body); }
+.card-link { font-weight: 500; text-decoration: underline; }
+
+/* Pale grey panel (the research program on the homepage). */
+.panel { background: var(--color-panel); }
+.panel .two-columns { padding-bottom: 88px; }
+.panel-text { margin: 0; max-width: 440px; color: var(--color-body); }
+
+/* The five program sections, each under a black line. */
+.section-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0 32px; }
+.section-list li { padding: 22px 0; border-top: 1px solid var(--color-ink); }
+.section-list a { display: flex; flex-direction: column; gap: 6px; text-decoration: none; }
+.section-list-title { font-family: var(--font-display); font-weight: 500; font-size: 22px; }
+.section-list-summary { color: #4A4A46; font-size: 15px; }
+
+/* Event rows: date, title, place. */
+.event-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; }
+.event-list li {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 8px 32px; padding: 24px 0; border-top: 1px solid var(--color-rule); align-items: baseline;
+}
+.event-list li:first-child { border-top-color: var(--color-ink); }
+.event-list li:last-child { border-bottom: 1px solid var(--color-rule); }
+.event-date { font-size: 15px; color: var(--color-muted); }
+.event-title { font-family: var(--font-display); font-weight: 500; font-size: 24px; line-height: 1.2; }
+.event-place { font-size: 15px; color: #4A4A46; }
+
+/* Revista IdEA articles. */
+.journal-title { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(36px, 4vw, 48px); letter-spacing: -0.01em; }
+.article-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 32px; }
+.article-card { display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid var(--color-ink); text-decoration: none; }
+.article-title { font-family: var(--font-serif); font-size: 26px; line-height: 1.2; }
+
+/* Newsletter band (black). */
+.newsletter { background: var(--color-ink); color: var(--color-background); }
+.newsletter-inner { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 40px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+.stack-tight { display: flex; flex-direction: column; gap: 10px; }
+.newsletter-title { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(28px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em; }
+.newsletter-text { margin: 0; color: #BDBDB7; }
+.button-light { display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; background: var(--color-background); color: var(--color-ink); font-weight: 600; text-decoration: none; }
+.button-light:hover { color: var(--color-ink); background: var(--color-rule); }
+
+/* Inner pages. */
+.page-head { display: flex; flex-direction: column; gap: 14px; padding-top: 72px; padding-bottom: 32px; }
+.page-title { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em; }
+.page-lede { margin: 0; max-width: 720px; font-size: 20px; color: var(--color-body); }
+.page-body { padding-bottom: 72px; display: flex; flex-direction: column; gap: 32px; }
+.page-body .prose { max-width: 760px; }
+
+/* Header: current page and current language. */
+.main-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+.lang-switch { color: var(--color-muted); }
+.lang-switch a { color: var(--color-muted); text-decoration: none; }
+.lang-current { color: var(--color-ink); font-weight: 600; }
+
+/* Footer. */
+.footer-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px; padding-top: 64px; padding-bottom: 48px; }
+.footer-column { display: flex; flex-direction: column; gap: 10px; }
+.footer-column a { text-decoration: none; }
+.footer-heading { font-size: 14px; color: var(--color-muted); }
+.footer-text { color: #4A4A46; }
+.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 20px; padding-bottom: 32px; border-top: 1px solid var(--color-rule); font-size: 14px; color: var(--color-muted); }

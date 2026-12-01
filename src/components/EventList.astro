@@ -1,0 +1,22 @@
+---
+// Events, newest first. "limit" shows only the first few.
+import { getCollection } from 'astro:content';
+import { ui, type Lang } from '../i18n/ui';
+import { formatDate } from '../lib/url';
+interface Props { lang: Lang; limit?: number }
+const { lang, limit } = Astro.props;
+const events = (await getCollection('events'))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, limit);
+---
+{events.length === 0
+  ? <p class="muted">{ui[lang].noEvents}</p>
+  : <ul class="event-list">
+      {events.map((e) => (
+        <li>
+          <span class="event-date">{formatDate(e.data.date, lang)}</span>
+          <span class="event-title">{e.data.title[lang]}</span>
+          <span class="event-place">{e.data.place}</span>
+        </li>
+      ))}
+    </ul>}

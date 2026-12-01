@@ -1,0 +1,150 @@
+// =====================================================================
+// Words used around the site (menus, buttons, labels), in both
+// languages, plus the address of every page in each language.
+// Page TEXT lives in src/content/ as Markdown files, not here.
+// =====================================================================
+
+export type Lang = 'es' | 'en';
+
+// The address of each page in each language. To rename an address,
+// change it here and nowhere else.
+export const routes = {
+  home:     { es: '/',                     en: '/en/' },
+  research: { es: '/investigacion/',       en: '/en/research/' },
+  journal:  { es: '/revista/',             en: '/en/journal/' },
+  events:   { es: '/eventos/',             en: '/en/events/' },
+  news:     { es: '/noticias/',            en: '/en/news/' },
+  about:    { es: '/acerca/',              en: '/en/about/' },
+  people:   { es: '/personas/',            en: '/en/people/' },
+  council:  { es: '/consejo-cientifico/',  en: '/en/scientific-council/' },
+  support:  { es: '/apoyar/',              en: '/en/support/' },
+  contact:  { es: '/contacto/',            en: '/en/contact/' },
+} as const;
+
+export type RouteKey = keyof typeof routes;
+
+// Where each research-program section lives, inside /investigacion/ or /en/research/.
+export const researchBase = { es: '/investigacion/', en: '/en/research/' } as const;
+
+export const ui = {
+  es: {
+    siteName: 'IEA Montevideo',
+    fullName: 'Instituto de Estudios Avanzados de Montevideo',
+    cities: 'Montevideo · Los Ángeles · Toulouse',
+    announcement: 'Programa de investigación 2027-2028:',
+    announcementLink: 'Inteligencia artificial y cultura',
+    navLabel: 'Principal',
+    nav: { research: 'Investigación', journal: 'Revista IdEA', events: 'Eventos', news: 'Noticias', about: 'Acerca' },
+    footerResearch: 'Investigación',
+    footerInstitute: 'Instituto',
+    footerContact: 'Contacto',
+    footerLinks: {
+      program: 'Programa 2027-2028', sections: 'Ejes del programa', journal: 'Revista IdEA', events: 'Archivo de eventos',
+      about: 'Acerca', people: 'Personas', council: 'Consejo Científico', support: 'Apoyar al Instituto', contact: 'Contacto',
+    },
+    copyright: '© 2026 Instituto de Estudios Avanzados de Montevideo',
+    // Homepage
+    heroTitle: 'Una comunidad internacional de investigación para pensar los problemas de nuestro tiempo, entre Montevideo, Los Ángeles y Toulouse.',
+    whatLabel: 'qué hacemos',
+    whatTitle: 'Diálogo interdisciplinario sobre temas contemporáneos fundamentales',
+    whatText1: 'El Instituto de Estudios Avanzados de Montevideo promueve redes de investigación y la internacionalización de la pesquisa, con apertura hacia el ámbito local y atención a los problemas globales que tienen impacto nacional.',
+    whatText2: 'Busca formar una comunidad que favorezca el diálogo y el intercambio a escala multicultural, acompañada por un Consejo Científico que orienta su agenda de investigación y de actividades científicas y artísticas.',
+    whatLink: 'Conocer el Instituto',
+    featuredLabel: 'destacado',
+    featuredProgramLabel: 'Programa 2027-2028',
+    featuredProgramTitle: 'Inteligencia artificial y cultura',
+    featuredProgramText: 'Qué se automatiza, cómo se valida lo que produce una máquina y desde dónde se piensa la inteligencia artificial.',
+    readProgram: 'Leer el programa',
+    featuredJournalTitle: '[Título del número más reciente]',
+    featuredJournalText: '[Una línea sobre el número]',
+    readMore: 'Leer más',
+    nextEvent: 'Próximo evento',
+    recentEvent: 'Evento reciente',
+    eventImage: '[Imagen del evento]',
+    moreInfo: 'Más información',
+    programLabel: 'programa de investigación 2027-2028',
+    eventsLabel: 'eventos próximos y recientes',
+    eventsArchive: 'Archivo de eventos',
+    allArticles: 'Todos los artículos',
+    articleAuthor: '[Autor]',
+    articleTitle: '[Título del artículo]',
+    newsletterTitle: 'Recibí las novedades del Instituto y de la Revista IdEA',
+    newsletterText: 'Programas, convocatorias y eventos, una vez al mes.',
+    newsletterButton: 'Suscribirse por correo',
+    newsletterSubject: 'Suscripción a las novedades',
+    // Other pages
+    sectionLabel: 'eje del programa',
+    sectionsTitle: 'Ejes del programa',
+    backToProgram: '← Programa 2027-2028',
+    noEvents: 'Todavía no hay eventos publicados.',
+    switchTo: 'English',
+    pending: 'Pendiente',
+  },
+  en: {
+    siteName: 'IEA Montevideo',
+    fullName: 'Institute for Advanced Studies of Montevideo',
+    cities: 'Montevideo · Los Angeles · Toulouse',
+    announcement: '2027-2028 research program:',
+    announcementLink: 'Artificial Intelligence and Culture',
+    navLabel: 'Main',
+    nav: { research: 'Research', journal: 'IdEA Journal', events: 'Events', news: 'News', about: 'About' },
+    footerResearch: 'Research',
+    footerInstitute: 'Institute',
+    footerContact: 'Contact',
+    footerLinks: {
+      program: '2027-2028 program', sections: 'Program sections', journal: 'IdEA Journal', events: 'Event archive',
+      about: 'About', people: 'People', council: 'Scientific Council', support: 'Support the Institute', contact: 'Contact',
+    },
+    copyright: '© 2026 Institute for Advanced Studies of Montevideo',
+    heroTitle: 'An international research community thinking through the problems of our time, between Montevideo, Los Angeles and Toulouse.',
+    whatLabel: 'what we do',
+    whatTitle: 'Interdisciplinary dialogue on fundamental contemporary questions',
+    whatText1: 'The Institute for Advanced Studies of Montevideo fosters research networks and the internationalization of research, with openness to the local sphere and attention to global problems that have a national impact.',
+    whatText2: 'It seeks to build a community that encourages dialogue and exchange on a multicultural scale, guided by a Scientific Council that shapes its agenda of research and of scientific and artistic activities.',
+    whatLink: 'About the Institute',
+    featuredLabel: 'featured',
+    featuredProgramLabel: '2027-2028 program',
+    featuredProgramTitle: 'Artificial Intelligence and Culture',
+    featuredProgramText: 'What gets automated, how what a machine produces is validated, and from what standpoint artificial intelligence is understood.',
+    readProgram: 'Read the program',
+    featuredJournalTitle: '[Title of the latest issue]',
+    featuredJournalText: '[One line about the issue]',
+    readMore: 'Read more',
+    nextEvent: 'Next event',
+    recentEvent: 'Recent event',
+    eventImage: '[Event image]',
+    moreInfo: 'More information',
+    programLabel: '2027-2028 research program',
+    eventsLabel: 'upcoming and recent events',
+    eventsArchive: 'Event archive',
+    allArticles: 'All articles',
+    articleAuthor: '[Author]',
+    articleTitle: '[Article title]',
+    newsletterTitle: 'Get news from the Institute and the IdEA Journal',
+    newsletterText: 'Programs, calls and events, once a month.',
+    newsletterButton: 'Subscribe by email',
+    newsletterSubject: 'Newsletter subscription',
+    sectionLabel: 'program section',
+    sectionsTitle: 'Program sections',
+    backToProgram: '← 2027-2028 program',
+    noEvents: 'No events have been published yet.',
+    switchTo: 'Español',
+    pending: 'Pending',
+  },
+} as const;
+
+// Illustration descriptions for screen readers, in each language.
+export const illustrationLabels = {
+  hero: {
+    es: 'Dibujo en perspectiva de una sucesión de arcos que se dibuja a sí mismo',
+    en: 'Perspective drawing of a succession of arches that draws itself',
+  },
+  program: {
+    es: 'Tarjeta perforada con el texto Inteligencia artificial y cultura 2027-2028',
+    en: 'Punched card with the text Inteligencia artificial y cultura 2027-2028',
+  },
+  journal: {
+    es: 'Líneas de contorno que se vuelven rectas, de lo orgánico a la infraestructura',
+    en: 'Contour lines that become straight, from the organic to infrastructure',
+  },
+} as const;

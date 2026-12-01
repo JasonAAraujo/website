@@ -1,0 +1,12 @@
+---
+// Builds one page per program section in src/content/program/es/.
+import { getCollection } from 'astro:content';
+import SectionPage from '../../components/SectionPage.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('program', (e) => e.id.startsWith('es/'));
+  return entries.map((entry) => ({ params: { section: entry.id.split('/')[1] }, props: { entry } }));
+}
+const { entry } = Astro.props;
+---
+<SectionPage lang="es" entry={entry} />

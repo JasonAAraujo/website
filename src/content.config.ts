@@ -1,0 +1,39 @@
+// Describes the kinds of content the site has, and which details each
+// file must include at the top (between the --- lines).
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+// Simple pages: Acerca, Personas, Contacto, ...
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
+  schema: z.object({
+    key: z.enum(['research', 'journal', 'events', 'news', 'about', 'people', 'council', 'support', 'contact']),
+    label: z.string().optional(),   // small lowercase label above the title
+    title: z.string(),
+    description: z.string(),        // one sentence, shown in search results
+  }),
+});
+
+// The five sections of the 2027-2028 research program.
+const program = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/program' }),
+  schema: z.object({
+    key: z.string(),      // the same in both languages, pairs ES with EN
+    order: z.number(),    // position in the list (1 to 5)
+    title: z.string(),
+    summary: z.string(),  // one line, shown in lists
+  }),
+});
+
+// Events: one file per event, both languages in the same file.
+const events = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/events' }),
+  schema: z.object({
+    date: z.coerce.date(),
+    place: z.string(),
+    title: z.object({ es: z.string(), en: z.string() }),
+  }),
+});
+
+export const collections = { pages, program, events };

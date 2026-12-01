@@ -1,0 +1,118 @@
+---
+// The homepage, shared by / (Spanish) and /en/ (English).
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Illustration from './Illustration.astro';
+import ProgramSections from './ProgramSections.astro';
+import EventList from './EventList.astro';
+import { ui, routes, type Lang } from '../i18n/ui';
+import { url, formatDate } from '../lib/url';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'es' ? 'en' : 'es';
+
+// The "featured" event: the next one coming up, or else the most recent.
+const today = new Date();
+const events = (await getCollection('events')).sort((a, b) => a.data.date.getTime() - b.data.date.getTime());
+const upcoming = events.find((e) => e.data.date >= today);
+const featuredEvent = upcoming ?? events.at(-1);
+---
+<Base lang={lang} description={t.heroTitle} alternate={routes.home[other]}>
+  <section class="hero container">
+    <h1 class="hero-title">{t.heroTitle}</h1>
+    <figure class="hero-figure"><div class="hero-image"><Illustration name="hero" lang={lang} /></div></figure>
+  </section>
+
+  <section class="container two-columns">
+    <div class="stack">
+      <p class="section-label">{t.whatLabel}</p>
+      <h2 class="section-title">{t.whatTitle}</h2>
+    </div>
+    <div class="prose">
+      <p>{t.whatText1}</p>
+      <p>{t.whatText2}</p>
+      <a href={url(routes.about[lang])}>{t.whatLink}</a>
+    </div>
+  </section>
+
+  <section class="container section-block">
+    <p class="section-label">{t.featuredLabel}</p>
+    <div class="card-grid">
+      <a class="card" href={url(routes.research[lang])}>
+        <div class="card-image card-image-dark"><Illustration name="program" lang={lang} /></div>
+        <span class="card-label">{t.featuredProgramLabel}</span>
+        <span class="card-title">{t.featuredProgramTitle}</span>
+        <span class="card-text">{t.featuredProgramText}</span>
+        <span class="card-link">{t.readProgram}</span>
+      </a>
+      <a class="card" href={url(routes.journal[lang])}>
+        <div class="card-image card-image-dark"><Illustration name="journal" lang={lang} /></div>
+        <span class="card-label">{t.nav.journal}</span>
+        <span class="card-title is-pending">{t.featuredJournalTitle}</span>
+        <span class="card-text is-pending">{t.featuredJournalText}</span>
+        <span class="card-link">{t.readMore}</span>
+      </a>
+      {featuredEvent && (
+        <a class="card" href={url(routes.events[lang])}>
+          <div class="card-image card-image-empty">{t.eventImage}</div>
+          <span class="card-label">{upcoming ? t.nextEvent : t.recentEvent}</span>
+          <span class="card-title">{featuredEvent.data.title[lang]}</span>
+          <span class="card-text">{formatDate(featuredEvent.data.date, lang)} · {featuredEvent.data.place}</span>
+          <span class="card-link">{t.moreInfo}</span>
+        </a>
+      )}
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="container two-columns no-rule">
+      <div class="stack">
+        <p class="section-label">{t.programLabel}</p>
+        <h2 class="serif-title">{t.featuredProgramTitle}</h2>
+        <p class="panel-text">{t.featuredProgramText}</p>
+        <a class="strong-link" href={url(routes.research[lang])}>{t.readProgram}</a>
+      </div>
+      <ProgramSections lang={lang} />
+    </div>
+  </section>
+
+  <section class="container section-block">
+    <div class="section-head">
+      <p class="section-label">{t.eventsLabel}</p>
+      <a class="strong-link" href={url(routes.events[lang])}>{t.eventsArchive}</a>
+    </div>
+    <EventList lang={lang} limit={3} />
+  </section>
+
+  <section class="rule-top">
+    <div class="container section-block">
+      <div class="section-head">
+        <h2 class="journal-title">{lang === 'es' ? <>Revista <em>IdEA</em></> : <><em>IdEA</em> Journal</>}</h2>
+        <a class="strong-link" href={url(routes.journal[lang])}>{t.allArticles}</a>
+      </div>
+      <div class="article-grid">
+        {[1, 2, 3].map(() => (
+          <a class="article-card" href={url(routes.journal[lang])}>
+            <span class="card-label is-pending">{t.articleAuthor}</span>
+            <span class="article-title is-pending">{t.articleTitle}</span>
+            <span class="card-link">{t.readMore}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="container newsletter-inner">
+      <div class="stack-tight">
+        <h2 class="newsletter-title">{t.newsletterTitle}</h2>
+        <p class="newsletter-text">{t.newsletterText}</p>
+      </div>
+      <div>
+        <a class="button-light" href={`mailto:info@ieamontevideo.org?subject=${encodeURIComponent(t.newsletterSubject)}`}>{t.newsletterButton}</a>
+      </div>
+    </div>
+  </section>
+</Base>

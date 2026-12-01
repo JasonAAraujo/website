@@ -1,0 +1,16 @@
+---
+// Builds one page per Markdown file in src/content/pages/en/.
+import { getCollection } from 'astro:content';
+import SimplePage from '../../components/SimplePage.astro';
+import { routes } from '../../i18n/ui';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('pages', (e) => e.id.startsWith('en/') && e.data.key !== 'research');
+  return entries.map((entry) => ({
+    params: { page: routes[entry.data.key].en.split('/').filter(Boolean).at(-1) },
+    props: { entry },
+  }));
+}
+const { entry } = Astro.props;
+---
+<SimplePage lang="en" entry={entry} />
