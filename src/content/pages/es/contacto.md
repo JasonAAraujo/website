@@ -9,4 +9,4 @@ Correo electrónico: [info@ieamontevideo.org](mailto:info@ieamontevideo.org)
 
 X: [@ieamontevideo](https://x.com/ieamontevideo)
 
-> Pendiente: dirección postal y, si corresponde, contactos en Los Ángeles y Toulouse.
+> Pendiente: dirección postal y, si corresponde, contactos en Los Ángeles.

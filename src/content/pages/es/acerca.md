@@ -2,7 +2,7 @@
 key: about
 label: acerca
 title: Acerca del Instituto
-description: El Instituto de Estudios Avanzados de Montevideo, entre Montevideo, Los Ángeles y Toulouse.
+description: El Instituto de Estudios Avanzados de Montevideo, entre Montevideo y Los Ángeles.
 ---
 
 El Instituto de Estudios Avanzados de Montevideo promueve redes de investigación y la internacionalización de la pesquisa, con apertura hacia el ámbito local y atención a los problemas globales que tienen impacto nacional.

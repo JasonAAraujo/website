@@ -2,7 +2,7 @@
 key: about
 label: about
 title: About the Institute
-description: The Institute for Advanced Studies of Montevideo, between Montevideo, Los Angeles and Toulouse.
+description: The Institute for Advanced Studies of Montevideo, between Montevideo and Los Angeles.
 ---
 
 The Institute for Advanced Studies of Montevideo fosters research networks and the internationalization of research, with openness to the local sphere and attention to global problems that have a national impact.

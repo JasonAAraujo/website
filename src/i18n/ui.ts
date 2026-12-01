@@ -30,7 +30,7 @@ export const ui = {
   es: {
     siteName: 'IEA Montevideo',
     fullName: 'Instituto de Estudios Avanzados de Montevideo',
-    cities: 'Montevideo · Los Ángeles · Toulouse',
+    cities: 'Montevideo · Los Ángeles',
     announcement: 'Programa de investigación 2027-2028:',
     announcementLink: 'Inteligencia artificial y cultura',
     navLabel: 'Principal',
@@ -44,7 +44,7 @@ export const ui = {
     },
     copyright: '© 2026 Instituto de Estudios Avanzados de Montevideo',
     // Homepage
-    heroTitle: 'Una comunidad internacional de investigación para pensar los problemas de nuestro tiempo, entre Montevideo, Los Ángeles y Toulouse.',
+    heroTitle: 'Una comunidad internacional de investigación para pensar los problemas de nuestro tiempo, entre Montevideo y Los Ángeles.',
     whatLabel: 'qué hacemos',
     whatTitle: 'Diálogo interdisciplinario sobre temas contemporáneos fundamentales',
     whatText1: 'El Instituto de Estudios Avanzados de Montevideo promueve redes de investigación y la internacionalización de la pesquisa, con apertura hacia el ámbito local y atención a los problemas globales que tienen impacto nacional.',
@@ -83,7 +83,7 @@ export const ui = {
   en: {
     siteName: 'IEA Montevideo',
     fullName: 'Institute for Advanced Studies of Montevideo',
-    cities: 'Montevideo · Los Angeles · Toulouse',
+    cities: 'Montevideo · Los Angeles',
     announcement: '2027-2028 research program:',
     announcementLink: 'Artificial Intelligence and Culture',
     navLabel: 'Main',
@@ -96,7 +96,7 @@ export const ui = {
       about: 'About', people: 'People', council: 'Scientific Council', support: 'Support the Institute', contact: 'Contact',
     },
     copyright: '© 2026 Institute for Advanced Studies of Montevideo',
-    heroTitle: 'An international research community thinking through the problems of our time, between Montevideo, Los Angeles and Toulouse.',
+    heroTitle: 'An international research community thinking through the problems of our time, between Montevideo and Los Angeles.',
     whatLabel: 'what we do',
     whatTitle: 'Interdisciplinary dialogue on fundamental contemporary questions',
     whatText1: 'The Institute for Advanced Studies of Montevideo fosters research networks and the internationalization of research, with openness to the local sphere and attention to global problems that have a national impact.',
