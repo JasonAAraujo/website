@@ -12,7 +12,7 @@
 :root {
   /* Colours */
   --color-background: #FFFFFF;   /* page background: white */
-  --color-ink:        #1A3A6B;   /* main text: near-black */
+  --color-ink:        #111111;   /* main text: near-black */
   --color-body:       #2E2E2B;   /* longer paragraphs: very dark grey */
   --color-muted:      #6B6B66;   /* small labels and secondary text */
   --color-rule:       #E4E4E0;   /* thin dividing lines */
