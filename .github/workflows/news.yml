@@ -1,0 +1,60 @@
+# The daily news robot.
+# Runs every day at 11:17 UTC (8:17 in Montevideo), or by hand from the
+# Actions tab ("Run workflow"). It never publishes anything itself: it opens
+# a proposal (pull request) for an editor to review and merge.
+name: Daily news
+
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'full = select and propose; collect-only = just test the sources'
+        type: choice
+        options: [full, collect-only]
+        default: full
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Test the sources only
+        if: inputs.mode == 'collect-only'
+        run: npx tsx scripts/news/run.ts --collect-only
+
+      - name: Collect, select and check today's news
+        id: robot
+        if: inputs.mode != 'collect-only'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REVIEW_FILE: ${{ runner.temp }}/news-review.md
+        run: npx tsx scripts/news/run.ts
+
+      - name: Open a proposal for review
+        if: inputs.mode != 'collect-only' && steps.robot.outputs.items != '0'
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: news/${{ steps.robot.outputs.date }}
+          add-paths: src/data/news/*.json
+          commit-message: 'Noticias: ${{ steps.robot.outputs.date }}'
+          title: 'Noticias del ${{ steps.robot.outputs.date }} (${{ steps.robot.outputs.items }})'
+          body-path: ${{ runner.temp }}/news-review.md
+          labels: noticias
+          delete-branch: true

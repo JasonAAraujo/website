@@ -263,6 +263,51 @@ depends on one person.
 
 ---
 
+## Stage 6 — The news robot
+
+**What it does, every morning at 8:17 (Montevideo):**
+
+1. **Collects** headlines: Google News searches (Spanish and English) and
+   the outlets' own feeds. The lists are in `scripts/news/config.json`.
+2. **Removes duplicates**, and stories already shown in the last 7 days.
+3. **Reads only the outlet's own short description**: the teaser in its
+   feed (if it is short; a long one is article text and is ignored) and the
+   description the article page gives search engines. Never the article.
+4. **Claude selects and summarizes** (`scripts/news/prompts.ts`): only items
+   that fit the program's five sections, read from the site's own program
+   pages; 1-2 sentences per language; each sentence with the exact
+   passages that support it.
+5. **Three checks**; any failure drops the item, nothing is "fixed":
+   - every supporting passage appears word for word in the outlet's text;
+   - every number and name in the summary appears there too;
+   - a second, separate Claude conversation checks each sentence again.
+6. **Opens a proposal** with the day's items, their passages, and the list
+   of what was dropped and why. Nothing is published until an editor merges.
+
+**The daily routine for an editor:**
+open the proposal → read each item and its "Supported by" passages →
+merge to publish, or close to skip the day. To remove one item, ask for it
+in the proposal, or edit the day's file in "Files changed".
+
+**Where things are:**
+
+| To change... | Edit... |
+|---|---|
+| search terms, outlets, limits | `scripts/news/config.json` |
+| Claude's instructions | `scripts/news/prompts.ts` |
+| the checks | `scripts/news/checks.ts` |
+| the time it runs | `.github/workflows/news.yml` (the `cron` line, in UTC) |
+| the day's items (before merging) | `src/data/news/YYYY-MM-DD.json` |
+
+**The API key** lives only in GitHub (Settings → Secrets and variables →
+Actions → `ANTHROPIC_API_KEY`). Nobody can read it back, not even you;
+it can only be replaced. A monthly limit is set in console.anthropic.com.
+
+**Running it by hand:** Actions tab → "Daily news" → "Run workflow".
+Choose `collect-only` to test the sources without using Claude.
+
+---
+
 ## Glossary
 
 - **Repository (repo):** the project folder on GitHub, with its full history.
@@ -296,3 +341,8 @@ depends on one person.
 - **HTTPS:** an encrypted connection between visitor and site, shown by a padlock.
 - **TTL:** how long other computers may remember an old DNS answer.
 - **Email forwarding:** passing messages sent to one address on to another inbox.
+- **RSS / feed:** a list of an outlet's latest articles that programs can read.
+- **API:** a way for one program to use another service; here, Claude.
+- **API key:** the password that lets the robot use Claude; kept as a secret.
+- **Secret (GitHub):** a stored value the robot can use but nobody can read back.
+- **Cron:** a schedule written as five numbers; `17 11 * * *` means 11:17 UTC every day.

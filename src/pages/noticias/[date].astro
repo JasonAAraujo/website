@@ -1,0 +1,21 @@
+---
+// One page per earlier day of news, e.g. -12-03/
+import Base from '../../layouts/Base.astro';
+import NewsList from '../../components/NewsList.astro';
+import { ui } from '../../i18n/ui';
+
+export async function getStaticPaths() {
+  const files = import.meta.glob<{ default: { date: string } }>('../../data/news/*.json', { eager: true });
+  return Object.values(files).map((f) => ({ params: { date: f.default.date } }));
+}
+const { date } = Astro.params;
+const t = ui['es'];
+---
+<Base lang="es" title={`${t.nav.news} · ${date}`} description={t.newsOf + ' ' + date} alternate={'/en/news/' + date + '/'} current="news">
+  <section class="container page-head">
+    <p class="section-label"><a href={import.meta.env.BASE_URL.replace(/\/$/, '') + '/noticias/'}>← {t.nav.news}</a></p>
+  </section>
+  <section class="container page-body">
+    <NewsList lang="es" date={date} base="/noticias/" />
+  </section>
+</Base>

@@ -4,6 +4,7 @@ import { render, type CollectionEntry } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import EventList from './EventList.astro';
+import NewsList from './NewsList.astro';
 import { routes, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; entry: CollectionEntry<'pages'> }
 const { lang, entry } = Astro.props;
@@ -24,6 +25,11 @@ const { key, label, title, description, photo, photoAlt } = entry.data;
   <section class="container page-body">
     <div class="prose"><Content /></div>
   </section>
+  {key === 'news' && (
+    <section class="container section-block news-block">
+      <NewsList lang={lang} base={routes.news[lang]} />
+    </section>
+  )}
   {key === 'events' && (
     <section class="container section-block">
       <EventList lang={lang} />

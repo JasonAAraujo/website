@@ -1,0 +1,50 @@
+---
+// The daily news on the Noticias page: one day's items, plus links to
+// earlier days. Items come from src/data/news/YYYY-MM-DD.json, written by
+// the news robot and approved by an editor.
+import { getCollection } from 'astro:content';
+import { ui, type Lang } from '../i18n/ui';
+import { url, formatDate } from '../lib/url';
+
+interface NewsItem { headline: string; headlineLang: Lang; outlet: string; url: string; published: string; themes: string[]; summary_es: string; summary_en: string }
+interface Props { lang: Lang; date?: string; base: string }
+const { lang, date, base } = Astro.props;
+const t = ui[lang];
+
+const files = import.meta.glob<{ default: { date: string; items: NewsItem[] } }>('../data/news/*.json', { eager: true });
+const days = Object.values(files).map((f) => f.default).sort((a, b) => b.date.localeCompare(a.date));
+const day = date ? days.find((d) => d.date === date) : days[0];
+
+// Theme names come from the program's own pages.
+const sections = await getCollection('program', (e) => e.id.startsWith(lang + '/'));
+const themeName = Object.fromEntries(sections.map((s) => [s.data.key, s.data.title]));
+const toDate = (d: string) => new Date(d + 'T00:00:00Z');
+---
+{!day
+  ? <p class="muted">{t.comingSoon}</p>
+  : <>
+      <p class="section-label">{t.newsOf} {formatDate(toDate(day.date), lang)}</p>
+      <ul class="news-list">
+        {day.items.map((it) => (
+          <li class="news-item">
+            <p class="news-themes">{it.themes.map((k) => themeName[k]).filter(Boolean).join(' · ')}</p>
+            <h2 class="news-headline" lang={it.headlineLang}>
+              <a href={it.url} rel="noopener" target="_blank">{it.headline}</a>
+            </h2>
+            <p class="news-meta">{it.outlet} · {formatDate(new Date(it.published), lang)}</p>
+            <p class="news-summary">{lang === 'es' ? it.summary_es : it.summary_en}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="news-note">{t.newsNote}</p>
+    </>}
+{days.length > 1 && (
+  <nav class="news-archive" aria-label={t.newsArchive}>
+    <p class="section-label">{t.newsArchive}</p>
+    <ul>
+      {days.filter((d) => d.date !== day?.date).map((d) => (
+        <li><a href={url(base + d.date + '/')}>{formatDate(toDate(d.date), lang)}</a> <span class="muted">({d.items.length})</span></li>
+      ))}
+    </ul>
+  </nav>
+)}
