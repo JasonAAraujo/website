@@ -47,7 +47,8 @@ function namesIn(s: string): string[] {
   for (const sentence of s.split(/(?<=[.!?:])\s+/)) {
     const words = sentence.split(/\s+/).slice(1);
     for (const w of words) {
-      const clean = w.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
+      // Strip punctuation and possessives ("Google's" -> "Google").
+      const clean = w.replace(/['’]s$/u, '').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
       if (clean.length > 1 && /^\p{Lu}/u.test(clean)) out.push(clean);
     }
   }
@@ -64,7 +65,9 @@ function namesIn(s: string): string[] {
  */
 export function automaticChecks(c: Candidate, p: Proposal): string[] {
   const problems: string[] = [];
-  const outletText = `${c.headline} ${c.sourceText}`;
+  // The outlet's own words: its headline, its description, and its name
+  // (summaries must name the outlet: "Según la diaria, ...").
+  const outletText = `${c.outlet} ${c.headline} ${c.sourceText}`;
   if (p.sentences.length < 1 || p.sentences.length > 2) problems.push('summary must have 1 or 2 sentences');
   for (const [i, s] of p.sentences.entries()) {
     if (!s.evidence.length) problems.push(`sentence ${i + 1}: no supporting passage`);
