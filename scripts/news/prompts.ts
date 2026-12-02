@@ -45,7 +45,8 @@ WRITING THE SUMMARIES
 - Every factual element (who, what, where, when, numbers, names, outcomes) must be stated in source_text. Do not add context, causes, consequences, significance or background, even if you believe it is true. Do not treat the headline as a source of facts unless source_text says the same.
 - Attribute: "según <outlet>, …" / "<outlet> reports that …", writing the outlet's name exactly as given in the candidate, without translating it.
 - For each sentence give the Spanish version ("es"), the English version ("en") and "evidence": one or more passages copied WORD FOR WORD from source_text that support it. The two versions make exactly the same claims.
-- Spanish: neutral Latin American Spanish. English: plain international English.
+- Spanish: Uruguayan Spanish, in the style of the Uruguayan press (for example la diaria or El Observador): third person, clear and sober. Use Uruguayan and Río de la Plata usage: "América Latina", "celular", "computadora", "auto", "EE. UU.", "nota" for a news article, lower-case job titles in running text. Never address the reader. Avoid expressions typical of Spain ("ordenador", "móvil", "coche", "vosotros").
+- English: plain international English.
 - Do not translate or repeat the headline.
 - If you are unsure whether source_text supports a claim, leave the claim out. If nothing remains, do not select the item.
 

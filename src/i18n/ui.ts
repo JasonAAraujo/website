@@ -47,7 +47,7 @@ export const ui = {
     heroTitle: 'Una comunidad internacional de investigación para pensar los problemas de nuestro tiempo, entre Montevideo y Los Ángeles.',
     whatLabel: 'qué hacemos',
     whatTitle: 'Diálogo interdisciplinario sobre temas contemporáneos fundamentales',
-    whatText1: 'El Instituto de Estudios Avanzados de Montevideo promueve redes de investigación y la internacionalización de la pesquisa, con apertura hacia el ámbito local y atención a los problemas globales que tienen impacto nacional.',
+    whatText1: 'El Instituto de Estudios Avanzados de Montevideo promueve redes de investigación y la internacionalización de la investigación, con apertura hacia el ámbito local y atención a los problemas globales que tienen impacto nacional.',
     whatText2: 'Busca formar una comunidad que favorezca el diálogo y el intercambio a escala multicultural, y está conformando un Consejo Científico que orientará su agenda de investigación y de actividades científicas y artísticas.',
     whatLink: 'Conocer el Instituto',
     featuredLabel: 'destacado',
@@ -69,7 +69,7 @@ export const ui = {
     articleTitle: '[Título del artículo]',
     newsletterTitle: 'Recibí las novedades del Instituto y de la Revista IdEA',
     newsletterText: 'Programas, convocatorias y eventos, una vez al mes.',
-    newsletterButton: 'Suscribirse por correo',
+    newsletterButton: 'Suscribite por correo',
     newsletterSubject: 'Suscripción a las novedades',
     // Other pages
     sectionLabel: 'eje del programa',
