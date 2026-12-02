@@ -12,6 +12,157 @@
       ],
       "summary_es": "Según NeoTeo, una opinión no vinculante de Szpunar en la Unión Europea distingue las cuestiones sobre el entrenamiento de IA de las respuestas de los chatbots y plantea criterios de derechos de autor.",
       "summary_en": "NeoTeo reports that a nonbinding EU opinion by Szpunar separates questions about AI training from chatbot answers and outlines proposed copyright factors."
+    },
+    {
+      "headline": "CERES planteó \"dos caminos\" para salir del bajo crecimiento y presentó estudio sobre la IA y el ahorro fiscal en funcionarios",
+      "headlineLang": "es",
+      "outlet": "subrayado.com.uy",
+      "url": "https://www.subrayado.com.uy/ceres-planteo-dos-caminos-salir-del-crecimiento-y-presento-estudio-la-ia-y-el-ahorro-fiscal-funcionarios-n1024989",
+      "published": "2026-12-02T00:23:00.000Z",
+      "themes": [
+        "experience",
+        "diversity"
+      ],
+      "summary_es": "Según subrayado.com.uy, el director del instituto, Ignacio Munyo, afirmó que gracias a la IA el Estado podría prescindir de 38.000 puestos de trabajo sin afectar la calidad de los servicios.",
+      "summary_en": "subrayado.com.uy reports that the institute's director, Ignacio Munyo, said that thanks to AI the State could do without 38,000 jobs without affecting the quality of services."
+    },
+    {
+      "headline": "IA fortalece inclusión de quechua en procesos electorales",
+      "headlineLang": "es",
+      "outlet": "Perfil (Perú)",
+      "url": "https://elperfil.pe/actualidad/ia-fortalece-inclusion-de-quechua-en-procesos-electorales/",
+      "published": "2026-12-01T22:08:46.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Perfil (Perú), San Marcos y el PNUD presentaron RimAI, un sistema de inteligencia artificial para la inclusión electoral en quechua, descrito como pionero en América Latina.",
+      "summary_en": "Perfil (Perú) reports that San Marcos and the UNDP presented RimAI, an artificial intelligence system for electoral inclusion in Quechua, described as a pioneer in Latin America."
+    },
+    {
+      "headline": "América Latina busca pasar de usar inteligencia ar...",
+      "headlineLang": "es",
+      "outlet": "https://inteligenciaargentina.ar/",
+      "url": "https://inteligenciaargentina.ar/inteligencia-artificial/america-latina-busca-pasar-de-usar-inteligencia-artificial-a-capturar-su-valor-economico",
+      "published": "2026-12-02T12:09:34.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según https://inteligenciaargentina.ar/, los gobiernos de la región se reúnen en São Paulo para acordar la Agenda Digital eLAC2028, que incluye infraestructura de cómputo, datos, talento y energía.",
+      "summary_en": "https://inteligenciaargentina.ar/ reports that the region's governments are meeting in São Paulo to agree on the eLAC2028 Digital Agenda, which includes computing infrastructure, data, talent and energy."
+    },
+    {
+      "headline": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans",
+      "headlineLang": "en",
+      "outlet": "CASRAI",
+      "url": "https://casrai.org/news/eu-ai-act-december-2-article-50-synthetic-content-marking-deadline-2026",
+      "published": "2026-12-02T11:55:09.000Z",
+      "themes": [
+        "categories",
+        "experience"
+      ],
+      "summary_es": "Según CASRAI, las normas de la ley de IA de la Unión Europea vigentes desde el 2 de diciembre de 2026 exigen un marcado legible por máquinas en sistemas de IA generativa anteriores a agosto y prohíben las imágenes sintéticas no consentidas.",
+      "summary_en": "CASRAI reports that EU AI Act rules in force from December 2, 2026 require machine-readable marking on pre-August generative AI systems and ban non-consensual synthetic imagery."
+    },
+    {
+      "headline": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+      "headlineLang": "en",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "published": "2026-12-02T02:38:36.000Z",
+      "themes": [
+        "experience"
+      ],
+      "summary_es": "Según The Guardian, padres de ocho estados presentaron el martes una demanda colectiva en un tribunal federal de Marshall, Texas, que no reclama indemnización sino una orden para eliminar la tecnología Gemini de Google de sus productos educativos.",
+      "summary_en": "The Guardian reports that parents from eight states filed a class-action lawsuit on Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to eliminate Google's Gemini technology from its education products."
+    },
+    {
+      "headline": "'Zoma', un drama judicial sobre la inteligencia artificial, inaugurará la Berlinale",
+      "headlineLang": "es",
+      "outlet": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/cultura/20261202/11698941/zoma-drama-judicial-sobre-inteligencia-artificial-inaugurara-berlinale.html",
+      "published": "2026-12-02T11:50:19.000Z",
+      "themes": [
+        "history",
+        "experience"
+      ],
+      "summary_es": "Según La Vanguardia, la película narra la lucha judicial de una madre cuyo hijo se suicida mientras recibía asistencia psicológica de una aplicación de IA.",
+      "summary_en": "La Vanguardia reports that the film tells the courtroom battle of a mother whose son takes his own life while receiving psychological support from an AI app."
+    },
+    {
+      "headline": "\"Slopaganda\", la Palabra del Año para la Universidad de Oxford y que está relacionada con la Inteligencia Artificial",
+      "headlineLang": "es",
+      "outlet": "Antena 3 Noticias",
+      "url": "https://www.antena3.com/noticias/sociedad/slopaganda-palabra-ano-universidad-oxford-que-esta-relacionada-inteligencia-artificial_202612026b0ff0675cb1082f89ba2ada.html",
+      "published": "2026-12-02T10:18:15.000Z",
+      "themes": [
+        "categories"
+      ],
+      "summary_es": "Según Antena 3 Noticias, investigadores de la Universidad de Oxford eligieron slopaganda como palabra del año, definida como propaganda de baja calidad hecha por inteligencia artificial que inunda las redes sociales.",
+      "summary_en": "Antena 3 Noticias reports that University of Oxford researchers chose slopaganda as word of the year, defined as low-quality propaganda made by artificial intelligence that floods social networks."
+    },
+    {
+      "headline": "Brad Pitt's New Film Sparks AI Outrage as David Fincher Reveals Stars Never Filmed a Key Scene",
+      "headlineLang": "en",
+      "outlet": "Fashion Times UK",
+      "url": "https://www.fashiontimes.co.uk/fincher-ai-digital-doubles-brad-pitt-scott-caan-1768963",
+      "published": "2026-12-02T12:14:38.000Z",
+      "themes": [
+        "categories",
+        "experience"
+      ],
+      "summary_es": "Según Fashion Times UK, David Fincher defendió el uso de dobles digitales asistidos por IA de Brad Pitt y Scott Caan en The Further Mis-Adventures of Cliff Booth, lo que generó debate sobre la imagen de los actores.",
+      "summary_en": "Fashion Times UK reports that David Fincher defended using AI-assisted digital doubles of Brad Pitt and Scott Caan in The Further Mis-Adventures of Cliff Booth, prompting debate over actors' likenesses."
+    },
+    {
+      "headline": "“Es la Frankenstein nacional”: Fabiana Rey presentó en RDEsc una obra teatral sobre inteligencia artificial",
+      "headlineLang": "es",
+      "outlet": "Perfil",
+      "url": "https://www.perfil.com/mas-perfil/es-la-frankenstein-nacional-fabiana-rey-presento-en-rdesc-una-obra-teatral-sobre-inteligencia-artificial-aOVUx1m2zdce",
+      "published": "2026-12-01T22:24:37.000Z",
+      "themes": [
+        "history",
+        "diversity"
+      ],
+      "summary_es": "Según Perfil, Fabiana Rey conversó con Osvaldo Quiroga sobre Fembot, el sueño argentino, una obra teatral que combina inteligencia artificial, humor, canciones y una mirada distópica sobre la identidad nacional.",
+      "summary_en": "Perfil reports that Fabiana Rey spoke with Osvaldo Quiroga about Fembot, el sueño argentino, a stage play combining artificial intelligence, humor, songs and a dystopian view of national identity."
+    },
+    {
+      "headline": "Busan AI Film Festival Opens With 2,365 Entries, 22 Screenings",
+      "headlineLang": "en",
+      "outlet": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/society/2026/12/02/busan-ai-film-festival-opens-with-2365-entries-22-screenings",
+      "published": "2026-12-01T22:47:58.000Z",
+      "themes": [
+        "experience"
+      ],
+      "summary_es": "Según Seoul Economic Daily, el tercer Festival Internacional de Cine de IA de Busan abre el 3 de diciembre con 22 películas hechas con IA, seleccionadas entre 2.365 presentadas, con funciones gratuitas en el Busan Cinema Center.",
+      "summary_en": "Seoul Economic Daily reports that the third Busan International AI Film Festival opens Dec. 3 with 22 AI films, selected from 2,365 submissions, screening free at the Busan Cinema Center."
+    },
+    {
+      "headline": "Inside the World’s First AI Art Museum Where the Karaoke Music Never Stops",
+      "headlineLang": "en",
+      "outlet": "SoaplandTV",
+      "url": "https://soaplandtv.co.uk/article/inside-the-worlds-first-ai-art-museum-where-the-karaoke-music-never-stops",
+      "published": "2026-12-02T03:16:46.000Z",
+      "themes": [
+        "experience",
+        "history"
+      ],
+      "summary_es": "Según SoaplandTV, la exposición gratuita Plus Ultra de Dataland, en Los Ángeles, presenta música de karaoke generada de forma continua y cine mudo restaurado con IA.",
+      "summary_en": "SoaplandTV reports that Dataland's free Plus Ultra exhibition in Los Angeles features continuously generated karaoke music and AI-restored silent cinema."
+    },
+    {
+      "headline": "Exposición multidisciplinar ‘En tiempos de IA’, del colectivo Espazio Abierto en la biblioteca",
+      "headlineLang": "es",
+      "outlet": "La revista de Valdemoro",
+      "url": "https://www.larevistadevaldemoro.com/exposicion-multidisciplinar-en-tiempos-de-ia-del-colectivo-espazio-abierto-en-la-biblioteca/",
+      "published": "2026-12-02T09:46:44.000Z",
+      "themes": [
+        "anthropocentrism",
+        "experience"
+      ],
+      "summary_es": "Según La revista de Valdemoro, el colectivo Espazio Abierto presenta En tiempos de IA, una exposición multidisciplinar en la Biblioteca Municipal Ana María Matute sobre el impacto de la inteligencia artificial en la creación artística y el papel del ser humano.",
+      "summary_en": "La revista de Valdemoro reports that the Espazio Abierto collective presents En tiempos de IA, a multidisciplinary exhibition at the Ana María Matute Municipal Library on the impact of artificial intelligence on artistic creation and the role of human beings."
     }
   ]
 }
