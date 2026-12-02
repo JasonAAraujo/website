@@ -318,3 +318,11 @@ a:hover { color: var(--color-link-hover); }
 .prose h2 + h3 { border-top: none; padding-top: 0; margin-top: 8px; }
 .prose strong { font-weight: 600; color: var(--color-ink); }
 .prose p a { font-size: inherit; font-weight: inherit; }
+
+/* ---------------------------------------------------------------------
+   11. Logo
+   --------------------------------------------------------------------- */
+.brand { align-items: center; }
+.brand-with-logo { display: inline-flex; align-items: center; gap: 12px; }
+.brand-logo { display: block; height: 48px; width: auto; }
+.footer-logo { display: block; width: 130px; height: auto; margin-bottom: 8px; }

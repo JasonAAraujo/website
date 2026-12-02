@@ -27,6 +27,8 @@ const site = Astro.site ? Astro.site.origin : '';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <link rel="icon" type="image/png" sizes="32x32" href={url('/favicon-32.png')} />
+    <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
     <link rel="alternate" hreflang={lang} href={site + Astro.url.pathname} />
     <link rel="alternate" hreflang={other} href={site + url(alternate)} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
