@@ -50,7 +50,7 @@ async function collect(): Promise<{ raw: RawItem[]; report: string[] }> {
   const jobs: { label: string; run: () => Promise<RawItem[]> }[] = [
     ...(['es', 'en'] as Lang[]).flatMap((lang) =>
       config.googleNews[lang].map((q) => ({ label: `Google News (${lang}): ${q}`, run: () => fetchGoogleNews(q, lang) }))),
-    ...config.feeds.map((f) => ({ label: `Feed: ${f.outlet}`, run: () => fetchFeed(f as { outlet: string; lang: Lang; url: string }, S.maxTeaserCharacters) })),
+    ...config.feeds.map((f) => ({ label: `Feed: ${f.outlet}`, run: () => fetchFeed(f as { outlet: string; lang: Lang; url: string; aiOnly?: boolean }, S.maxTeaserCharacters) })),
   ];
   const results = await inBatches(jobs, 4, async (j) => {
     try { const items = await j.run(); report.push(`✅ ${j.label}: ${items.length}`); return items; }
@@ -77,8 +77,8 @@ async function main() {
     if (seenUrl.has(u) || seenHead.has(h) || shown.urls.has(u) || shown.heads.has(h)) return false;
     seenUrl.add(u); seenHead.add(h); return true;
   });
-  // Outlet feeds first (they carry their own teasers), then most recent.
-  items.sort((a, b) => Number(a.fromGoogleNews) - Number(b.fromGoogleNews) || Date.parse(b.published) - Date.parse(a.published));
+  // Most recent first.
+  items.sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
   items = items.slice(0, Math.round(S.maxCandidates * 1.5));
   log(`After removing duplicates: ${items.length}`);
 
@@ -97,7 +97,9 @@ async function main() {
     const sourceText = parts.length === 2 && (normalize(parts[0]).includes(normalize(parts[1])) || normalize(parts[1]).includes(normalize(parts[0])))
       ? (parts[0].length >= parts[1].length ? parts[0] : parts[1])
       : parts.join('\n');
-    if (sourceText.length < S.minSourceTextCharacters) { noText++; return null; }
+    // Too short, or only repeating the headline: nothing to summarize from. Exclude.
+    const addsNothing = normalize(sourceText).replace(normalize(r.headline), '').trim().length < 30;
+    if (sourceText.length < S.minSourceTextCharacters || addsNothing) { noText++; return null; }
     return { id: '', headline: r.headline, headlineLang: r.headlineLang, outlet: r.outlet, url: page?.finalUrl ?? url, published: r.published, teaser: r.teaser, sourceText };
   });
   // Second pass on duplicates, now that real addresses are known.
@@ -106,10 +108,12 @@ async function main() {
     .filter((c) => { const u = normalizeUrl(c.url); if (seenFinal.has(u) || shown.urls.has(u)) return false; seenFinal.add(u); return true; })
     .slice(0, S.maxCandidates)
     .map((c, i) => ({ ...c, id: `c${i + 1}` }));
-  log(`Candidates with the outlet's own text: ${candidates.length} (Google link not resolved: ${resolveFailed}, no description: ${noText})`);
+  log(`Candidates with the outlet's own text: ${candidates.length} (Google link not resolved: ${resolveFailed}, description missing or only repeating the headline: ${noText})`);
+  const bySource = candidates.reduce<Record<string, number>>((m, c) => ((m[c.outlet] = (m[c.outlet] ?? 0) + 1), m), {});
+  log('Candidates by outlet: ' + Object.entries(bySource).sort((a, b) => b[1] - a[1]).map(([o, n]) => `${o} ${n}`).join(', '));
 
   if (collectOnly) {
-    for (const c of candidates.slice(0, 10)) log(`\n[${c.outlet}] ${c.headline}\n  ${c.url}\n  ${c.sourceText.slice(0, 200)}`);
+    for (const c of candidates.slice(0, 15)) log(`\n[${c.outlet}] ${c.headline}\n  ${c.url}\n  ${c.sourceText.slice(0, 200)}`);
     return;
   }
   if (!candidates.length) { log('Nothing to review today.'); return finish(0, ''); }

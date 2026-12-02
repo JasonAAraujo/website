@@ -20,18 +20,59 @@
     ]
   },
   "feeds": [
-    { "outlet": "la diaria", "lang": "es", "url": "https://ladiaria.com.uy/feeds/articulos/" },
-    { "outlet": "El Observador", "lang": "es", "url": "https://www.elobservador.com.uy/rss/pages/home.xml" },
-    { "outlet": "Búsqueda", "lang": "es", "url": "https://www.busqueda.com.uy/rss" },
-    { "outlet": "El País", "lang": "es", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada" },
-    { "outlet": "Página/12", "lang": "es", "url": "https://www.pagina12.com.ar/rss/portada" },
-    { "outlet": "Infobae", "lang": "es", "url": "https://www.infobae.com/arc/outboundfeeds/rss/" },
-    { "outlet": "The Conversation (español)", "lang": "es", "url": "https://theconversation.com/es/articles.atom" },
-    { "outlet": "The Guardian", "lang": "en", "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss" },
-    { "outlet": "MIT Technology Review", "lang": "en", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed" },
-    { "outlet": "Rest of World", "lang": "en", "url": "https://restofworld.org/feed/latest/" },
-    { "outlet": "The Conversation", "lang": "en", "url": "https://theconversation.com/global/articles.atom" },
-    { "outlet": "Wired", "lang": "en", "url": "https://www.wired.com/feed/tag/ai/latest/rss" }
+    {
+      "outlet": "la diaria",
+      "lang": "es",
+      "url": "https://ladiaria.com.uy/feeds/articulos/"
+    },
+    {
+      "outlet": "El Observador",
+      "lang": "es",
+      "url": "https://www.elobservador.com.uy/rss/pages/home.xml"
+    },
+    {
+      "outlet": "El País",
+      "lang": "es",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
+    },
+    {
+      "outlet": "Infobae",
+      "lang": "es",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/"
+    },
+    {
+      "outlet": "The Conversation (español)",
+      "lang": "es",
+      "url": "https://theconversation.com/es/articles.atom"
+    },
+    {
+      "outlet": "The Guardian",
+      "lang": "en",
+      "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "aiOnly": true
+    },
+    {
+      "outlet": "MIT Technology Review",
+      "lang": "en",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "aiOnly": true
+    },
+    {
+      "outlet": "Rest of World",
+      "lang": "en",
+      "url": "https://restofworld.org/feed/latest/"
+    },
+    {
+      "outlet": "The Conversation",
+      "lang": "en",
+      "url": "https://theconversation.com/global/articles.atom"
+    },
+    {
+      "outlet": "Wired",
+      "lang": "en",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "aiOnly": true
+    }
   ],
   "settings": {
     "hoursBack": 36,
@@ -40,5 +81,6 @@
     "daysToRememberShownStories": 7,
     "maxTeaserCharacters": 600,
     "minSourceTextCharacters": 60
-  }
+  },
+  "_feeds_readme": "Feeds marked \"aiOnly\": true are already about AI; from the others, only stories mentioning AI are kept."
 }
