@@ -165,8 +165,16 @@ async function main() {
       summary_en: p.sentences.map((s) => s.en).join(' '),
     })),
   };
+  // If today already has approved items (a second run on the same day),
+  // add the new ones after them instead of replacing them.
   fs.mkdirSync(NEWS_DIR, { recursive: true });
-  fs.writeFileSync(path.join(NEWS_DIR, `${today}.json`), JSON.stringify(day, null, 2) + '\n');
+  const dayFile = path.join(NEWS_DIR, `${today}.json`);
+  if (fs.existsSync(dayFile)) {
+    const earlier = JSON.parse(fs.readFileSync(dayFile, 'utf8')) as { items: NewsItem[] };
+    const known = new Set(earlier.items.map((it) => normalizeUrl(it.url)));
+    day.items = [...earlier.items, ...day.items.filter((it) => !known.has(normalizeUrl(it.url)))];
+  }
+  fs.writeFileSync(dayFile, JSON.stringify(day, null, 2) + '\n');
 
   // Write the review notes for the proposal.
   const quote = (s: string) => '> ' + s.replace(/\n/g, ' ');
