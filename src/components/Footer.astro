@@ -2,8 +2,9 @@
 import { Image } from 'astro:assets';
 import LangSwitch from './LangSwitch.astro';
 import logo from '../assets/brand/logo-iea.png';
-// Social icons: X from Simple Icons (public domain, CC0); LinkedIn drawn for this site.
+// Social icons: X and YouTube from Simple Icons (public domain, CC0); LinkedIn drawn for this site.
 import xIcon from '../assets/icons/x.svg?raw';
+import youtubeIcon from '../assets/icons/youtube.svg?raw';
 import linkedinIcon from '../assets/icons/linkedin.svg?raw';
 import { ui, routes, type Lang } from '../i18n/ui';
 import { url } from '../lib/url';
@@ -45,6 +46,7 @@ const l = t.footerLinks;
       <div class="social-links">
         <a class="social-link" href="https://x.com/ieamontevideo" aria-label="X: @ieamontevideo"><span class="social-icon" set:html={xIcon} /><span>@ieamontevideo</span></a>
         <a class="social-link" href="https://www.linkedin.com/company/instituto-de-estudios-avanzados-de-montevideo/" aria-label="LinkedIn: Instituto de Estudios Avanzados de Montevideo"><span class="social-icon" set:html={linkedinIcon} /><span>LinkedIn</span></a>
+        <a class="social-link" href="https://www.youtube.com/@ieamontevideo" aria-label="YouTube: @ieamontevideo"><span class="social-icon" set:html={youtubeIcon} /><span>YouTube</span></a>
       </div>
     </div>
   </div>
