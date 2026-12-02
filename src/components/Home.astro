@@ -49,7 +49,7 @@ const featuredEvent = upcoming ?? events.at(-1);
         <span class="card-text">{t.featuredProgramText}</span>
         <span class="card-link">{t.readProgram}</span>
       </a>
-      {visible.journal && (
+      {visible.journalOnHomepage && (
         <a class="card" href={url(routes.journal[lang])}>
           <div class="card-image card-image-dark"><Illustration name="journal" lang={lang} /></div>
           <span class="card-label">{t.nav.journal}</span>
@@ -90,7 +90,7 @@ const featuredEvent = upcoming ?? events.at(-1);
     <EventList lang={lang} limit={3} />
   </section>
 
-  {visible.journal && (
+  {visible.journalOnHomepage && (
   <section class="rule-top">
     <div class="container section-block">
       <div class="section-head">
