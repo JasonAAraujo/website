@@ -5,8 +5,8 @@ title: About the Institute
 description: The Institute for Advanced Studies of Montevideo, between Montevideo and Los Angeles.
 ---
 
-The Institute for Advanced Studies of Montevideo fosters research networks and the internationalization of research, with openness to the local sphere and attention to global problems that have a national impact.
+The Institute for Advanced Studies of Montevideo (IEA Montevideo) is a research center created to promote interdisciplinary dialogue on fundamental contemporary questions.
 
-It seeks to build a community that encourages dialogue and exchange on a multicultural scale, guided by a Scientific Council that shapes its agenda of research and of scientific and artistic activities.
+It is committed to fostering the establishment of research networks and the internationalization of research. Its task is also to encourage openness to the local sphere, reflecting its concern with global problems that have a national impact. It aims to build a community that encourages dialogue and exchange on a multicultural scale.
 
-> Pending: history of the Institute, its locations and how it works.
+It has a renowned Scientific Council, which ensures a high-level agenda of research and of scientific and artistic activities.
