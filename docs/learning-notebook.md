@@ -203,6 +203,7 @@ you do not need to start over.
 |---|---|
 | `## Guillermo Giucci` | a heading (with a black line above it on our site) |
 | `**Director**` | **bold** |
+| `![Retrato de Guillermo Giucci](../../../assets/people/guillermo-giucci.jpg)` | a photo; the words in `[ ]` describe it for blind visitors |
 
 **Seeing an old version after a change?** Browsers keep saved copies of
 pages for up to 10 minutes. The reliable check is the **Actions** tab: a
@@ -239,3 +240,4 @@ private window.
 - **Merge:** approving a pull request, so its changes join `main` and go live.
 - **Diff:** the red/green view showing exactly what a change removes and adds.
 - **Cache:** a saved copy of a page that a browser reuses for a while, so an update can take a few minutes to appear.
+- **Alt text:** the short description of an image, read aloud by screen readers and shown if the image fails to load.
