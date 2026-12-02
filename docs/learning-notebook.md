@@ -215,6 +215,54 @@ private window.
 
 ---
 
+## Stage 5 — Your address (ieamontevideo.org)
+
+**DNS is the internet's address book.** People type a name
+(ieamontevideo.org); computers need a number (the address of a server).
+The company where the domain was bought (Porkbun) keeps the Institute's
+entry. Each line in it is a *record*:
+
+| Record | What it does | Ours |
+|---|---|---|
+| **A** | points the bare name to a server's number | 4 lines → GitHub (185.199.108–111.153) |
+| **CNAME** | points a name to another name | `www` → jasonaaraujo.github.io |
+| **MX** | says where email for the domain goes | Porkbun's forwarding (**never touch**) |
+| **TXT** | a note others can check | email anti-spam (SPF), and GitHub's proof of ownership |
+
+**What we did, in order:**
+1. Proved to GitHub that we own the domain (a TXT record), so nobody else
+   can attach it to their site.
+2. Changed only the website records (A and www), leaving email alone.
+3. Told the project its address (Settings → Pages → Custom domain).
+4. Rebuilt the site for the new address (a proposal, merged last).
+5. Waited for the change to spread, then switched on HTTPS (the padlock),
+   so visitors' connections are encrypted.
+
+**Changes take time to spread.** Each DNS record has a TTL ("time to
+live", 600 seconds = 10 minutes for us): how long other computers may keep
+the old answer. Some visitors see the old site for a while; that is normal.
+
+**Email forwarding** (Porkbun): messages to info@, jason@ and giucci@ are
+passed on to personal inboxes. To add an address: Porkbun → Domain
+Management → the envelope icon on ieamontevideo.org → add a forward.
+After any change, test by sending a message from another account.
+
+**Our accounts, for the record:**
+
+| | Address |
+|---|---|
+| Website | https://ieamontevideo.org |
+| Domain and email forwarding | Porkbun |
+| Code and publishing | github.com/JasonAAraujo/website |
+| LinkedIn | linkedin.com/company/instituto-de-estudios-avanzados-de-montevideo |
+| YouTube | youtube.com/@ieamontevideo (Brand Account) |
+| X | x.com/ieamontevideo |
+
+Each account should have **a second administrator**, so access never
+depends on one person.
+
+---
+
 ## Glossary
 
 - **Repository (repo):** the project folder on GitHub, with its full history.
@@ -243,3 +291,8 @@ private window.
 - **Diff:** the red/green view showing exactly what a change removes and adds.
 - **Cache:** a saved copy of a page that a browser reuses for a while, so an update can take a few minutes to appear.
 - **Alt text:** the short description of an image, read aloud by screen readers and shown if the image fails to load.
+- **Domain:** the Institute's name on the internet, ieamontevideo.org.
+- **DNS record:** one line in the domain's "address book" (A, CNAME, MX, TXT).
+- **HTTPS:** an encrypted connection between visitor and site, shown by a padlock.
+- **TTL:** how long other computers may remember an old DNS answer.
+- **Email forwarding:** passing messages sent to one address on to another inbox.
