@@ -141,8 +141,14 @@ export async function resolveGoogleNewsUrl(gnUrl: string): Promise<string | null
   }
 }
 
+/** Is this outlet "name" really a web address, e.g. "https://example.com/" or "www.example.com"? */
+export const looksLikeAddress = (s: string) => /^https?:\/\//i.test(s) || /^[\w-]+(\.[\w-]+)+\/?$/.test(s.trim());
+
+/** A web address as a short readable name: "https://www.example.com/" -> "example.com". */
+export const bareDomain = (s: string) => s.trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/\/.*$/, '');
+
 /** The article page's own short description, from the <head> only. */
-export async function fetchPageDescription(url: string): Promise<{ description: string; finalUrl: string } | null> {
+export async function fetchPageDescription(url: string): Promise<{ description: string; finalUrl: string; siteName: string } | null> {
   try {
     const html = await fetchText(url, {}, 15000, 600_000);
     const head = html.split(/<\/head>/i)[0];
@@ -160,7 +166,7 @@ export async function fetchPageDescription(url: string): Promise<{ description: 
     };
     const canonical = head.match(/<link[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)?.[1];
     const description = get('og:description') || get('description') || get('twitter:description');
-    return { description, finalUrl: canonical && canonical.startsWith('http') ? canonical : url };
+    return { description, finalUrl: canonical && canonical.startsWith('http') ? canonical : url, siteName: get('og:site_name') };
   } catch {
     return null;
   }

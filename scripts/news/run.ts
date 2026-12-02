@@ -12,7 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import config from './config.json' with { type: 'json' };
 import type { Candidate, Lang, NewsItem, Proposal } from './types';
-import { fetchFeed, fetchGoogleNews, fetchPageDescription, resolveGoogleNewsUrl, type RawItem } from './fetch';
+import { bareDomain, fetchFeed, fetchGoogleNews, fetchPageDescription, looksLikeAddress, resolveGoogleNewsUrl, type RawItem } from './fetch';
 import { automaticChecks, headlineKey, normalize, normalizeUrl } from './checks';
 import { loadThemes, selectionSystemPrompt } from './prompts';
 import { selectItems, verifyItems, Anthropic } from './claude';
@@ -101,7 +101,12 @@ async function main() {
     // Too short, or only repeating the headline: nothing to summarize from. Exclude.
     const addsNothing = normalize(sourceText).replace(normalize(r.headline), '').trim().length < 30;
     if (sourceText.length < S.minSourceTextCharacters || addsNothing) { noText++; return null; }
-    return { id: '', headline: r.headline, headlineLang: r.headlineLang, outlet: r.outlet, url: page?.finalUrl ?? url, published: r.published, teaser: r.teaser, sourceText };
+    // Some sources list the outlet as a web address: use the site's own name
+    // (og:site_name), or else the bare domain, e.g. "inteligenciaargentina.ar".
+    const outlet = looksLikeAddress(r.outlet)
+      ? (page?.siteName && !looksLikeAddress(page.siteName) ? page.siteName : bareDomain(r.outlet))
+      : r.outlet;
+    return { id: '', headline: r.headline, headlineLang: r.headlineLang, outlet, url: page?.finalUrl ?? url, published: r.published, teaser: r.teaser, sourceText };
   });
   // Second pass on duplicates, now that real addresses are known.
   const seenFinal = new Set<string>();
