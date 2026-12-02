@@ -8,7 +8,7 @@ import { z } from 'astro/zod';
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
   schema: z.object({
-    key: z.enum(['research', 'journal', 'events', 'news', 'about', 'community', 'support', 'contact']),
+    key: z.enum(['research', 'researchClosing', 'journal', 'events', 'news', 'about', 'community', 'support', 'contact']),
     label: z.string().optional(),   // small lowercase label above the title
     title: z.string(),
     description: z.string(),        // one sentence, shown in search results
