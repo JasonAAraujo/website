@@ -1,9 +1,13 @@
 # Publishes the website every time something changes on the "main" branch.
+# Also runs every 6 hours as a safety net, in case GitHub ever skips the
+# signal after a merge: the site then catches up on its own.
 name: Publish website
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '43 */6 * * *'   # 00:43, 06:43, 12:43 and 18:43 UTC
   workflow_dispatch:
 
 permissions:

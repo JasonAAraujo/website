@@ -303,6 +303,12 @@ in the proposal, or edit the day's file in "Files changed".
 Actions → `ANTHROPIC_API_KEY`). Nobody can read it back, not even you;
 it can only be replaced. A monthly limit is set in console.anthropic.com.
 
+**If a merged change does not appear on the site:** first check a private
+window (the browser may show a saved copy). If it is still missing after 10
+minutes, open Actions → "Publish website": if there is no run for your
+merge, click "Run workflow". In any case the site republishes itself every
+6 hours, so it always catches up.
+
 **Running it by hand:** Actions tab → "Daily news" → "Run workflow".
 Choose `collect-only` to test the sources without using Claude.
 
