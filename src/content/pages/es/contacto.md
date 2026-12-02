@@ -8,3 +8,5 @@ description: Cómo comunicarse con el Instituto de Estudios Avanzados de Montevi
 Correo electrónico: [info@ieamontevideo.org](mailto:info@ieamontevideo.org)
 
 X: [@ieamontevideo](https://x.com/ieamontevideo)
+
+LinkedIn: [Instituto de Estudios Avanzados de Montevideo](https://www.linkedin.com/company/instituto-de-estudios-avanzados-de-montevideo/)
