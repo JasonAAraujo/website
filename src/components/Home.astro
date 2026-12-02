@@ -46,7 +46,6 @@ const featuredEvent = upcoming ?? events.at(-1);
         <div class="card-image card-image-dark"><Illustration name="program" lang={lang} /></div>
         <span class="card-label">{t.featuredProgramLabel}</span>
         <span class="card-title">{t.featuredProgramTitle}</span>
-        <span class="card-text">{t.featuredProgramText}</span>
         <span class="card-link">{t.readProgram}</span>
       </a>
       {visible.journalOnHomepage && (
@@ -75,7 +74,6 @@ const featuredEvent = upcoming ?? events.at(-1);
       <div class="stack">
         <p class="section-label">{t.programLabel}</p>
         <h2 class="serif-title">{t.featuredProgramTitle}</h2>
-        <p class="panel-text">{t.featuredProgramText}</p>
         <a class="strong-link" href={url(routes.research[lang])}>{t.readProgram}</a>
       </div>
       <ProgramSections lang={lang} />
