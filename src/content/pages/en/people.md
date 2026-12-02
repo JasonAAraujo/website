@@ -17,6 +17,6 @@ You can reach out to Guillermo at [giucci@ieamontevideo.org](mailto:giucci@ieamo
 
 **International Director**
 
-Jason is the International Director of the Instituto de Estudios Avanzados de Montevideo. He is completing a Ph.D. in the Department of Comparative Literature at UCLA where he works across a number of field formations including world literature, translation studies, health humanities, pedagogy, and artificial intelligence.
+Jason is the International Director of the Instituto de Estudios Avanzados de Montevideo. He holds a Ph.D. in Comparative Literature from UCLA and serves as Assistant Director for the Undergraduate Research Center–Humanities, Arts, and Social Sciences at UCLA. He works across a number of field formations including world literature, translation studies, health humanities, pedagogy, and artificial intelligence.
 
 You can reach out to Jason at [jason@ieamontevideo.org](mailto:jason@ieamontevideo.org)
