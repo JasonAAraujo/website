@@ -79,12 +79,17 @@ export async function fetchGoogleNews(query: string, lang: Lang): Promise<RawIte
 }
 
 /** An outlet's own RSS or Atom feed. Only the short description is kept, never full content. */
-export async function fetchFeed(feed: { outlet: string; lang: Lang; url: string }, maxTeaser: number): Promise<RawItem[]> {
+/** Does a headline or teaser mention artificial intelligence? Used to filter general feeds. */
+const AI_WORDS_ANY_CASE = /\b(inteligencia artificial|artificial intelligence|chatbots?|chatgpt|openai|anthropic|modelos? de lenguaje|large language models?|language models?|machine learning|aprendizaje automático|deepfakes?|algoritmos?|algorithms?|generativ[ao]s?|generative)\b/i;
+const AI_WORDS_EXACT_CASE = /\b(IA|AI|A\.I\.|LLMs?)\b/;
+export const mentionsAI = (s: string) => AI_WORDS_ANY_CASE.test(s) || AI_WORDS_EXACT_CASE.test(s);
+
+export async function fetchFeed(feed: { outlet: string; lang: Lang; url: string; aiOnly?: boolean }, maxTeaser: number): Promise<RawItem[]> {
   const xml = parser.parse(await fetchText(feed.url));
   const rssItems = asArray(xml?.rss?.channel?.item);
   const atomItems = asArray(xml?.feed?.entry);
   const items = rssItems.length ? rssItems : atomItems;
-  return items.map((it: any) => {
+  const all = items.map((it: any) => {
     const link = typeof it.link === 'string' ? it.link
       : asArray(it.link).find((l: any) => !l['@_rel'] || l['@_rel'] === 'alternate')?.['@_href'] ?? '';
     // "description" (RSS) or "summary" (Atom) only. "content:encoded"/"content" hold article text: ignored.
@@ -101,6 +106,8 @@ export async function fetchFeed(feed: { outlet: string; lang: Lang; url: string 
       fromGoogleNews: false,
     };
   });
+  // General feeds carry all the outlet's news: keep only stories about AI.
+  return feed.aiOnly ? all : all.filter((r) => mentionsAI(`${r.headline} ${r.teaser}`));
 }
 
 /**
