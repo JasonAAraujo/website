@@ -318,3 +318,38 @@ a:hover { color: var(--color-link-hover); }
 .prose h2 + h3 { border-top: none; padding-top: 0; margin-top: 8px; }
 .prose strong { font-weight: 600; color: var(--color-ink); }
 .prose p a { font-size: inherit; font-weight: inherit; }
+
+/* ---------------------------------------------------------------------
+   10. Portraits in page text
+   In Markdown, ![description](path-to-photo.jpg) on its own line
+   places a photo; text then flows beside it.
+   --------------------------------------------------------------------- */
+.prose p:has(> img:only-child) {
+  float: left;
+  width: 180px;
+  margin: 6px 28px 12px 0;
+}
+.prose p > img:only-child {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.prose h2, .prose h3 { clear: both; }
+.prose::after { content: ""; display: block; clear: both; }
+/* On phones, the photo sits above the text instead of beside it. */
+@media (max-width: 560px) {
+  .prose p:has(> img:only-child) { float: none; width: 160px; margin: 0; }
+}
+/* Page text uses normal flow (not a column layout), so photos can
+   sit beside the text. */
+.page-body .prose { display: block; }
+.page-body .prose > p,
+.page-body .prose > blockquote { margin: 0 0 18px; }
+.page-body .prose > h2 { margin-bottom: 20px; }
+.page-body .prose > h3 { margin-bottom: 16px; }
+.page-body .prose > h2 + h3 { margin-top: 8px; }
+@media (max-width: 560px) {
+  .page-body .prose p:has(> img:only-child) { margin: 0 0 16px; }
+}
