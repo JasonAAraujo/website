@@ -293,6 +293,19 @@ a:hover { color: var(--color-link-hover); }
 .footer-column { display: flex; flex-direction: column; gap: 10px; }
 .footer-column a { text-decoration: none; }
 .footer-heading { font-size: 14px; color: var(--color-muted); }
+/* Daily news (Noticias). */
+.news-block { padding-top: 0; }
+.news-list { margin: 0; padding: 0; list-style: none; max-width: 860px; }
+.news-item { padding: 24px 0; border-top: 1px solid var(--color-rule); }
+.news-item:first-child { border-top-color: var(--color-ink); }
+.news-themes { margin: 0 0 6px; font-size: 13px; color: var(--color-muted); }
+.news-headline { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.25; }
+.news-headline a { text-decoration: none; }
+.news-headline a:hover { text-decoration: underline; }
+.news-meta { margin: 6px 0 10px; font-size: 14px; color: var(--color-muted); }
+.news-summary { margin: 0; color: var(--color-body); }
+.news-note { margin-top: 24px; font-size: 14px; color: var(--color-muted); max-width: 860px; }
+.news-archive ul { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
 /* X and LinkedIn, with their icons. */
 .social-links { display: flex; flex-direction: column; gap: 10px; }
 .social-link { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }

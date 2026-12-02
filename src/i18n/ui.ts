@@ -77,6 +77,10 @@ export const ui = {
     backToProgram: '← Programa 2027-2028',
     noEvents: 'Todavía no hay eventos publicados.',
     switchTo: 'English',
+    comingSoon: 'Próximamente.',
+    newsOf: 'selección del',
+    newsArchive: 'días anteriores',
+    newsNote: 'Resúmenes del Instituto basados únicamente en el texto publicado por cada medio. Los titulares se muestran en su idioma original.',
     pending: 'Pendiente',
   },
   en: {
@@ -128,6 +132,10 @@ export const ui = {
     backToProgram: '← 2027-2028 program',
     noEvents: 'No events have been published yet.',
     switchTo: 'Español',
+    comingSoon: 'Coming soon.',
+    newsOf: 'selection of',
+    newsArchive: 'earlier days',
+    newsNote: 'Summaries by the Institute, based solely on text published by each outlet. Headlines are shown in their original language.',
     pending: 'Pending',
   },
 } as const;
