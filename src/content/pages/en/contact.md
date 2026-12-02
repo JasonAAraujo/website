@@ -8,3 +8,5 @@ description: How to get in touch with the Institute for Advanced Studies of Mont
 Email: [info@ieamontevideo.org](mailto:info@ieamontevideo.org)
 
 X: [@ieamontevideo](https://x.com/ieamontevideo)
+
+LinkedIn: [Instituto de Estudios Avanzados de Montevideo](https://www.linkedin.com/company/147050659/)
