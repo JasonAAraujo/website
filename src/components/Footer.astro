@@ -25,7 +25,10 @@ const l = t.footerLinks;
       <span class="footer-heading">{t.footerInstitute}</span>
       <a href={url(routes.about[lang])}>{l.about}</a>
       <a href={url(routes.community[lang])}>{l.community}</a>
+      {/* Scientific Council link: hidden while the Council is being formed.
+          To show it again, remove these comment marks around the next line.
       <a href={url(routes.community[lang]) + t.councilAnchor}>{l.council}</a>
+      */}
       <a href={url(routes.support[lang])}>{l.support}</a>
       <a href={url(routes.contact[lang])}>{l.contact}</a>
     </div>

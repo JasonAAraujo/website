@@ -25,6 +25,4 @@ Contacto: [jason@ieamontevideo.org](mailto:jason@ieamontevideo.org)
 
 ## Consejo Científico
 
-El Consejo Científico orienta la agenda de investigación y de actividades científicas y artísticas del Instituto.
-
-> Pendiente: integrantes del Consejo, con nombre e institución.
+El Instituto está conformando su Consejo Científico, que orientará su agenda de investigación y de actividades científicas y artísticas.
