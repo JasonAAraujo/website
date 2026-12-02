@@ -165,6 +165,47 @@ these should remain when the site moves to ieamontevideo.org (Stage 5).
 
 ---
 
+## Stage 4 — Proposals and approval
+
+**Two ways to save a change:**
+
+| Way | What happens | Use it for |
+|---|---|---|
+| Commit directly to `main` | The change goes live about a minute later | tiny, safe fixes (a typo) |
+| Propose it (pull request) | Nothing goes live until someone approves | anything that deserves a second look, and the daily news |
+
+**Branch:** a separate copy of the project where a change waits without
+touching the live site. The live site is always built from `main`.
+
+**Pull request (PR):** a request to bring a branch into `main`. It shows
+exactly what would change and waits for approval. (The name means "please
+*pull* my changes in".)
+
+**Reading the changes ("Files changed" tab):**
+- lines in **red**, starting with `-`, are being **removed**;
+- lines in **green**, starting with `+`, are being **added**.
+
+**Merge:** approving a pull request. The branch joins `main` and the
+publishing robot updates the site. After merging, GitHub offers
+**Delete branch**; it is safe to click, because the history stays in `main`.
+
+**Asking for changes:** if something in a proposal is wrong, say so (to
+Claude, or as a comment on the pull request). The same proposal is updated;
+you do not need to start over.
+
+**Our first two proposals:**
+[#1](https://github.com/JasonAAraujo/website/pull/1) (Acerca) and
+[#2](https://github.com/JasonAAraujo/website/pull/2) (Personas).
+
+**More Markdown:**
+
+| You type | You get |
+|---|---|
+| `## Guillermo Giucci` | a heading (with a black line above it on our site) |
+| `**Director**` | **bold** |
+
+---
+
 ## Glossary
 
 - **Repository (repo):** the project folder on GitHub, with its full history.
@@ -187,3 +228,7 @@ these should remain when the site moves to ieamontevideo.org (Stage 5).
 - **Frontmatter:** the details block between `---` lines at the top of a Markdown file.
 - **Collection:** a folder of similar content files (pages, program sections, events).
 - **URL / address:** where a page lives on the internet, e.g. `/en/about/`.
+- **Branch:** a separate working copy of the project; the live site is built from `main`.
+- **Pull request (PR):** a proposal to bring a branch's changes into `main`, waiting for approval.
+- **Merge:** approving a pull request, so its changes join `main` and go live.
+- **Diff:** the red/green view showing exactly what a change removes and adds.
