@@ -52,7 +52,8 @@ async function collect(): Promise<{ raw: RawItem[]; report: string[] }> {
       config.googleNews[lang].map((q) => ({ label: `Google News (${lang}): ${q}`, run: () => fetchGoogleNews(q, lang) }))),
     ...config.feeds.map((f) => ({ label: `Feed: ${f.outlet}`, run: () => fetchFeed(f as { outlet: string; lang: Lang; url: string; aiOnly?: boolean }, S.maxTeaserCharacters) })),
   ];
-  const results = await inBatches(jobs, 4, async (j) => {
+  // Two at a time, so Google News does not see a burst of searches.
+  const results = await inBatches(jobs, 2, async (j) => {
     try { const items = await j.run(); report.push(`✅ ${j.label}: ${items.length}`); return items; }
     catch (e) { report.push(`❌ ${j.label}: ${(e as Error).message}`); return []; }
   });
