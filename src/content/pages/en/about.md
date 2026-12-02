@@ -9,4 +9,4 @@ The Institute for Advanced Studies of Montevideo (IEA Montevideo) is a research 
 
 It is committed to fostering the establishment of research networks and the internationalization of research. Its task is also to encourage openness to the local sphere, reflecting its concern with global problems that have a national impact. It aims to build a community that encourages dialogue and exchange on a multicultural scale.
 
-It has a renowned Scientific Council, which ensures a high-level agenda of research and of scientific and artistic activities.
+It is forming a Scientific Council, which will guide a high-level agenda of research and of scientific and artistic activities.

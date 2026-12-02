@@ -25,6 +25,4 @@ You can reach out to Jason at [jason@ieamontevideo.org](mailto:jason@ieamontevid
 
 ## Scientific Council
 
-The Scientific Council shapes the Institute's agenda of research and of scientific and artistic activities.
-
-> Pending: members of the Council, with name and institution.
+The Institute is forming its Scientific Council, which will shape its agenda of research and of scientific and artistic activities.
