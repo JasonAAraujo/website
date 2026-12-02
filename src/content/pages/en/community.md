@@ -13,7 +13,7 @@ description: The leadership and Scientific Council of the Institute for Advanced
 
 **Director**
 
-Guillermo is the Director of the Instituto de Estudios Avanzados de Montevideo. He received his Ph.D. from Stanford University and has taught extensively throughout the U.S., Latin America, and Europe. His book *The Interior Journey* was recently published by Fondo Cultura Económica (Argentina). In 2023 he was a senior resident at the Instituto de Estudios Avanzados del Litoral (Santa Fe, Argentina). His present research focuses on what makes us human.
+Guillermo is the Director of the Instituto de Estudios Avanzados de Montevideo. He received his Ph.D. from Stanford University and has taught extensively throughout the U.S., Latin America, and Europe. His book *The Interior Journey* was recently published by Fondo de Cultura Económica (Argentina). In 2023 he was a senior resident at the Instituto de Estudios Avanzados del Litoral (Santa Fe, Argentina). His present research focuses on what makes us human.
 
 You can reach out to Guillermo at [giucci@ieamontevideo.org](mailto:giucci@ieamontevideo.org)
 
