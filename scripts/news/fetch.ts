@@ -62,7 +62,11 @@ const asArray = <T>(x: T | T[] | undefined): T[] => (x === undefined ? [] : Arra
 export async function fetchGoogleNews(query: string, lang: Lang): Promise<RawItem[]> {
   const region = lang === 'es' ? 'hl=es-419&gl=UY&ceid=UY:es-419' : 'hl=en-US&gl=US&ceid=US:en';
   const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query + ' when:2d')}&${region}`;
-  const xml = parser.parse(await fetchText(url));
+  // Google sometimes answers "too many requests" (HTTP 429): wait and try once more.
+  let text: string;
+  try { text = await fetchText(url); }
+  catch { await new Promise((r) => setTimeout(r, 8000)); text = await fetchText(url); }
+  const xml = parser.parse(text);
   return asArray(xml?.rss?.channel?.item).map((it: any) => {
     const outlet = plainText(it.source) || 'Google News';
     // Google News titles look like "Headline - Outlet": remove the outlet part.
