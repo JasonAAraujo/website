@@ -4,6 +4,7 @@ import LangSwitch from './LangSwitch.astro';
 import logo from '../assets/brand/logo-iea.png';
 import { ui, routes, type Lang } from '../i18n/ui';
 import { url } from '../lib/url';
+import { visible } from '../config/visible';
 interface Props { lang: Lang; alternate: string }
 const { lang, alternate } = Astro.props;
 const t = ui[lang];
@@ -21,7 +22,7 @@ const l = t.footerLinks;
       <span class="footer-heading">{t.footerResearch}</span>
       <a href={url(routes.research[lang])}>{l.program}</a>
       <a href={url(routes.research[lang]) + '#ejes'}>{l.sections}</a>
-      <a href={url(routes.journal[lang])}>{l.journal}</a>
+      {visible.journal && <a href={url(routes.journal[lang])}>{l.journal}</a>}
       <a href={url(routes.events[lang])}>{l.events}</a>
     </div>
     <div class="footer-column">
@@ -32,7 +33,7 @@ const l = t.footerLinks;
           To show it again, remove these comment marks around the next line.
       <a href={url(routes.community[lang]) + t.councilAnchor}>{l.council}</a>
       */}
-      <a href={url(routes.support[lang])}>{l.support}</a>
+      {visible.support && <a href={url(routes.support[lang])}>{l.support}</a>}
       <a href={url(routes.contact[lang])}>{l.contact}</a>
     </div>
     <div class="footer-column">

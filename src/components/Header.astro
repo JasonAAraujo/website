@@ -4,10 +4,12 @@ import LangSwitch from './LangSwitch.astro';
 import logo from '../assets/brand/logo-iea.png';
 import { ui, routes, type Lang, type RouteKey } from '../i18n/ui';
 import { url } from '../lib/url';
+import { visible } from '../config/visible';
 interface Props { lang: Lang; alternate: string; current?: RouteKey }
 const { lang, alternate, current } = Astro.props;
 const t = ui[lang];
-const menu = ['research', 'journal', 'events', 'news', 'about'] as const;
+const menu = (['research', 'journal', 'events', 'news', 'about'] as const)
+  .filter((key) => visible[key as keyof typeof visible] !== false);
 ---
 <a class="announcement" href={url(routes.research[lang])}>{t.announcement} <span>{t.announcementLink}</span></a>
 <header class="site-header">

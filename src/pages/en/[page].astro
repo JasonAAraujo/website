@@ -3,9 +3,10 @@
 import { getCollection } from 'astro:content';
 import SimplePage from '../../components/SimplePage.astro';
 import { routes } from '../../i18n/ui';
+import { visible } from '../../config/visible';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('pages', (e) => e.id.startsWith('en/') && e.data.key !== 'research' && e.data.key !== 'researchClosing');
+  const entries = await getCollection('pages', (e) => e.id.startsWith('en/') && e.data.key !== 'research' && e.data.key !== 'researchClosing' && visible[e.data.key as keyof typeof visible] !== false);
   return entries.map((entry) => ({
     params: { page: routes[entry.data.key].en.split('/').filter(Boolean).at(-1) },
     props: { entry },

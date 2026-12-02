@@ -7,6 +7,7 @@ import ProgramSections from './ProgramSections.astro';
 import EventList from './EventList.astro';
 import { ui, routes, type Lang } from '../i18n/ui';
 import { url, formatDate } from '../lib/url';
+import { visible } from '../config/visible';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -37,6 +38,7 @@ const featuredEvent = upcoming ?? events.at(-1);
     </div>
   </section>
 
+  {visible.featured && (
   <section class="container section-block">
     <p class="section-label">{t.featuredLabel}</p>
     <div class="card-grid">
@@ -47,16 +49,17 @@ const featuredEvent = upcoming ?? events.at(-1);
         <span class="card-text">{t.featuredProgramText}</span>
         <span class="card-link">{t.readProgram}</span>
       </a>
-      <a class="card" href={url(routes.journal[lang])}>
-        <div class="card-image card-image-dark"><Illustration name="journal" lang={lang} /></div>
-        <span class="card-label">{t.nav.journal}</span>
-        <span class="card-title is-pending">{t.featuredJournalTitle}</span>
-        <span class="card-text is-pending">{t.featuredJournalText}</span>
-        <span class="card-link">{t.readMore}</span>
-      </a>
+      {visible.journal && (
+        <a class="card" href={url(routes.journal[lang])}>
+          <div class="card-image card-image-dark"><Illustration name="journal" lang={lang} /></div>
+          <span class="card-label">{t.nav.journal}</span>
+          <span class="card-title is-pending">{t.featuredJournalTitle}</span>
+          <span class="card-text is-pending">{t.featuredJournalText}</span>
+          <span class="card-link">{t.readMore}</span>
+        </a>
+      )}
       {featuredEvent && (
         <a class="card" href={url(routes.events[lang])}>
-          <div class="card-image card-image-empty">{t.eventImage}</div>
           <span class="card-label">{upcoming ? t.nextEvent : t.recentEvent}</span>
           <span class="card-title">{featuredEvent.data.title[lang]}</span>
           <span class="card-text">{formatDate(featuredEvent.data.date, lang)} · {featuredEvent.data.place}</span>
@@ -65,6 +68,7 @@ const featuredEvent = upcoming ?? events.at(-1);
       )}
     </div>
   </section>
+  )}
 
   <section class="panel">
     <div class="container two-columns no-rule">
@@ -86,6 +90,7 @@ const featuredEvent = upcoming ?? events.at(-1);
     <EventList lang={lang} limit={3} />
   </section>
 
+  {visible.journal && (
   <section class="rule-top">
     <div class="container section-block">
       <div class="section-head">
@@ -103,7 +108,9 @@ const featuredEvent = upcoming ?? events.at(-1);
       </div>
     </div>
   </section>
+  )}
 
+  {visible.newsletter && (
   <section class="newsletter">
     <div class="container newsletter-inner">
       <div class="stack-tight">
@@ -115,4 +122,5 @@ const featuredEvent = upcoming ?? events.at(-1);
       </div>
     </div>
   </section>
+  )}
 </Base>
