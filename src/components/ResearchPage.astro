@@ -10,6 +10,9 @@ const t = ui[lang];
 const other: Lang = lang === 'es' ? 'en' : 'es';
 const entry = (await getCollection('pages', (e) => e.id.startsWith(lang + '/') && e.data.key === 'research'))[0];
 const { Content } = await render(entry);
+// The closing text (after the list of sections) lives in its own file.
+const closing = (await getCollection('pages', (e) => e.id.startsWith(lang + '/') && e.data.key === 'researchClosing'))[0];
+const Closing = closing ? (await render(closing)).Content : null;
 ---
 <Base lang={lang} title={entry.data.title} description={entry.data.description} alternate={routes.research[other]} current="research">
   <section class="container page-head">
@@ -23,4 +26,9 @@ const { Content } = await render(entry);
     <p class="section-label">{t.sectionsTitle}</p>
     <ProgramSections lang={lang} />
   </section>
+  {Closing && (
+    <section class="container page-body">
+      <div class="prose"><Closing /></div>
+    </section>
+  )}
 </Base>
