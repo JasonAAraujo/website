@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import LangSwitch from './LangSwitch.astro';
+import logo from '../assets/brand/logo-iea.png';
 import { ui, routes, type Lang } from '../i18n/ui';
 import { url } from '../lib/url';
 interface Props { lang: Lang; alternate: string }
@@ -10,6 +12,7 @@ const l = t.footerLinks;
 <footer class="site-footer">
   <div class="container footer-columns">
     <div class="footer-column">
+      <Image src={logo} alt={t.fullName} width={130} densities={[1, 2]} class="footer-logo" />
       <span class="brand-name">{t.siteName}</span>
       <span class="footer-text">{t.fullName}</span>
       <span class="footer-text">{t.cities}</span>

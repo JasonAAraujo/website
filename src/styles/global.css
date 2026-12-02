@@ -353,3 +353,11 @@ a:hover { color: var(--color-link-hover); }
 @media (max-width: 560px) {
   .page-body .prose p:has(> img:only-child) { margin: 0 0 16px; }
 }
+
+/* ---------------------------------------------------------------------
+   11. Logo
+   --------------------------------------------------------------------- */
+.brand { align-items: center; }
+.brand-with-logo { display: inline-flex; align-items: center; gap: 12px; }
+.brand-logo { display: block; height: 48px; width: auto; }
+.footer-logo { display: block; width: 130px; height: auto; margin-bottom: 8px; }
