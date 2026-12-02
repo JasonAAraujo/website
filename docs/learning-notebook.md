@@ -158,6 +158,7 @@ English texts in `en/` folders. Spanish pages are at the main address
 | menu words, buttons, homepage text | `src/i18n/ui.ts` |
 | page addresses | the `routes` list at the top of `src/i18n/ui.ts` |
 | colours, fonts, spacing | `src/styles/global.css` |
+| a wide photo under a page's title | add `photo:` and `photoAlt:` to the page's details; put the photo in `src/assets/photos/` |
 | show or hide whole sections (Revista, Noticias, Apoyar, newsletter...) | `src/config/visible.ts`: change `false` to `true` |
 
 **Pending text.** Wherever real content is still missing, there is either a
