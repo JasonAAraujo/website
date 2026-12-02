@@ -1,11 +1,13 @@
 ---
-key: people
+key: community
 label: institute
-title: People
-description: The people of the Institute for Advanced Studies of Montevideo.
+title: Community
+description: The leadership and Scientific Council of the Institute for Advanced Studies of Montevideo.
 ---
 
-## Guillermo Giucci
+## Leadership
+
+### Guillermo Giucci
 
 **Director**
 
@@ -13,10 +15,16 @@ Guillermo is the Director of the Instituto de Estudios Avanzados de Montevideo. 
 
 You can reach out to Guillermo at [giucci@ieamontevideo.org](mailto:giucci@ieamontevideo.org)
 
-## Jason Araújo
+### Jason Araújo
 
 **International Director**
 
 Jason is the International Director of the Instituto de Estudios Avanzados de Montevideo. He holds a Ph.D. in Comparative Literature from UCLA and serves as Assistant Director for the Undergraduate Research Center–Humanities, Arts, and Social Sciences at UCLA. He works across a number of field formations including world literature, translation studies, health humanities, pedagogy, and artificial intelligence.
 
 You can reach out to Jason at [jason@ieamontevideo.org](mailto:jason@ieamontevideo.org)
+
+## Scientific Council
+
+The Scientific Council shapes the Institute's agenda of research and of scientific and artistic activities.
+
+> Pending: members of the Council, with name and institution.

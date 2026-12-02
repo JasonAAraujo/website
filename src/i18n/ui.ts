@@ -15,8 +15,7 @@ export const routes = {
   events:   { es: '/eventos/',             en: '/en/events/' },
   news:     { es: '/noticias/',            en: '/en/news/' },
   about:    { es: '/acerca/',              en: '/en/about/' },
-  people:   { es: '/personas/',            en: '/en/people/' },
-  council:  { es: '/consejo-cientifico/',  en: '/en/scientific-council/' },
+  community: { es: '/comunidad/',          en: '/en/community/' },
   support:  { es: '/apoyar/',              en: '/en/support/' },
   contact:  { es: '/contacto/',            en: '/en/contact/' },
 } as const;
@@ -40,9 +39,10 @@ export const ui = {
     footerContact: 'Contacto',
     footerLinks: {
       program: 'Programa 2027-2028', sections: 'Ejes del programa', journal: 'Revista IdEA', events: 'Archivo de eventos',
-      about: 'Acerca', people: 'Personas', council: 'Consejo Científico', support: 'Apoyar al Instituto', contact: 'Contacto',
+      about: 'Acerca', community: 'Comunidad', council: 'Consejo Científico', support: 'Apoyar al Instituto', contact: 'Contacto',
     },
     copyright: '© 2026 Instituto de Estudios Avanzados de Montevideo',
+    councilAnchor: '#consejo-científico',   // the Council heading on the Comunidad page
     // Homepage
     heroTitle: 'Una comunidad internacional de investigación para pensar los problemas de nuestro tiempo, entre Montevideo y Los Ángeles.',
     whatLabel: 'qué hacemos',
@@ -93,9 +93,10 @@ export const ui = {
     footerContact: 'Contact',
     footerLinks: {
       program: '2027-2028 program', sections: 'Program sections', journal: 'IdEA Journal', events: 'Event archive',
-      about: 'About', people: 'People', council: 'Scientific Council', support: 'Support the Institute', contact: 'Contact',
+      about: 'About', community: 'Community', council: 'Scientific Council', support: 'Support the Institute', contact: 'Contact',
     },
     copyright: '© 2026 Institute for Advanced Studies of Montevideo',
+    councilAnchor: '#scientific-council',
     heroTitle: 'An international research community thinking through the problems of our time, between Montevideo and Los Angeles.',
     whatLabel: 'what we do',
     whatTitle: 'Interdisciplinary dialogue on fundamental contemporary questions',
