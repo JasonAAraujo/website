@@ -3,6 +3,8 @@ key: about
 label: acerca
 title: Acerca del Instituto
 description: El Instituto de Estudios Avanzados de Montevideo, entre Montevideo y Los Ángeles.
+photo: ../../../assets/photos/montevideo-desde-el-salvo.jpg
+photoAlt: "Montevideo al atardecer desde el Palacio Salvo: la Plaza Independencia, el puerto y el Cerro."
 ---
 
 El Instituto de Estudios Avanzados de Montevideo (IEA Montevideo) es un centro de investigación creado en 2024 para promover el diálogo interdisciplinario sobre temas contemporáneos fundamentales.

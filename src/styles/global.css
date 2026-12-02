@@ -361,3 +361,9 @@ a:hover { color: var(--color-link-hover); }
 .brand-with-logo { display: inline-flex; align-items: center; gap: 12px; }
 .brand-logo { display: block; height: 48px; width: auto; }
 .footer-logo { display: block; width: 130px; height: auto; margin-bottom: 8px; }
+
+/* ---------------------------------------------------------------------
+   12. Wide photo under a page title (set with "photo:" in a page file)
+   --------------------------------------------------------------------- */
+.page-photo { margin-top: 0; margin-bottom: 48px; }
+.page-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
