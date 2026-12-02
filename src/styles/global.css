@@ -278,6 +278,16 @@ a:hover { color: var(--color-link-hover); }
 .lang-switch a { color: var(--color-muted); text-decoration: none; }
 .lang-current { color: var(--color-ink); font-weight: 600; }
 
+/* Language switch: at the end of the menu on computers,
+   across from "IEA Montevideo" on phones. */
+.header-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.lang-on-phone { display: none; }
+@media (max-width: 700px) {
+  .header-top { width: 100%; align-items: flex-start; }
+  .lang-on-phone { display: inline; font-size: 15px; padding-top: 12px; white-space: nowrap; }
+  .lang-on-computer { display: none; }
+}
+
 /* Footer. */
 .footer-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px; padding-top: 64px; padding-bottom: 48px; }
 .footer-column { display: flex; flex-direction: column; gap: 10px; }

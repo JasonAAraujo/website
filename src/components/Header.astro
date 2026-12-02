@@ -14,6 +14,7 @@ const menu = (['research', 'journal', 'events', 'news', 'about'] as const)
 <a class="announcement" href={url(routes.research[lang])}>{t.announcement} <span>{t.announcementLink}</span></a>
 <header class="site-header">
   <div class="container">
+    <div class="header-top">
     <div class="brand">
       <a class="brand-name brand-with-logo" href={url(routes.home[lang])}>
         <Image src={logo} alt="" height={48} densities={[1, 2]} class="brand-logo" loading="eager" />
@@ -21,11 +22,14 @@ const menu = (['research', 'journal', 'events', 'news', 'about'] as const)
       </a>
       <span class="brand-cities">{t.cities}</span>
     </div>
+    <!-- On phones, the language switch sits here, across from the name. -->
+    <span class="lang-on-phone"><LangSwitch lang={lang} alternate={alternate} /></span>
+    </div>
     <nav class="main-nav" aria-label={t.navLabel}>
       {menu.map((key) => (
         <a href={url(routes[key][lang])} aria-current={current === key ? 'page' : undefined}>{t.nav[key]}</a>
       ))}
-      <LangSwitch lang={lang} alternate={alternate} />
+      <span class="lang-on-computer"><LangSwitch lang={lang} alternate={alternate} /></span>
     </nav>
   </div>
 </header>
