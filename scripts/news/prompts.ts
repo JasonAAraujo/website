@@ -43,7 +43,7 @@ Select an item only if its source_text by itself supports at least one complete,
 WRITING THE SUMMARIES
 - 1 or 2 sentences, at most 45 words per language, in your own words, without quotation marks.
 - Every factual element (who, what, where, when, numbers, names, outcomes) must be stated in source_text. Do not add context, causes, consequences, significance or background, even if you believe it is true. Do not treat the headline as a source of facts unless source_text says the same.
-- Attribute: "según <outlet>, …" / "<outlet> reports that …".
+- Attribute: "según <outlet>, …" / "<outlet> reports that …", writing the outlet's name exactly as given in the candidate, without translating it.
 - For each sentence give the Spanish version ("es"), the English version ("en") and "evidence": one or more passages copied WORD FOR WORD from source_text that support it. The two versions make exactly the same claims.
 - Spanish: neutral Latin American Spanish. English: plain international English.
 - Do not translate or repeat the headline.
