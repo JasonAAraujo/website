@@ -1,11 +1,13 @@
 ---
-key: people
+key: community
 label: instituto
-title: Personas
-description: Las personas que integran el Instituto de Estudios Avanzados de Montevideo.
+title: Comunidad
+description: La dirección y el Consejo Científico del Instituto de Estudios Avanzados de Montevideo.
 ---
 
-## Guillermo Giucci
+## Dirección
+
+### Guillermo Giucci
 
 **Director**
 
@@ -13,10 +15,16 @@ Guillermo es director del Instituto de Estudios Avanzados de Montevideo. Obtuvo 
 
 Contacto: [giucci@ieamontevideo.org](mailto:giucci@ieamontevideo.org)
 
-## Jason Araújo
+### Jason Araújo
 
 **Director Internacional**
 
 Jason es Director Internacional del Instituto de Estudios Avanzados de Montevideo. Es doctor en Literatura Comparada por la UCLA y se desempeña como Subdirector del Undergraduate Research Center–Humanities, Arts, and Social Sciences de la UCLA. Trabaja en diversos temas académicos, como literatura mundial, la traducción, humanidades de la salud, pedagogía e inteligencia artificial.
 
 Contacto: [jason@ieamontevideo.org](mailto:jason@ieamontevideo.org)
+
+## Consejo Científico
+
+El Consejo Científico orienta la agenda de investigación y de actividades científicas y artísticas del Instituto.
+
+> Pendiente: integrantes del Consejo, con nombre e institución.
