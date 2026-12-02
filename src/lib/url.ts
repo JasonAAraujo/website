@@ -1,5 +1,5 @@
 // Adds the site's base address to a path, e.g. '/acerca/' -> '/website/acerca/'.
-// (The base disappears in Stage 5, when the site moves to ieamontevideo.org.)
+// (Since Stage 5 the site lives at the root of ieamontevideo.org, so there is no base.)
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const url = (path: string) => base + path;
 
