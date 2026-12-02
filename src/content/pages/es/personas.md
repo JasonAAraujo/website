@@ -17,6 +17,6 @@ Contacto: [giucci@ieamontevideo.org](mailto:giucci@ieamontevideo.org)
 
 **Director Internacional**
 
-Jason es Director Internacional del Instituto de Estudios Avanzados de Montevideo. Actualmente terminando su doctorado en el Departamento de Literatura Comparada en la UCLA, trabaja en diversos temas académicos, como literatura mundial, la traducción, humanidades de la salud, pedagogía e inteligencia artificial.
+Jason es Director Internacional del Instituto de Estudios Avanzados de Montevideo. Es doctor en Literatura Comparada por la UCLA y se desempeña como Subdirector del Undergraduate Research Center–Humanities, Arts, and Social Sciences de la UCLA. Trabaja en diversos temas académicos, como literatura mundial, la traducción, humanidades de la salud, pedagogía e inteligencia artificial.
 
 Contacto: [jason@ieamontevideo.org](mailto:jason@ieamontevideo.org)
