@@ -194,6 +194,8 @@ a:hover { color: var(--color-link-hover); }
 /* Opening illustration, wide format. */
 .hero { display: flex; flex-direction: column; gap: 40px; }
 .hero-figure { margin: 0; }
+.hero-text { display: flex; flex-direction: column; gap: 16px; }
+.hero-subtitle { margin: 0; font-size: clamp(20px, 2vw, 26px); line-height: 1.3; color: var(--color-muted); }
 .hero-image { aspect-ratio: 21 / 9; overflow: hidden; background: var(--color-panel); }
 .hero-image svg, .card-image svg { display: block; width: 100%; height: 100%; }
 
@@ -396,3 +398,6 @@ a:hover { color: var(--color-link-hover); }
    --------------------------------------------------------------------- */
 .page-photo { margin-top: 0; margin-bottom: 48px; }
 .page-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.page-illustration { aspect-ratio: 21 / 9; overflow: hidden; background: var(--color-panel); }
+.page-illustration-dark { background: var(--color-ink); }
+.page-illustration svg { display: block; width: 100%; height: 100%; }

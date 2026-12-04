@@ -44,7 +44,8 @@ export const ui = {
     copyright: '© 2026 Instituto de Estudios Avanzados de Montevideo',
     councilAnchor: '#consejo-científico',   // the Council heading on the Comunidad page
     // Homepage
-    heroTitle: 'Una comunidad internacional de investigación para pensar los problemas de nuestro tiempo, entre Montevideo y Los Ángeles.',
+    heroTitle: 'Pensar los problemas de nuestro tiempo.',
+    heroSubtitle: 'Una comunidad internacional de investigación.',
     whatLabel: 'qué hacemos',
     whatTitle: 'Diálogo interdisciplinario sobre temas contemporáneos fundamentales',
     whatText1: 'El Instituto de Estudios Avanzados de Montevideo promueve redes de investigación y la internacionalización de la investigación, con apertura hacia el ámbito local y atención a los problemas globales que tienen impacto nacional.',
@@ -100,7 +101,8 @@ export const ui = {
     },
     copyright: '© 2026 Institute for Advanced Studies of Montevideo',
     councilAnchor: '#scientific-council',
-    heroTitle: 'An international research community thinking through the problems of our time, between Montevideo and Los Angeles.',
+    heroTitle: 'Thinking through the problems of our time.',
+    heroSubtitle: 'An international research community.',
     whatLabel: 'what we do',
     whatTitle: 'Interdisciplinary dialogue on fundamental contemporary questions',
     whatText1: 'The Institute for Advanced Studies of Montevideo fosters research networks and the internationalization of research, with openness to the local sphere and attention to global problems that have a national impact.',

@@ -2,6 +2,7 @@
 // A simple page: label, title, then the text of its Markdown file.
 import { render, type CollectionEntry } from 'astro:content';
 import { Image } from 'astro:assets';
+import Illustration from './Illustration.astro';
 import Base from '../layouts/Base.astro';
 import EventList from './EventList.astro';
 import NewsList from './NewsList.astro';
@@ -10,13 +11,16 @@ interface Props { lang: Lang; entry: CollectionEntry<'pages'> }
 const { lang, entry } = Astro.props;
 const { Content } = await render(entry);
 const other: Lang = lang === 'es' ? 'en' : 'es';
-const { key, label, title, description, photo, photoAlt } = entry.data;
+const { key, label, title, description, photo, photoAlt, illustration } = entry.data;
 ---
 <Base lang={lang} title={title} description={description} alternate={routes[key][other]} current={key}>
   <section class="container page-head">
     {label && <p class="section-label">{label}</p>}
     <h1 class="page-title">{title}</h1>
   </section>
+  {illustration && !photo && (
+    <figure class="container page-photo"><div class="page-illustration"><Illustration name={illustration} lang={lang} /></div></figure>
+  )}
   {photo && (
     <figure class="container page-photo">
       <Image src={photo} alt={photoAlt ?? ''} widths={[800, 1280, 1600]} sizes="(max-width: 1360px) 100vw, 1280px" />
