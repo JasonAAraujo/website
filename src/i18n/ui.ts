@@ -145,8 +145,8 @@ export const ui = {
 // Illustration descriptions for screen readers, in each language.
 export const illustrationLabels = {
   hero: {
-    es: 'Dibujo en perspectiva de una sucesión de arcos que se dibuja a sí mismo',
-    en: 'Perspective drawing of a succession of arches that draws itself',
+    es: 'Dibujo en perspectiva de la torre del Palacio Salvo que se dibuja a sí mismo',
+    en: 'Perspective drawing of the tower of the Palacio Salvo that draws itself',
   },
   program: {
     es: 'Tarjeta perforada con el texto Inteligencia artificial y cultura 2027-2028',
