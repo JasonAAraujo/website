@@ -3,6 +3,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ProgramSections from './ProgramSections.astro';
+import Illustration from './Illustration.astro';
 import { ui, routes, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -19,6 +20,7 @@ const Closing = closing ? (await render(closing)).Content : null;
     {entry.data.label && <p class="section-label">{entry.data.label}</p>}
     <h1 class="serif-title">{entry.data.title}</h1>
   </section>
+  <figure class="container page-photo"><div class="page-illustration page-illustration-dark"><Illustration name="program" lang={lang} /></div></figure>
   <section class="container page-body">
     <div class="prose"><Content /></div>
   </section>
