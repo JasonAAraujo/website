@@ -20,9 +20,12 @@ const events = (await getCollection('events')).sort((a, b) => a.data.date.getTim
 const upcoming = events.find((e) => e.data.date >= today);
 const featuredEvent = upcoming ?? events.at(-1);
 ---
-<Base lang={lang} description={t.heroTitle} alternate={routes.home[other]}>
+<Base lang={lang} description={`${t.heroTitle} ${t.heroSubtitle}`} alternate={routes.home[other]}>
   <section class="hero container">
-    <h1 class="hero-title">{t.heroTitle}</h1>
+    <div class="hero-text">
+      <h1 class="hero-title">{t.heroTitle}</h1>
+      <p class="hero-subtitle">{t.heroSubtitle}</p>
+    </div>
     <figure class="hero-figure"><div class="hero-image"><Illustration name="hero" lang={lang} /></div></figure>
   </section>
 
