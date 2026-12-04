@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "headline": "Informe advierte que hay 38.000 empleos públicos en riesgo de ser sustituidos en Uruguay",
+      "headlineLang": "es",
+      "outlet": "El Observador",
+      "url": "https://www.elobservador.com.uy/economia-y-empresas/informe-advierte-que-hay-38000-empleos-publicos-riesgo-ser-sustituidos-uruguay-n6066099",
+      "published": "2026-12-04T08:00:00.000Z",
+      "themes": [
+        "experience",
+        "diversity"
+      ],
+      "summary_es": "Según El Observador, Ceres hizo un relevamiento sobre cuántas personas tienen trabajos expuestos al avance de la inteligencia artificial.",
+      "summary_en": "El Observador reports that Ceres carried out a survey of how many people hold jobs exposed to the advance of artificial intelligence."
+    },
+    {
+      "headline": "cine habana",
+      "headlineLang": "es",
+      "outlet": "La República EC",
+      "url": "https://www.larepublica.ec/blog/2026/12/03/la-habana-inaugura-festival-de-cine-pese-a-crisis-energetica/cine-habana/",
+      "published": "2026-12-04T06:46:28.000Z",
+      "themes": [
+        "history",
+        "experience"
+      ],
+      "summary_es": "Según La República EC, el 47.º Festival Internacional del Nuevo Cine Latinoamericano de La Habana se inaugura bajo el lema ¿El cine es real? y con la inteligencia artificial como tema eje. La apertura incluye la copia restaurada de Bye Bye Brasil, país al que está dedicada esta edición.",
+      "summary_en": "La República EC reports that the 47th International Festival of New Latin American Cinema in Havana opens under the motto Is cinema real? with artificial intelligence as its central theme. The opening includes the restored print of Bye Bye Brasil, the country to which this edition is dedicated."
+    },
+    {
+      "headline": "Latin America Approves eLAC2028 Digital AI Agenda",
+      "headlineLang": "en",
+      "outlet": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/03/latin-america-approves-elac2028-digital-ai-agenda",
+      "published": "2026-12-03T21:15:09.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Wisevoter, países de la región adoptaron 36 objetivos y 11 metas estratégicas en una conferencia ministerial realizada en São Paulo, Brasil.",
+      "summary_en": "Wisevoter reports that countries in the region adopted 36 objectives and 11 strategic targets at a ministerial conference in São Paulo, Brazil."
+    },
+    {
+      "headline": "At Almaty Forum, Tech Leaders Make the Case for AI in Local Languages",
+      "headlineLang": "en",
+      "outlet": "The Times Of Central Asia",
+      "url": "https://timesca.com/almaty-forum-ai-in-local-languages/",
+      "published": "2026-12-04T11:43:35.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según The Times Of Central Asia, en un foro en Almaty referentes tecnológicos de Mongolia, Marruecos y Singapur discutieron cómo desarrollar IA en lenguas locales puede proteger la identidad cultural.",
+      "summary_en": "The Times Of Central Asia reports that at a forum in Almaty, tech leaders from Mongolia, Morocco and Singapore discussed how developing AI in local languages can protect cultural identity."
+    },
+    {
+      "headline": "IA y derechos de autor: países europeos piden reglas para proteger a artistas y que paguen por el uso de sus obras",
+      "headlineLang": "es",
+      "outlet": "UnoTV",
+      "url": "https://www.unotv.com/ciencia-y-tecnologia/ia-y-derechos-de-autor-paises-europeos-piden-reglas-para-proteger-a-artistas-y-que-paguen-por-el-uso-de-sus-obras/",
+      "published": "2026-12-03T22:30:51.000Z",
+      "themes": [
+        "categories"
+      ],
+      "summary_es": "Según UnoTV, trece países de la Unión Europea piden modificar las normas para que las empresas de inteligencia artificial paguen a los artistas por sus obras.",
+      "summary_en": "UnoTV reports that thirteen European Union countries are calling for rules to be changed so that artificial intelligence companies pay artists for their works."
+    },
+    {
+      "headline": "Creative industries tell UK government to force AI firms to reveal training data",
+      "headlineLang": "en",
+      "outlet": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
+      "published": "2026-12-03T20:30:03.000Z",
+      "themes": [
+        "categories",
+        "experience"
+      ],
+      "summary_es": "Según Tech Xplore, un nuevo informe de la Universidad de Cambridge sugiere que escritores, artistas e intérpretes del Reino Unido saben poco o nada sobre cómo se usa su trabajo para entrenar IA generativa. La gran mayoría todavía no dio permiso ni recibió un pago justo, si es que recibió alguno.",
+      "summary_en": "Tech Xplore reports that a new Cambridge University report suggests writers, artists and performers in the UK have little or no idea how their work is used to train generative AI. The vast majority have yet to grant permission or receive fair payment, if any."
+    },
+    {
+      "headline": "“Nunca he usado IA, me enseñaron a escribir a la antigua\": David Silva Rojas",
+      "headlineLang": "es",
+      "outlet": "El Universal",
+      "url": "https://www.eluniversal.com.mx/cultura/nunca-he-usado-ia-me-ensenaron-a-escribir-a-la-antigua-david-silva-rojas/",
+      "published": "2026-12-04T07:49:12.000Z",
+      "themes": [
+        "categories",
+        "experience"
+      ],
+      "summary_es": "Según El Universal, un escritor relata cómo enfrentó la acusación de haber usado IA en su libro Donde el agua trabaja, publicado por Almadía.",
+      "summary_en": "El Universal reports that a writer describes how he faced the accusation of having used AI in his book Donde el agua trabaja, published by Almadía."
+    },
+    {
+      "headline": "El arte contemporáneo experimenta y cuestiona a la IA en Art Basel",
+      "headlineLang": "es",
+      "outlet": "La Nación",
+      "url": "https://www.lanacion.com.ar/estados-unidos/el-arte-contemporaneo-experimenta-y-cuestiona-a-la-ia-en-art-basel-nid03122026/",
+      "published": "2026-12-03T19:55:00.000Z",
+      "themes": [
+        "experience",
+        "categories"
+      ],
+      "summary_es": "Según La Nación, en Art Basel Miami Beach se exhiben figuras tejidas que evocan formas de vida microscópica y que tuvieron su origen en algoritmos e inteligencia artificial.",
+      "summary_en": "La Nación reports that woven figures evoking microscopic life-forms, which originated in algorithms and artificial intelligence, are on display at Art Basel Miami Beach."
+    },
+    {
+      "headline": "\"We don't call that art\": artists weigh in as Green Bay develops AI art policy",
+      "headlineLang": "en",
+      "outlet": "NBC26",
+      "url": "https://www.nbc26.com/greenbay/we-dont-call-that-art-artists-weigh-in-as-green-bay-develops-ai-art-policy",
+      "published": "2026-12-04T08:38:58.000Z",
+      "themes": [
+        "categories",
+        "experience"
+      ],
+      "summary_es": "Según NBC26, la Comisión de Arte Público de Green Bay está elaborando una nueva política sobre arte hecho con IA para el arte público de la ciudad.",
+      "summary_en": "NBC26 reports that the Green Bay Public Arts Commission is developing a new AI art policy for public art in the city."
+    },
+    {
+      "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "headlineLang": "en",
+      "outlet": "Wired",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "published": "2026-12-04T10:30:00.000Z",
+      "themes": [
+        "categories"
+      ],
+      "summary_es": "Según Wired, investigadores crearon un sistema llamado HumanLean que puede verificar soluciones matemáticas generadas por IA y asegurar que sean fáciles de entender para las personas.",
+      "summary_en": "Wired reports that researchers have created a system called HumanLean that can fact-check AI math solutions and ensure they are easily digestible for humans."
+    },
+    {
+      "headline": "Todo Uruguay | Presentaron en Salto un software con inteligencia artificial para docentes",
+      "headlineLang": "es",
+      "outlet": "VTV",
+      "url": "https://vtv.com.uy/todo-uruguay-presentaron-en-salto-un-software-con-inteligencia-artificial-para-docentes/",
+      "published": "2026-12-03T20:13:58.000Z",
+      "themes": [
+        "experience"
+      ],
+      "summary_es": "Según VTV, el Liceo N.º 5 de Salto fue escenario del lanzamiento oficial de uaipoNem, un software desarrollado para facilitar las tareas de los docentes con herramientas de inteligencia artificial.",
+      "summary_en": "VTV reports that Liceo No. 5 in Salto hosted the official launch of uaipoNem, software developed to ease teachers' tasks using artificial intelligence tools."
+    },
+    {
+      "headline": "Uruguay tiene un curso gratis de inteligencia artificial abierto hasta el 20 de diciembre",
+      "headlineLang": "es",
+      "outlet": "QPASA",
+      "url": "https://qpasa.com/cursos/uruguay-curso-gratis-inteligencia-artificial-agesic/",
+      "published": "2026-12-03T23:54:01.000Z",
+      "themes": [
+        "experience"
+      ],
+      "summary_es": "Según QPASA, Agesic ofrece un curso gratuito y virtual de inteligencia artificial y ciudadanía digital, con certificado, disponible hasta el 20 de diciembre.",
+      "summary_en": "QPASA reports that Agesic offers a free online course on artificial intelligence and digital citizenship, with a certificate, available until December 20."
+    },
+    {
+      "headline": "Chile aprende IA: plan gratuito enseñará a usar la inteligencia artificial a 200 mil personas",
+      "headlineLang": "es",
+      "outlet": "Portal Educa",
+      "url": "https://portaleduca.cl/chile-aprende-ia-plan-gratuito-ensenara-a-usar-la-inteligencia-artificial-a-200-mil-personas/",
+      "published": "2026-12-04T01:21:07.000Z",
+      "themes": [
+        "experience",
+        "diversity"
+      ],
+      "summary_es": "Según Portal Educa, una iniciativa habilita 200.000 cupos gratuitos para que personas de todo el país aprendan a usar herramientas de IA en su vida cotidiana, sin conocimientos técnicos previos. La capacitación se hace por WhatsApp desde el celular y cuenta con Atlas, un tutor virtual.",
+      "summary_en": "Portal Educa reports that an initiative opens 200,000 free places for people across the country to learn to use AI tools in daily life, without prior technical knowledge. The training is delivered via WhatsApp on mobile phones and includes Atlas, a virtual tutor."
+    },
+    {
+      "headline": "Ciclo Pilares: Flavia Costa advirtió sobre los cambios que la IA provocará en el mercado laboral",
+      "headlineLang": "es",
+      "outlet": "Diario de Cuyo",
+      "url": "https://www.diariodecuyo.com.ar/economia/ciclo-pilares-flavia-costa-advirtio-los-cambios-que-la-ia-provocara-el-mercado-laboral-n6590338",
+      "published": "2026-12-03T22:36:00.000Z",
+      "themes": [
+        "experience",
+        "diversity"
+      ],
+      "summary_es": "Según Diario de Cuyo, una investigadora del CONICET participó del Ciclo Pilares y planteó desafíos sobre derechos de autor, formación profesional y autonomía.",
+      "summary_en": "Diario de Cuyo reports that a CONICET researcher took part in the Ciclo Pilares series and raised challenges regarding copyright, professional training and autonomy."
+    }
+  ]
+}
