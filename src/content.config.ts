@@ -14,7 +14,7 @@ const pages = defineCollection({
     description: z.string(),        // one sentence, shown in search results
     photo: image().optional(),      // optional wide photo shown under the title
     photoAlt: z.string().optional(),// what the photo shows, for screen readers
-    illustration: z.enum(['hero', 'program', 'journal']).optional(), // one of the design's drawings, under the title
+    illustration: z.enum(['hero', 'program', 'journal', 'events']).optional(), // one of the design's drawings, under the title
   }),
 });
 

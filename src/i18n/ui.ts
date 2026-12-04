@@ -156,4 +156,8 @@ export const illustrationLabels = {
     es: 'Líneas de contorno que se vuelven rectas, de lo orgánico a la infraestructura',
     en: 'Contour lines that become straight, from the organic to infrastructure',
   },
+  events: {
+    es: 'Mesa de seminario vista desde arriba, con sillas alrededor y líneas de diálogo entre los participantes',
+    en: 'A seminar table seen from above, with chairs around it and lines of dialogue between the participants',
+  },
 } as const;
