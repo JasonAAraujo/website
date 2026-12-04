@@ -160,4 +160,8 @@ export const illustrationLabels = {
     es: 'Mesa de seminario vista desde arriba, con sillas alrededor y líneas de diálogo entre los participantes',
     en: 'A seminar table seen from above, with chairs around it and lines of dialogue between the participants',
   },
+  news: {
+    es: 'Páginas de periódico con pasajes marcados que se reúnen en un único resumen',
+    en: 'Newspaper pages with marked passages that come together in a single summary',
+  },
 } as const;
