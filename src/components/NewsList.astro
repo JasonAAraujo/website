@@ -18,6 +18,10 @@ const day = date ? days.find((d) => d.date === date) : days[0];
 // Theme names come from the program's own pages.
 const sections = await getCollection('program', (e) => e.id.startsWith(lang + '/'));
 const themeName = Object.fromEntries(sections.map((s) => [s.data.key, s.data.title]));
+// Days published before the program's axes were revised (December 2026) carry the earlier axes;
+// show them under the closest current axis.
+const earlierAxis: Record<string, string> = { history: 'concepts', categories: 'concepts', experience: 'concepts', anthropocentrism: 'human' };
+const themeLabels = (keys: string[]) => [...new Set(keys.map((k) => themeName[earlierAxis[k] ?? k]).filter(Boolean))].join(' · ');
 const toDate = (d: string) => new Date(d + 'T00:00:00Z');
 ---
 {!day
@@ -27,7 +31,7 @@ const toDate = (d: string) => new Date(d + 'T00:00:00Z');
       <ul class="news-list">
         {day.items.map((it) => (
           <li class="news-item">
-            <p class="news-themes">{it.themes.map((k) => themeName[k]).filter(Boolean).join(' · ')}</p>
+            <p class="news-themes">{themeLabels(it.themes)}</p>
             <h2 class="news-headline" lang={it.headlineLang}>
               <a href={it.url} rel="noopener" target="_blank">{it.headline}</a>
             </h2>
