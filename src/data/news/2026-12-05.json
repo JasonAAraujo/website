@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "headline": "Ni reemplazo masivo ni adopción plena: así cambia la inteligencia artificial el trabajo de 604.000 uruguayos",
+      "headlineLang": "es",
+      "outlet": "EL PAÍS Uruguay",
+      "url": "https://www.elpais.com.uy/negocios/noticias/inteligencia-artificial-uruguay-impacto-empleo-publico-privado-ceres-mckinsey",
+      "published": "2026-12-05T06:20:46.000Z",
+      "themes": [
+        "experience",
+        "diversity"
+      ],
+      "summary_es": "Según EL PAÍS Uruguay, un informe preliminar de Ceres y McKinsey indica que Uruguay lidera el uso de inteligencia artificial por habitante en América Latina. El estudio analiza qué ocupaciones del Estado y del sector privado enfrentan mayor riesgo de sustitución.",
+      "summary_en": "EL PAÍS Uruguay reports that a preliminary report by Ceres and McKinsey finds Uruguay leads Latin America in artificial intelligence use per inhabitant. The study examines which occupations in the state and the private sector face the greatest risk of replacement."
+    },
+    {
+      "headline": "Latin American and Caribbean States adopt eLAC2028 Digital AI Agenda",
+      "headlineLang": "en",
+      "outlet": "Digital Watch Observatory",
+      "url": "https://dig.watch/updates/lac-states-adopt-eclac2028-digital-ai-agenda",
+      "published": "2026-12-04T22:04:11.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Digital Watch Observatory, el 2 de diciembre se aprobó la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028) y se adoptó la Declaración de São Paulo.",
+      "summary_en": "Digital Watch Observatory reports that the Digital and Artificial Intelligence Agenda for Latin America and the Caribbean (eLAC2028) was approved and the São Paulo Declaration adopted on 2 December."
+    },
+    {
+      "headline": "Jueces y especialistas ponen la lupa en la inteligencia artificial y su impacto en la sustentabilidad de los medios",
+      "headlineLang": "es",
+      "outlet": "Clarín",
+      "url": "https://www.clarin.com/politica/jueces-especialistas-ponen-lupa-inteligencia-artificial-impacto-sustentabilidad-medios_0_8KagwwCidw.html",
+      "published": "2026-12-04T22:06:54.000Z",
+      "themes": [
+        "categories",
+        "diversity"
+      ],
+      "summary_es": "Según Clarín, ADEPA y la Asociación de Magistrados organizaron un encuentro donde se alertó sobre el uso no autorizado de contenidos periodísticos para IA y la protección de los derechos de autor. En Argentina, Clarín, La Nación y Perfil ya iniciaron acciones judiciales contra empresas de inteligencia artificial.",
+      "summary_en": "Clarín reports that ADEPA and the Association of Magistrates held a meeting warning about unauthorized use of journalistic content for AI and the protection of copyright. In Argentina, Clarín, La Nación and Perfil have already filed lawsuits against artificial intelligence companies."
+    },
+    {
+      "headline": "Señor Fiscal, no use ChatGPT",
+      "headlineLang": "es",
+      "outlet": "Diario Judicial",
+      "url": "https://www.diariojudicial.com/news-105041-senor-fiscal-no-use-chatgpt",
+      "published": "2026-12-04T22:03:05.000Z",
+      "themes": [
+        "categories"
+      ],
+      "summary_es": "Según Diario Judicial, la Cámara del Crimen rechazó un pedido de nulidad contra un escrito fiscal que la defensa atribuía a IA generativa sin supervisión humana. El tribunal consideró que los sistemas de detección automática de texto generado por IA son frágiles, propensos a errores e incapaces de probar autoría artificial en sede judicial.",
+      "summary_en": "Diario Judicial reports that the Criminal Appeals Chamber rejected a nullity request against a prosecutor's brief that the defense claimed was drafted by generative AI without human oversight. The court found that automatic detectors of AI-generated text are fragile, error-prone and unable to prove artificial authorship in court."
+    },
+    {
+      "headline": "UK Group PRS Alleges AI Music Co. Suno Violates Copyright",
+      "headlineLang": "en",
+      "outlet": "Law360",
+      "url": "https://www.law360.com/articles/2562304/uk-group-prs-alleges-ai-music-co-suno-violates-copyright",
+      "published": "2026-12-04T19:03:36.000Z",
+      "themes": [
+        "categories"
+      ],
+      "summary_es": "Según Law360, la sociedad de gestión británica PRS se sumó al reclamo por derechos de autor de una entidad danesa contra la empresa de IA Suno, acusada en varios casos de aprovecharse de canciones de artistas para construir su generador de música.",
+      "summary_en": "Law360 reports that UK collection society PRS joined a Danish counterpart's copyright claim against AI firm Suno, which faces several cases accusing it of taking artists' songs to build its music generator."
+    },
+    {
+      "headline": "AI-generated feature film opens in Los Angeles theater",
+      "headlineLang": "en",
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/video/ai-generated-feature-film-opens-in-los-angeles-theater/",
+      "published": "2026-12-05T00:15:00.000Z",
+      "themes": [
+        "categories",
+        "experience"
+      ],
+      "summary_es": "Según CBS News, el largometraje generado con IA Gods Don't Give Gifts se estrenó el viernes en un cine de Los Ángeles y fue declarado no elegible para la categoría de animación de los Oscar.",
+      "summary_en": "CBS News reports that the AI-generated feature film Gods Don't Give Gifts premiered on Friday in a Los Angeles theater and was ruled ineligible for the animated Oscars category."
+    },
+    {
+      "headline": "El Prix Pascal abre el debate sobre la autoría de la IA en la literatura",
+      "headlineLang": "es",
+      "outlet": "Foro3D",
+      "url": "https://foro3d.com/2026/diciembre/el-prix-pascal-abre-el-debate-sobre-la-autoria-de-la-ia-en-la-literatu.html",
+      "published": "2026-12-05T10:00:00.000Z",
+      "themes": [
+        "categories",
+        "anthropocentrism"
+      ],
+      "summary_es": "Según Foro3D, el Prix Pascal, un premio para obras creadas con IA, abrió un debate sobre la autoría literaria: algunos ven la integración como inevitable y otros sostienen que los modelos carecen de humor e ideas originales.",
+      "summary_en": "Foro3D reports that the Prix Pascal, an award for works created with AI, has opened a debate on literary authorship: some see integration as inevitable, while others argue models lack humor and original ideas."
+    },
+    {
+      "headline": "Korean publishers that sold knowledge now bet on imagination",
+      "headlineLang": "en",
+      "outlet": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/lifestyle/korean-publishers-that-sold-knowledge-now-bet-on-imagination/13005090",
+      "published": "2026-12-04T22:03:45.000Z",
+      "themes": [
+        "experience"
+      ],
+      "summary_es": "Según Korea JoongAng Daily, ante la caída de la demanda de libros informativos atribuida a la IA, editoriales surcoreanas de no ficción se expanden hacia la ficción y la poesía.",
+      "summary_en": "Korea JoongAng Daily reports that, as AI erodes demand for informational books, Korean nonfiction publishers are expanding into fiction and poetry."
+    },
+    {
+      "headline": "RMIT’s Sans AI Font Scrambles Scraped Text but Stays Readable to Human Eyes",
+      "headlineLang": "en",
+      "outlet": "freeyork",
+      "url": "https://freeyork.org/design/anti-ai-font-scraping/",
+      "published": "2026-12-04T23:07:07.000Z",
+      "themes": [
+        "experience",
+        "categories"
+      ],
+      "summary_es": "Según freeyork, la tipografía Sans AI de RMIT intercambia códigos ocultos de caracteres para que el texto copiado o extraído por bots se convierta en un sinsentido.",
+      "summary_en": "freeyork reports that RMIT's Sans AI font swaps hidden character codes so that text copied or scraped by bots turns into nonsense."
+    }
+  ]
+}
