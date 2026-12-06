@@ -164,4 +164,8 @@ export const illustrationLabels = {
     es: 'Páginas de periódico con pasajes marcados que se reúnen en un único resumen',
     en: 'Newspaper pages with marked passages that come together in a single summary',
   },
+  about: {
+    es: 'Montevideo desde el Palacio Salvo: la Plaza Independencia, la ciudad, el puerto y el Cerro, en un dibujo de líneas',
+    en: 'Montevideo from the Palacio Salvo: Plaza Independencia, the city, the port and the Cerro, in a line drawing',
+  },
 } as const;
