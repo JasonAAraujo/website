@@ -6,10 +6,11 @@ import program from '../assets/illustrations/program-punchcard.svg?raw';
 import journal from '../assets/illustrations/revista-contours.svg?raw';
 import events from '../assets/illustrations/events-seminar.svg?raw';
 import news from '../assets/illustrations/news-sources.svg?raw';
+import about from '../assets/illustrations/about-view.svg?raw';
 import { illustrationLabels, type Lang } from '../i18n/ui';
-interface Props { name: 'hero' | 'program' | 'journal' | 'events' | 'news'; lang: Lang }
+interface Props { name: 'hero' | 'program' | 'journal' | 'events' | 'news' | 'about'; lang: Lang }
 const { name, lang } = Astro.props;
-const svg = { hero, program, journal, events, news }[name]
+const svg = { hero, program, journal, events, news, about }[name]
   .replace(/aria-label="[^"]*"/, `aria-label="${illustrationLabels[name][lang]}"`);
 ---
 <Fragment set:html={svg} />
