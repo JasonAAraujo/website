@@ -1,16 +1,13 @@
 ---
-// Draws one of the illustrations from the design, with its description
-// for screen readers in the page's language.
-import hero from '../assets/illustrations/hero-salvo.svg?raw';
-import program from '../assets/illustrations/program-punchcard.svg?raw';
-import journal from '../assets/illustrations/revista-contours.svg?raw';
-import events from '../assets/illustrations/events-seminar.svg?raw';
-import news from '../assets/illustrations/news-sources.svg?raw';
-import about from '../assets/illustrations/about-view.svg?raw';
+// Draws one of the illustrations, with its description for screen readers in the page's language.
+// A drawing that contains words has one file per language (name.es.svg, name.en.svg);
+// the others have a single file (name.svg) shared by both languages.
 import { illustrationLabels, type Lang } from '../i18n/ui';
 interface Props { name: 'hero' | 'program' | 'journal' | 'events' | 'news' | 'about'; lang: Lang }
 const { name, lang } = Astro.props;
-const svg = { hero, program, journal, events, news, about }[name]
-  .replace(/aria-label="[^"]*"/, `aria-label="${illustrationLabels[name][lang]}"`);
+const files = import.meta.glob<string>('../assets/illustrations/*.svg', { query: '?raw', import: 'default', eager: true });
+const file = { hero: 'hero-salvo', program: 'program-punchcard', journal: 'revista-contours', events: 'events-seminar', news: 'news-sources', about: 'about-view' }[name];
+const raw = files[`../assets/illustrations/${file}.${lang}.svg`] ?? files[`../assets/illustrations/${file}.svg`];
+const svg = raw.replace(/aria-label="[^"]*"/, `aria-label="${illustrationLabels[name][lang]}"`);
 ---
 <Fragment set:html={svg} />
