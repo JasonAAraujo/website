@@ -29,13 +29,30 @@ for i in range(N):
     base = 40 + i * (640 / (N - 1))
     pts = " ".join(f"{x},{y_at(x, base):.1f}" for x in range(0, W + 1, 8))
     o.append(f'<polyline points="{pts}" fill="none" stroke="{INK}" stroke-width="1.3"></polyline>')
-# the red accent: one line traces itself in red from left to right, holds, fades, and starts again
-RED_LINE = 17
-pts = " ".join(f"{x},{y_at(x, 40 + RED_LINE * (640 / (N - 1))):.1f}" for x in range(0, W + 1, 8))
-o.append('<style>.rv-red{stroke-dasharray:1;stroke-dashoffset:1;animation:rv-red 16s ease-in-out infinite}'
-         '@keyframes rv-red{0%{stroke-dashoffset:1;opacity:1}45%{stroke-dashoffset:0}82%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}'
-         '@media (prefers-reduced-motion: reduce){.rv-red{animation:none;stroke-dashoffset:0}}</style>')
-o.append(f'<polyline class="rv-red" pathLength="1" points="{pts}" fill="none" stroke="#C8102E" stroke-width="2.2"></polyline>')
+# the red accent: one line traces itself in red across the wild left side and the table; where it
+# leaves the table it branches into three: it carries on, and two branches curve away to follow the
+# lines above and below into the wild right side. They hold, fade, and the cycle starts again (16 s).
+RED_LINE, SPREAD = 17, 4                                # the red line, and how many lines away the branches go
+BRANCH_X, BLEND = TABLE_X[-1] + 24, 110                 # where it branches (just past the table), and over how far
+base_of = lambda i: 40 + i * (640 / (N - 1))
+def branch_y(x, j):                                     # follows the red line, then eases onto line j
+    w = smooth((x - BRANCH_X) / BLEND)
+    return (1 - w) * y_at(x, base_of(RED_LINE)) + w * y_at(x, base_of(j))
+trunk = " ".join(f"{x},{y_at(x, base_of(RED_LINE)):.1f}" for x in range(0, BRANCH_X + 1, 8))
+o.append('<style>'
+         '.rv-red{stroke-dasharray:1;stroke-dashoffset:1;animation:16s ease-in-out infinite}'
+         '.rv-trunk{animation-name:rv-trunk}.rv-branch{animation-name:rv-branch}'
+         '@keyframes rv-trunk{0%{stroke-dashoffset:1;opacity:1}30%{stroke-dashoffset:0}82%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}'
+         '@keyframes rv-branch{0%,30%{stroke-dashoffset:1;opacity:1}52%{stroke-dashoffset:0}82%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}'
+         '.rv-dot{opacity:0;animation:rv-dot 16s ease-in-out infinite}@keyframes rv-dot{0%,29%{opacity:0}31%,82%{opacity:1}95%,100%{opacity:0}}'
+         '@media (prefers-reduced-motion: reduce){.rv-red{animation:none;stroke-dashoffset:0}.rv-dot{animation:none;opacity:1}}'
+         '</style>')
+o.append(f'<polyline class="rv-red rv-trunk" pathLength="1" points="{trunk}" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round"></polyline>')
+for j in (RED_LINE - SPREAD, RED_LINE, RED_LINE + SPREAD):
+    pts = " ".join(f"{x},{branch_y(x, j):.1f}" for x in range(BRANCH_X, W + 1, 4))
+    o.append(f'<polyline class="rv-red rv-branch" pathLength="1" points="{pts}" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round"></polyline>')
+bx, by = BRANCH_X, y_at(BRANCH_X, base_of(RED_LINE))
+o.append(f'<circle class="rv-dot" cx="{bx}" cy="{by:.1f}" r="3.2" fill="#C8102E"></circle>')        # the point where it branches
 for x in TABLE_X:
     o.append(f'<line x1="{x}" y1="0" x2="{x}" y2="{H}" stroke="{INK}" stroke-width="1.3"></line>')
 o.append("</svg>")
