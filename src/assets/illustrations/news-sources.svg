@@ -288,4 +288,7 @@
 <path d="M1102.4 396.0 C1362.4 396.0 1180.0 535.0 1440.0 535.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="4 8"/>
 <circle cx="1102.4" cy="396.0" r="4" fill="#111111"/>
 <circle cx="1440.0" cy="535.0" r="4" fill="#111111"/>
+<style>.nw-check{opacity:0;animation:nw-check 9s ease-in-out infinite}@keyframes nw-check{0%,58%{opacity:0}64%,90%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion: reduce){.nw-check{animation:none;opacity:1}.nw-dot{display:none}}</style>
+<circle class="nw-dot" r="7" fill="#C8102E"><animateMotion dur="9s" repeatCount="indefinite" path="M416.9 432.5 C676.9 432.5 1180.0 365.0 1440.0 365.0" keyPoints="0;1;1" keyTimes="0;0.6;1" calcMode="linear"/></circle>
+<g class="nw-check"><circle cx="1492" cy="605" r="14" fill="#F4F4F0" stroke="#C8102E" stroke-width="1.6"/><path d="M1486 605 L1490.5 610 L1499 599" fill="none" stroke="#C8102E" stroke-width="1.6"/></g>
 </svg>

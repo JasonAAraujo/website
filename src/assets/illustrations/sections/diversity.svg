@@ -71,4 +71,5 @@
 <line x1="880.0" y1="155.6" x2="1220.0" y2="155.6" stroke="#111111" stroke-width="1.1"/>
 <line x1="962.0" y1="121.6" x2="1138.0" y2="121.6" stroke="#111111" stroke-width="1.1"/>
 <circle cx="1050" cy="450" r="385" fill="none" stroke="#111111" stroke-width="0.6" stroke-dasharray="4 8" opacity="0.45"/>
+<g id="accent"><style>.dv-red{transform-box:view-box;transform-origin:1050px 450px;animation:dv-red 48s linear infinite}@keyframes dv-red{to{transform:rotate(360deg)}}@media (prefers-reduced-motion: reduce){.dv-red{animation:none}}</style><g class="dv-red"><circle cx="1050" cy="65" r="9" fill="#C8102E"/></g></g><!-- /accent -->
 </svg>

@@ -172,4 +172,5 @@
 <circle cx="1572" cy="692" r="1.6" fill="#111111"/>
 <circle cx="1626" cy="692" r="1.3" fill="#111111"/>
 <circle cx="1680" cy="692" r="1.2" fill="#111111"/>
+<g id="accent"><style>.cc-red{animation:cc-red 12s ease-in infinite}@keyframes cc-red{0%{transform:translateX(0) scale(1);opacity:1}80%{opacity:.9}100%{transform:translateX(1080px) scale(.2);opacity:0}}@media (prefers-reduced-motion: reduce){.cc-red{animation:none}}</style><circle class="cc-red" cx="600" cy="692" r="8" fill="#C8102E" style="transform-box:fill-box;transform-origin:center"/></g><!-- /accent -->
 </svg>

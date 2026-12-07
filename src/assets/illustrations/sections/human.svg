@@ -57,4 +57,5 @@
 <line x1="560" y1="780" x2="1500" y2="780" stroke="#111111" stroke-width="0.7" opacity="0.45"/>
 <line x1="540" y1="780" x2="560" y2="780" stroke="#111111" stroke-width="1.4"/>
 <line x1="550" y1="120" x2="550" y2="780" stroke="#111111" stroke-width="1.4"/>
+<g id="accent"><style>.hm-red{animation:hm-red 9s ease-in-out infinite alternate}@keyframes hm-red{from{transform:translateX(0)}to{transform:translateX(480px)}}@media (prefers-reduced-motion: reduce){.hm-red{animation:none}}</style><line x1="905" y1="410" x2="1385" y2="410" stroke="#C8102E" stroke-width="1.4" stroke-dasharray="2 8" stroke-linecap="round"/><circle class="hm-red" cx="905" cy="410" r="8" fill="#C8102E"/></g><!-- /accent -->
 </svg>
