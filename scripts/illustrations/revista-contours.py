@@ -30,13 +30,13 @@ for i in range(N):
     pts = " ".join(f"{x},{y_at(x, base):.1f}" for x in range(0, W + 1, 8))
     o.append(f'<polyline points="{pts}" fill="none" stroke="{INK}" stroke-width="1.3"></polyline>')
 # the red accent: one line traces itself in red across the wild left side and the table; where it
-# leaves the table it branches into three: it carries on, and two branches curve away to follow the
-# lines above and below into the wild right side. They hold, fade, and the cycle starts again (16 s).
+# leaves the table it branches into three: it carries on, and two branches curve downward to follow
+# lines below it into the wild right side. They hold, fade, and the cycle starts again (16 s).
 RED_LINE, SPREAD = 17, 4                                # the red line, and how many lines away the branches go
 BRANCH_X, BLEND = TABLE_X[-1] + 24, 110                 # where it branches (just past the table), and over how far
 base_of = lambda i: 40 + i * (640 / (N - 1))
 def branch_y(x, j):                                     # follows the red line, then eases onto line j
-    w = smooth((x - BRANCH_X) / BLEND)
+    w = smooth((x - BRANCH_X) / (BLEND * (1 + 0.12 * abs(j - RED_LINE))))   # the further it goes, the gentler the curve
     return (1 - w) * y_at(x, base_of(RED_LINE)) + w * y_at(x, base_of(j))
 trunk = " ".join(f"{x},{y_at(x, base_of(RED_LINE)):.1f}" for x in range(0, BRANCH_X + 1, 8))
 o.append('<style>'
@@ -48,8 +48,12 @@ o.append('<style>'
          '@media (prefers-reduced-motion: reduce){.rv-red{animation:none;stroke-dashoffset:0}.rv-dot{animation:none;opacity:1}}'
          '</style>')
 o.append(f'<polyline class="rv-red rv-trunk" pathLength="1" points="{trunk}" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round"></polyline>')
-for j in (RED_LINE - SPREAD, RED_LINE, RED_LINE + SPREAD):
-    pts = " ".join(f"{x},{branch_y(x, j):.1f}" for x in range(BRANCH_X, W + 1, 4))
+for j in (RED_LINE, RED_LINE + SPREAD, RED_LINE + 2 * SPREAD):      # straight on, and two branches going down
+    seen = []                                           # stop where the branch leaves the visible picture (the
+    for x in range(BRANCH_X, W + 1, 4):                 # page shows y from about 154 to 566), so it doesn't reappear
+        y = branch_y(x, j); seen.append(f"{x},{y:.1f}")
+        if y > 590: break
+    pts = " ".join(seen)
     o.append(f'<polyline class="rv-red rv-branch" pathLength="1" points="{pts}" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round"></polyline>')
 bx, by = BRANCH_X, y_at(BRANCH_X, base_of(RED_LINE))
 o.append(f'<circle class="rv-dot" cx="{bx}" cy="{by:.1f}" r="3.2" fill="#C8102E"></circle>')        # the point where it branches
