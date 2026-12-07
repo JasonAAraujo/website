@@ -79,14 +79,14 @@ lx, ly = CX - HALF * math.cos(TILT), FY + HALF * math.sin(TILT)
 rx, ry = CX + HALF * math.cos(TILT), FY - HALF * math.sin(TILT)
 L(o, lx, ly, rx, ry, 3.0)
 # the red accent: the scale's needle, upright to the beam, swaying gently around its tilt
-for d in range(-20, 21, 5):                                                  # a small dial behind it
-    a = math.radians(d); r0, r1 = 118, (132 if d % 10 == 0 else 126)
+for d in range(-25, 26, 5):                                                  # a small dial behind it
+    a = math.radians(d); r0, r1 = 182, (204 if d % 10 == 0 else 194)
     L(o, CX + r0 * math.sin(a), FY - r0 * math.cos(a), CX + r1 * math.sin(a), FY - r1 * math.cos(a), 1.0, 'opacity="0.7"')
 o.append('<style>.et-red{transform-box:view-box;animation:et-red 6s ease-in-out infinite alternate}'
-         f'@keyframes et-red{{from{{transform:rotate({-math.degrees(TILT) - 3:.1f}deg)}}to{{transform:rotate({-math.degrees(TILT) + 3:.1f}deg)}}}}'
+         f'@keyframes et-red{{from{{transform:rotate({-math.degrees(TILT) - 9:.1f}deg)}}to{{transform:rotate({-math.degrees(TILT) + 9:.1f}deg)}}}}'
          f'@media (prefers-reduced-motion: reduce){{.et-red{{animation:none;transform:rotate({-math.degrees(TILT):.1f}deg)}}}}</style>')
-o.append(f'<g class="et-red" style="transform-origin:{CX}px {FY}px"><line x1="{CX}" y1="{FY}" x2="{CX}" y2="{FY - 112}" stroke="#C8102E" stroke-width="2.6" stroke-linecap="round"/>'
-         f'<circle cx="{CX}" cy="{FY - 112}" r="5" fill="#C8102E"/></g>')
+o.append(f'<g class="et-red" style="transform-origin:{CX}px {FY}px"><line x1="{CX}" y1="{FY}" x2="{CX}" y2="{FY - 172}" stroke="#C8102E" stroke-width="4" stroke-linecap="round"/>'
+         f'<circle cx="{CX}" cy="{FY - 172}" r="8" fill="#C8102E"/></g>')
 for (ex, ey) in ((lx, ly), (rx, ry)): o.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="7" fill="{BG}" stroke="{INK}" stroke-width="2"/>')
 def pan(ex, ey, drop=250, w=150):
     py = ey + drop
