@@ -63,5 +63,15 @@ for i, (ax, ay) in enumerate(anchors):
     tx, ty = X0, Y0 + 110 + i * 85
     o.append(f'<path d="M{ax:.1f} {ay:.1f} C{ax+260:.1f} {ay:.1f} {tx-260:.1f} {ty:.1f} {tx:.1f} {ty:.1f}" fill="none" stroke="{INK}" stroke-width="1.2" stroke-dasharray="4 8"/>')
     for (px, py) in ((ax, ay), (tx, ty)): o.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4" fill="{INK}"/>')
+# the red accent: a red dot travels from the first marked passage along its dashed line to the card,
+# and the first check lights up red when it arrives (every 9 seconds)
+(ax, ay) = anchors[0]; tx, ty = X0, Y0 + 110
+route = f"M{ax:.1f} {ay:.1f} C{ax+260:.1f} {ay:.1f} {tx-260:.1f} {ty:.1f} {tx:.1f} {ty:.1f}"
+cx, cy = X0 + 52, Y1 - 40
+o.append('<style>.nw-check{opacity:0;animation:nw-check 9s ease-in-out infinite}@keyframes nw-check{0%,58%{opacity:0}64%,90%{opacity:1}100%{opacity:0}}'
+         '@media (prefers-reduced-motion: reduce){.nw-check{animation:none;opacity:1}.nw-dot{display:none}}</style>')
+o.append(f'<circle class="nw-dot" r="7" fill="#C8102E"><animateMotion dur="9s" repeatCount="indefinite" path="{route}" keyPoints="0;1;1" keyTimes="0;0.6;1" calcMode="linear"/></circle>')
+o.append(f'<g class="nw-check"><circle cx="{cx}" cy="{cy}" r="14" fill="{BG}" stroke="#C8102E" stroke-width="1.6"/>'
+         f'<path d="M{cx-6} {cy} L{cx-1.5} {cy+5} L{cx+7} {cy-6}" fill="none" stroke="#C8102E" stroke-width="1.6"/></g>')
 o.append("</svg>")
 open(sys.argv[1], "w").write("\n".join(o) + "\n")

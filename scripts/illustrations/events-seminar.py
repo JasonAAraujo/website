@@ -31,6 +31,19 @@ def chair(x, y, ang):
     ln(*back[0], *back[1], 2.2, 'stroke-linecap="round"')
     for py in (-36, 36): ln(*T(-44, py), *T(-30, py), 1.2)
 for (x, y, a) in seats: chair(x, y, a)
+# the red accent: one seat at a time turns red, going round the table (two seconds each)
+o.append('<style>.ev-red{opacity:0;animation:ev-red 24s ease-in-out infinite}'
+         '@keyframes ev-red{0%{opacity:0}2%,7.5%{opacity:1}10%,100%{opacity:0}}'
+         '@media (prefers-reduced-motion: reduce){.ev-red{animation:none}.ev-red.first{opacity:1}}</style>')
+for k, i in enumerate((0, 1, 2, 3, 4, 11, 9, 8, 7, 6, 5, 10)):
+    x, y, ang = seats[i]
+    a = math.radians(ang); c, s = math.cos(a), math.sin(a)
+    def T(px, py): return (x + px * c - py * s, y + px * s + py * c)
+    seat = [T(-30, -32), T(30, -32), T(30, 32), T(-30, 32)]
+    first = " first" if k == 0 else ""
+    o.append(f'<g class="ev-red{first}" style="animation-delay:{2 * k}s">'
+             f'<path d="M' + " L".join(f"{p[0]:.1f} {p[1]:.1f}" for p in seat) + f' Z" fill="#C8102E" fill-opacity="0.12" stroke="#C8102E" stroke-width="2.2" stroke-linejoin="round"/>'
+             f'<line x1="{T(-44,-36)[0]:.1f}" y1="{T(-44,-36)[1]:.1f}" x2="{T(-44,36)[0]:.1f}" y2="{T(-44,36)[1]:.1f}" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round"/></g>')
 # papers and cups in front of each seat
 def paper(x, y, ang, tilt):
     a = math.radians(ang); c, s = math.cos(a), math.sin(a)

@@ -72,7 +72,8 @@
 <line x1="1778.0" y1="464.0" x2="1892.0" y2="464.0" stroke="#111111" stroke-width="0.7" stroke-linecap="round" />
 <line x1="1778.0" y1="482.0" x2="1852.0" y2="482.0" stroke="#111111" stroke-width="0.7" stroke-linecap="round" />
 <circle cx="1910" cy="400" r="16" fill="#F4F4F0" stroke="#111111" stroke-width="1.4"/>
-<path d="M1903 400 L1908 406 L1918 394" fill="none" stroke="#111111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1910" cy="400" r="16" fill="#F4F4F0" stroke="#C8102E" stroke-width="1.8"/>
+<path d="M1903 400 L1908 406 L1918 394" fill="none" stroke="#111111" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" style="stroke:#C8102E"/>
 <path d="M1730 566 H1880 V676 H1730 Z" fill="#F4F4F0" stroke="#111111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <line x1="1748.0" y1="594.0" x2="1862.0" y2="594.0" stroke="#111111" stroke-width="0.7" stroke-linecap="round" />
 <line x1="1748.0" y1="612.0" x2="1862.0" y2="612.0" stroke="#111111" stroke-width="0.7" stroke-linecap="round" />
@@ -81,9 +82,10 @@
 <circle cx="1880" cy="566" r="16" fill="#F4F4F0" stroke="#111111" stroke-width="1.4"/>
 <path d="M1600 300 C1670 300 1660 291 1730 291" fill="none" stroke="#111111" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
 <circle cx="1730" cy="291" r="4" fill="#111111"/>
-<path d="M1600 380 C1670 380 1690 455 1760 455" fill="none" stroke="#111111" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
-<circle cx="1760" cy="455" r="4" fill="#111111"/>
+<path d="M1600 380 C1670 380 1690 455 1760 455" fill="none" stroke="#111111" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8" class="dg-red" style="stroke:#C8102E"/>
+<circle cx="1760" cy="455" r="4" fill="#C8102E"/>
 <path d="M1600 700 C1670 700 1660 621 1730 621" fill="none" stroke="#111111" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
 <circle cx="1730" cy="621" r="4" fill="#111111"/>
+<style>.dg-red{animation:dg-red 1.6s linear infinite}@keyframes dg-red{to{stroke-dashoffset:-24}}@media (prefers-reduced-motion: reduce){.dg-red{animation:none}}</style>
 </g>
 </svg>

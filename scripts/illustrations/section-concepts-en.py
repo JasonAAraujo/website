@@ -7,6 +7,8 @@ d = sys.argv[1]
 es = open(os.path.join(d, "concepts.es.svg")).read()
 WORDS = ["THOUGHT", "UNDERSTANDING", "CREATIVITY", "AUTHORSHIP", "WORK"]
 FONT = 'font-family="ui-monospace, Menlo, Consolas, monospace" font-size="56" fill="#111111" text-anchor="middle"'
+accent = re.search(r'<g id="accent">.*?</g><!-- /accent -->', es, flags=re.S)        # the red accent, on the 4-letter row
+es = es.replace(accent.group(0), "") if accent else es
 base = re.sub(r'<text[^>]*>[^<]*</text>\n?|<circle[^>]*/>\n?', '', es).replace("</svg>", "")
 out = []
 for k, word in enumerate(WORDS):
@@ -17,4 +19,4 @@ for k, word in enumerate(WORDS):
     for j, x in enumerate(xs):
         r = r0 + (1.2 - r0) * j / max(1, len(xs) - 1)
         out.append(f'<circle cx="{x}" cy="{y - 18}" r="{r:.1f}" fill="#111111"/>')
-open(os.path.join(d, "concepts.en.svg"), "w").write(base + "\n".join(out) + "\n</svg>\n")
+open(os.path.join(d, "concepts.en.svg"), "w").write(base + "\n".join(out) + ("\n" + accent.group(0) if accent else "") + "\n</svg>\n")

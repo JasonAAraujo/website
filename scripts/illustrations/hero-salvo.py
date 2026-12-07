@@ -258,6 +258,12 @@ for (cx, cy) in corners:
         solid([(lx, ly, .85, -0.9), (lx, ly, .85, -0.9 - ln)], "ia-a", A, WA)
         ring(lx, ly, .85, -1.6, "ia-d", .45); ring(lx, ly, 1.0, -1.25, "ia-d", .5)
 
+# ---------------------------------------------------------------- the red accent: the warning light on the mast
+lx_, ly_ = P(0, 0, TOP_Z)
+out.append('<style>.hs-red{animation:hs-red 3.6s ease-in-out infinite}@keyframes hs-red{0%,100%{opacity:.2}50%{opacity:1}}'
+           '@media (prefers-reduced-motion: reduce){.hs-red{animation:none;opacity:1}}</style>')
+out.append(f'<circle class="hs-red" cx="{lx_:.1f}" cy="{ly_:.1f}" r="10" fill="#C8102E"></circle>')
+
 # ---------------------------------------------------------------- labels
 T = 'font-family="IBM Plex Mono, monospace" font-size="20" fill="#111111" fill-opacity="0.6"'
 out.append(f'<text class="ia-t" x="24" y="{hy-14:.0f}" {T}>@@HORIZON@@</text>')
