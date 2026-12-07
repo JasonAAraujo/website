@@ -64,21 +64,35 @@ for x in (1880, 1920, 1960, 2000, 2040, 2080):
 # ---- near: the Plaza Independencia with its palm trees
 P("M880 900 C930 845 1020 820 1130 818 C1240 816 1330 840 1400 880", 1.2)
 P("M960 900 C1010 860 1080 848 1150 848 C1230 848 1290 862 1330 900", 0.8, op=.8)
-def palm(x, y, h, lean, green=False):
+def palm(x, y, h, lean):
     tx, ty = x + lean, y - h
-    colour = ' style="stroke:#2E7D4F"' if green else ""
-    P(f"M{x} {y} Q{x+lean*.2} {y-h*.6} {tx} {ty}", 3.2 if green else 1.4, extra=colour)
-    if green: o.append(f'<g class="ab-palm" style="transform-origin:{tx}px {ty}px">')
+    P(f"M{x} {y} Q{x+lean*.2} {y-h*.6} {tx} {ty}", 1.4)
     for a in (-160, -125, -95, -60, -25, 10):
         r = math.radians(a); ex, ey = tx + 46 * math.cos(r), ty + 30 * math.sin(r) + 22
-        P(f"M{tx} {ty} Q{tx + 30*math.cos(r):.1f} {ty + 26*math.sin(r) - 8:.1f} {ex:.1f} {ey:.1f}", 2.8 if green else 1.2, extra=colour)
-    if green: o.append("</g>")
-# the green accent: the tallest palm, its fronds swaying slowly
-o.append('<style>.ab-palm{transform-box:view-box;animation:ab-palm 7s ease-in-out infinite alternate}'
-         '@keyframes ab-palm{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}'
-         '@media (prefers-reduced-motion: reduce){.ab-palm{animation:none}}</style>')
+        P(f"M{tx} {ty} Q{tx + 30*math.cos(r):.1f} {ty + 26*math.sin(r) - 8:.1f} {ex:.1f} {ey:.1f}", 1.2)
 for (x, y, h, lean) in ((960, 900, 150, -10), (1100, 860, 150, -6), (1200, 900, 120, 4)): palm(x, y, h, lean)
-palm(1010, 880, 190, 8, green=True)
+# the green accent: the tallest palm draws itself (trunk, then the fronds one by one), then sways for good:
+# the whole tree leans from its base while the fronds flutter around the top of the trunk
+GREEN = "#2E7D4F"
+x, y, h, lean = 1010, 880, 190, 8
+tx, ty = x + lean, y - h
+o.append('<style>'
+         '.ab-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:ab-draw 1.4s ease-out forwards}'
+         '@keyframes ab-draw{to{stroke-dashoffset:0}}'
+         '.ab-tree{transform-box:view-box;animation:ab-tree 5.5s ease-in-out 3s infinite alternate}'
+         '@keyframes ab-tree{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}'
+         '.ab-fronds{transform-box:view-box;animation:ab-fronds 3.2s ease-in-out 3s infinite alternate}'
+         '@keyframes ab-fronds{from{transform:rotate(-12deg)}to{transform:rotate(10deg)}}'
+         '@media (prefers-reduced-motion: reduce){.ab-draw{animation:none;stroke-dashoffset:0}.ab-tree,.ab-fronds{animation:none}}'
+         '</style>')
+o.append(f'<g class="ab-tree" style="transform-origin:{x}px {y}px">')
+o.append(f'<path class="ab-draw" pathLength="1" d="M{x} {y} Q{x+lean*.2} {y-h*.6} {tx} {ty}" fill="none" stroke="{GREEN}" stroke-width="3.4" stroke-linecap="round"/>')
+o.append(f'<g class="ab-fronds" style="transform-origin:{tx}px {ty}px">')
+for k, a in enumerate((-160, -125, -95, -60, -25, 10)):
+    r = math.radians(a); ex, ey = tx + 52 * math.cos(r), ty + 34 * math.sin(r) + 24
+    o.append(f'<path class="ab-draw" style="animation-delay:{1.3 + 0.25 * k:.2f}s" pathLength="1" '
+             f'd="M{tx} {ty} Q{tx + 34*math.cos(r):.1f} {ty + 29*math.sin(r) - 9:.1f} {ex:.1f} {ey:.1f}" fill="none" stroke="{GREEN}" stroke-width="3.0" stroke-linecap="round"/>')
+o.append("</g></g>")
 # ---- nearest: the Salvo's own stonework on the left
 P("M0 900 V560 H330 V900", 2.2, BG)                                                         # a wall below, with a rail
 L(30, 600, 300, 600, 1.2); L(300, 600, 300, 900, 1.2)

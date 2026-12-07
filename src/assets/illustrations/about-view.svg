@@ -613,7 +613,6 @@
 <path d="M2080 860 V815 C2080 800 2102 800 2102 815 V860" fill="none" stroke="#111111" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
 <path d="M880 900 C930 845 1020 820 1130 818 C1240 816 1330 840 1400 880" fill="none" stroke="#111111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
 <path d="M960 900 C1010 860 1080 848 1150 848 C1230 848 1290 862 1330 900" fill="none" stroke="#111111" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
-<style>.ab-palm{transform-box:view-box;animation:ab-palm 7s ease-in-out infinite alternate}@keyframes ab-palm{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}@media (prefers-reduced-motion: reduce){.ab-palm{animation:none}}</style>
 <path d="M960 900 Q958.0 810.0 950 750" fill="none" stroke="#111111" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
 <path d="M950 750 Q921.8 733.1 906.8 761.7" fill="none" stroke="#111111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
 <path d="M950 750 Q932.8 720.7 923.6 747.4" fill="none" stroke="#111111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
@@ -635,15 +634,17 @@
 <path d="M1204 780 Q1219.0 749.5 1227.0 776.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
 <path d="M1204 780 Q1231.2 761.0 1245.7 789.3" fill="none" stroke="#111111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
 <path d="M1204 780 Q1233.5 776.5 1249.3 807.2" fill="none" stroke="#111111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
-<path d="M1010 880 Q1011.6 766.0 1018 690" fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  style="stroke:#2E7D4F"/>
-<g class="ab-palm" style="transform-origin:1018px 690px">
-<path d="M1018 690 Q989.8 673.1 974.8 701.7" fill="none" stroke="#111111" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  style="stroke:#2E7D4F"/>
-<path d="M1018 690 Q1000.8 660.7 991.6 687.4" fill="none" stroke="#111111" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  style="stroke:#2E7D4F"/>
-<path d="M1018 690 Q1015.4 656.1 1014.0 682.1" fill="none" stroke="#111111" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  style="stroke:#2E7D4F"/>
-<path d="M1018 690 Q1033.0 659.5 1041.0 686.0" fill="none" stroke="#111111" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  style="stroke:#2E7D4F"/>
-<path d="M1018 690 Q1045.2 671.0 1059.7 699.3" fill="none" stroke="#111111" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  style="stroke:#2E7D4F"/>
-<path d="M1018 690 Q1047.5 686.5 1063.3 717.2" fill="none" stroke="#111111" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  style="stroke:#2E7D4F"/>
-</g>
+<style>.ab-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:ab-draw 1.4s ease-out forwards}@keyframes ab-draw{to{stroke-dashoffset:0}}.ab-tree{transform-box:view-box;animation:ab-tree 5.5s ease-in-out 3s infinite alternate}@keyframes ab-tree{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}.ab-fronds{transform-box:view-box;animation:ab-fronds 3.2s ease-in-out 3s infinite alternate}@keyframes ab-fronds{from{transform:rotate(-12deg)}to{transform:rotate(10deg)}}@media (prefers-reduced-motion: reduce){.ab-draw{animation:none;stroke-dashoffset:0}.ab-tree,.ab-fronds{animation:none}}</style>
+<g class="ab-tree" style="transform-origin:1010px 880px">
+<path class="ab-draw" pathLength="1" d="M1010 880 Q1011.6 766.0 1018 690" fill="none" stroke="#2E7D4F" stroke-width="3.4" stroke-linecap="round"/>
+<g class="ab-fronds" style="transform-origin:1018px 690px">
+<path class="ab-draw" style="animation-delay:1.30s" pathLength="1" d="M1018 690 Q986.1 671.1 969.1 702.4" fill="none" stroke="#2E7D4F" stroke-width="3.0" stroke-linecap="round"/>
+<path class="ab-draw" style="animation-delay:1.55s" pathLength="1" d="M1018 690 Q998.5 657.2 988.2 686.1" fill="none" stroke="#2E7D4F" stroke-width="3.0" stroke-linecap="round"/>
+<path class="ab-draw" style="animation-delay:1.80s" pathLength="1" d="M1018 690 Q1015.0 652.1 1013.5 680.1" fill="none" stroke="#2E7D4F" stroke-width="3.0" stroke-linecap="round"/>
+<path class="ab-draw" style="animation-delay:2.05s" pathLength="1" d="M1018 690 Q1035.0 655.9 1044.0 684.6" fill="none" stroke="#2E7D4F" stroke-width="3.0" stroke-linecap="round"/>
+<path class="ab-draw" style="animation-delay:2.30s" pathLength="1" d="M1018 690 Q1048.8 668.7 1065.1 699.6" fill="none" stroke="#2E7D4F" stroke-width="3.0" stroke-linecap="round"/>
+<path class="ab-draw" style="animation-delay:2.55s" pathLength="1" d="M1018 690 Q1051.5 686.0 1069.2 719.9" fill="none" stroke="#2E7D4F" stroke-width="3.0" stroke-linecap="round"/>
+</g></g>
 <path d="M0 900 V560 H330 V900" fill="#F4F4F0" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" />
 <line x1="30.0" y1="600.0" x2="300.0" y2="600.0" stroke="#111111" stroke-width="1.2" stroke-linecap="round" opacity="1.0"/>
 <line x1="300.0" y1="600.0" x2="300.0" y2="900.0" stroke="#111111" stroke-width="1.2" stroke-linecap="round" opacity="1.0"/>
