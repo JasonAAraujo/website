@@ -1,4 +1,5 @@
-# Run: python3 scripts/illustrations/hero-salvo.py src/assets/illustrations/hero-salvo.svg
+# Run: python3 scripts/illustrations/hero-salvo.py src/assets/illustrations
+# (writes hero-salvo.es.svg and hero-salvo.en.svg: the labels are in each language)
 # Palacio Salvo: the crown of the tower, in perspective, seen from below.
 # Proportions measured from a daytime reference photo (1 m ~ 46 px there; z = 0 at the
 # great balcony above the square shaft). Animation classes as before: ia-c construction,
@@ -259,12 +260,17 @@ for (cx, cy) in corners:
 
 # ---------------------------------------------------------------- labels
 T = 'font-family="IBM Plex Mono, monospace" font-size="20" fill="#111111" fill-opacity="0.6"'
-out.append(f'<text class="ia-t" x="24" y="{hy-14:.0f}" {T}>LÍNEA DE HORIZONTE</text>')
+out.append(f'<text class="ia-t" x="24" y="{hy-14:.0f}" {T}>@@HORIZON@@</text>')
 for v in (vx, vy):
-    if 40 < v[0] < W - 60: out.append(f'<text class="ia-t" x="{v[0]+18:.0f}" y="{v[1]-18:.0f}" {T}>PV</text>')
+    if 40 < v[0] < W - 60: out.append(f'<text class="ia-t" x="{v[0]+18:.0f}" y="{v[1]-18:.0f}" {T}>@@VP@@</text>')
 out.append(f'<text class="ia-t" x="2076" y="56" text-anchor="end" {T}>PALACIO SALVO · 1928</text>')
 svg = (f'<svg width="100%" height="100%" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice" role="img" '
        f'aria-label="Dibujo en perspectiva de la torre del Palacio Salvo que se dibuja a sí mismo" style="display: block">'
        f'<rect width="{W}" height="{H}" fill="{BG}"></rect>' + "".join(out) + '</svg>')
-open(sys.argv[1], "w").write(svg + "\n")
+import os
+LABELS = {"es": {"@@HORIZON@@": "LÍNEA DE HORIZONTE", "@@VP@@": "PV"}, "en": {"@@HORIZON@@": "HORIZON LINE", "@@VP@@": "VP"}}
+for lang, words in LABELS.items():
+    s = svg
+    for k, v in words.items(): s = s.replace(k, v)
+    open(os.path.join(sys.argv[1], f"hero-salvo.{lang}.svg"), "w").write(s + "\n")
 print("F", round(F), "horizon", round(hy), "VPs", [round(c) for c in vx], [round(c) for c in vy], "paths", len(out), "bytes", len(svg))

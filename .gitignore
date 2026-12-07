@@ -3,3 +3,6 @@ dist/
 .astro/
 .DS_Store
 news-review.md
+
+# Temporary files Python creates when running the drawing programs
+__pycache__/

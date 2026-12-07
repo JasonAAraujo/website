@@ -11,9 +11,10 @@ const other: Lang = lang === 'es' ? 'en' : 'es';
 const twin = (await getCollection('program', (e) => e.id.startsWith(other + '/') && e.data.key === entry.data.key))[0];
 const alternate = twin ? researchBase[other] + twin.id.split('/')[1] + '/' : routes.research[other];
 const { Content } = await render(entry);
-// A line drawing for this section, if one exists: src/assets/illustrations/sections/<key>.svg
+// A line drawing for this section, if one exists: src/assets/illustrations/sections/<key>.svg,
+// or <key>.es.svg and <key>.en.svg when the drawing contains words.
 const drawings = import.meta.glob<string>('../assets/illustrations/sections/*.svg', { query: '?raw', import: 'default', eager: true });
-const drawing = drawings[`../assets/illustrations/sections/${entry.data.key}.svg`];
+const drawing = drawings[`../assets/illustrations/sections/${entry.data.key}.${lang}.svg`] ?? drawings[`../assets/illustrations/sections/${entry.data.key}.svg`];
 ---
 <Base lang={lang} title={entry.data.title} description={entry.data.summary} alternate={alternate} current="research">
   <section class="container page-head">
