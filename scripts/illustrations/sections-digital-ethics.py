@@ -74,39 +74,64 @@ Pth(o, f"M{CX-160} 800 H{CX+160} L{CX+120} 770 H{CX-120} Z", 2.2)
 L(o, CX - 14, 770, CX - 14, FY + 30, 2.2); L(o, CX + 14, 770, CX + 14, FY + 30, 2.2)
 Pth(o, f"M{CX-34} {FY+30} H{CX+34} L{CX} {FY-6} Z", 2.2, fill=BG)
 o.append(f'<circle cx="{CX}" cy="{FY}" r="9" fill="{BG}" stroke="{INK}" stroke-width="2"/>')
-# beam
-lx, ly = CX - HALF * math.cos(TILT), FY + HALF * math.sin(TILT)
-rx, ry = CX + HALF * math.cos(TILT), FY - HALF * math.sin(TILT)
-L(o, lx, ly, rx, ry, 3.0)
-# the red accent: the scale's needle, upright to the beam, swaying gently around its tilt
-for d in range(-25, 26, 5):                                                  # a small dial behind it
+# the scale, in motion. The beam, its end rings and the red needle turn together around the fulcrum;
+# each pan follows its end of the beam, staying level. In each 14-second cycle the scale starts tipped
+# toward the box (the system), swings right to left, overshoots a little, settles tipped toward the
+# people (as it rests), holds, then slowly rises back. Still, tipped toward the people, for visitors
+# who ask for less motion.
+T = math.degrees(TILT)
+STEPS = [(0, T), (35, -(T + 2.5)), (47, -(T - 1.2)), (57, -T), (85, -T), (100, T)]   # % of the cycle, beam angle (deg; + = right end down)
+REST = -T
+def end_shift(side, deg):                       # how far an end of the beam moves from level, at this angle
+    a = math.radians(deg)
+    return (side * (HALF * math.cos(a) - HALF), side * HALF * math.sin(a))
+def frames(name, fn):
+    return f"@keyframes {name}{{" + "".join(f"{pc}%{{transform:{fn(d)}}}" for pc, d in STEPS) + "}"
+rot = lambda d: f"rotate({d:.2f}deg)"
+mv = lambda side: (lambda d: "translate({:.1f}px,{:.1f}px)".format(*end_shift(side, d)))
+o.append('<style>'
+         '.et-beam,.et-pan-l,.et-pan-r{transform-box:view-box;animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}'
+         '.et-beam{animation-name:et-beam}.et-pan-l{animation-name:et-pan-l}.et-pan-r{animation-name:et-pan-r}'
+         + frames("et-beam", rot) + frames("et-pan-l", mv(-1)) + frames("et-pan-r", mv(1)) +
+         '@media (prefers-reduced-motion: reduce){.et-beam,.et-pan-l,.et-pan-r{animation:none}'
+         f'.et-beam{{transform:{rot(REST)}}}.et-pan-l{{transform:{mv(-1)(REST)}}}.et-pan-r{{transform:{mv(1)(REST)}}}}}'
+         '</style>')
+# a small dial behind the needle (fixed)
+for d in range(-25, 26, 5):
     a = math.radians(d); r0, r1 = 182, (204 if d % 10 == 0 else 194)
     L(o, CX + r0 * math.sin(a), FY - r0 * math.cos(a), CX + r1 * math.sin(a), FY - r1 * math.cos(a), 1.0, 'opacity="0.7"')
-o.append('<style>.et-red{transform-box:view-box;animation:et-red 6s ease-in-out infinite alternate}'
-         f'@keyframes et-red{{from{{transform:rotate({-math.degrees(TILT) - 9:.1f}deg)}}to{{transform:rotate({-math.degrees(TILT) + 9:.1f}deg)}}}}'
-         f'@media (prefers-reduced-motion: reduce){{.et-red{{animation:none;transform:rotate({-math.degrees(TILT):.1f}deg)}}}}</style>')
-o.append(f'<g class="et-red" style="transform-origin:{CX}px {FY}px"><line x1="{CX}" y1="{FY}" x2="{CX}" y2="{FY - 172}" stroke="#C8102E" stroke-width="4" stroke-linecap="round"/>'
-         f'<circle cx="{CX}" cy="{FY - 172}" r="8" fill="#C8102E"/></g>')
-for (ex, ey) in ((lx, ly), (rx, ry)): o.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="7" fill="{BG}" stroke="{INK}" stroke-width="2"/>')
-def pan(ex, ey, drop=250, w=150):
+lx, ly, rx, ry = CX - HALF, FY, CX + HALF, FY            # the beam's ends, level; the movement does the tilting
+def pan(ex, ey, side, drop=250, w=150):
+    o.append(f'<g class="et-pan-{"l" if side < 0 else "r"}" style="transform:{mv(side)(REST)}">')
     py = ey + drop
     for dx in (-w, 0, w): L(o, ex, ey, ex + dx, py, 1.2)
     Pth(o, f"M{ex-w-10:.1f} {py:.1f} Q{ex:.1f} {py+70:.1f} {ex+w+10:.1f} {py:.1f} Z", 2.2, fill=BG)
     return py
-lpy = pan(lx, ly); rpy = pan(rx, ry)
-# on the left pan: a small group of people
+# left pan: a small group of people
+lpy = pan(lx, ly, -1)
 for i, dx in enumerate((-96, -48, 0, 48, 96)):
     hx, base = lx + dx, lpy - 2
     tall = 54 if i % 2 == 0 else 46
     Pth(o, f"M{hx-19:.1f} {base:.1f} Q{hx-19:.1f} {base-tall+14:.1f} {hx:.1f} {base-tall+14:.1f} Q{hx+19:.1f} {base-tall+14:.1f} {hx+19:.1f} {base:.1f}", 2.0, fill=BG)
     o.append(f'<circle cx="{hx:.1f}" cy="{base-tall:.1f}" r="13" fill="{BG}" stroke="{INK}" stroke-width="2"/>')
-# on the right pan: a closed box, the system, with its inner workings dotted
+o.append("</g>")
+# right pan: a closed box, the system, with its inner workings dotted
+rpy = pan(rx, ry, 1)
 bx, by, s = rx, rpy - 4, 82
 front = f"M{bx-s/2:.1f} {by:.1f} V{by-s:.1f} H{bx+s/2:.1f} V{by:.1f} Z"
 top = f"M{bx-s/2:.1f} {by-s:.1f} L{bx-s/2+30:.1f} {by-s-24:.1f} H{bx+s/2+30:.1f} L{bx+s/2:.1f} {by-s:.1f} Z"
 side = f"M{bx+s/2:.1f} {by:.1f} V{by-s:.1f} L{bx+s/2+30:.1f} {by-s-24:.1f} V{by-24:.1f} Z"
 for d in (side, top, front): Pth(o, d, 2.2, fill=BG)
 Pth(o, f"M{bx-s/2+16:.1f} {by-s/2:.1f} H{bx+s/2-16:.1f} M{bx:.1f} {by-s+16:.1f} V{by-16:.1f}", 1.2, DOTS)
+o.append("</g>")
+# the beam with its end rings and the red needle, turning as one piece
+o.append(f'<g class="et-beam" style="transform-origin:{CX}px {FY}px;transform:{rot(REST)}">')
+L(o, lx, ly, rx, ry, 3.0)
+for (ex, ey) in ((lx, ly), (rx, ry)): o.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="7" fill="{BG}" stroke="{INK}" stroke-width="2"/>')
+o.append(f'<line x1="{CX}" y1="{FY}" x2="{CX}" y2="{FY - 172}" stroke="#C8102E" stroke-width="4" stroke-linecap="round"/>'
+         f'<circle cx="{CX}" cy="{FY - 172}" r="8" fill="#C8102E"/>')
+o.append(f'<circle cx="{CX}" cy="{FY}" r="9" fill="{BG}" stroke="{INK}" stroke-width="2"/>')
+o.append("</g>")
 o.append("</svg>")
 ethics = "\n".join(o) + "\n"
 
