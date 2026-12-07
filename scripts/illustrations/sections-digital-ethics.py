@@ -75,24 +75,27 @@ L(o, CX - 14, 770, CX - 14, FY + 30, 2.2); L(o, CX + 14, 770, CX + 14, FY + 30, 
 Pth(o, f"M{CX-34} {FY+30} H{CX+34} L{CX} {FY-6} Z", 2.2, fill=BG)
 o.append(f'<circle cx="{CX}" cy="{FY}" r="9" fill="{BG}" stroke="{INK}" stroke-width="2"/>')
 # the scale, in motion. The beam, its end rings and the red needle turn together around the fulcrum;
-# each pan follows its end of the beam, staying level. In each 14-second cycle the scale starts tipped
-# toward the box (the system), swings right to left, overshoots a little, settles tipped toward the
-# people (as it rests), holds, then slowly rises back. Still, tipped toward the people, for visitors
+# each pan follows its end of the beam, staying level. The scale starts tipped toward the box (the
+# system) and swings once, right to left: the people's side goes down and wins. From then on it only
+# rocks gently on the people's side, never tipping back. Still, tipped toward the people, for visitors
 # who ask for less motion.
 T = math.degrees(TILT)
-STEPS = [(0, T), (35, -(T + 2.5)), (47, -(T - 1.2)), (57, -T), (85, -T), (100, T)]   # % of the cycle, beam angle (deg; + = right end down)
+SWING = [(0, T), (55, -(T + 3)), (78, -(T - 1.5)), (100, -T)]          # the one swing, 6 s (% of it, beam angle; + = right end down)
+ROCK = [(0, -T), (100, -(T + 3.5))]                                    # then, for good, 5 s each way: always on the people's side
 REST = -T
 def end_shift(side, deg):                       # how far an end of the beam moves from level, at this angle
     a = math.radians(deg)
     return (side * (HALF * math.cos(a) - HALF), side * HALF * math.sin(a))
-def frames(name, fn):
-    return f"@keyframes {name}{{" + "".join(f"{pc}%{{transform:{fn(d)}}}" for pc, d in STEPS) + "}"
+def frames(name, fn, steps):
+    return f"@keyframes {name}{{" + "".join(f"{pc}%{{transform:{fn(d)}}}" for pc, d in steps) + "}"
 rot = lambda d: f"rotate({d:.2f}deg)"
 mv = lambda side: (lambda d: "translate({:.1f}px,{:.1f}px)".format(*end_shift(side, d)))
+timing = lambda n: f"animation:{n}-swing 6s ease-in-out 0s 1 both,{n}-rock 5s ease-in-out 6s infinite alternate"
 o.append('<style>'
-         '.et-beam,.et-pan-l,.et-pan-r{transform-box:view-box;animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}'
-         '.et-beam{animation-name:et-beam}.et-pan-l{animation-name:et-pan-l}.et-pan-r{animation-name:et-pan-r}'
-         + frames("et-beam", rot) + frames("et-pan-l", mv(-1)) + frames("et-pan-r", mv(1)) +
+         '.et-beam,.et-pan-l,.et-pan-r{transform-box:view-box}'
+         f'.et-beam{{{timing("et-beam")}}}.et-pan-l{{{timing("et-pan-l")}}}.et-pan-r{{{timing("et-pan-r")}}}'
+         + "".join(frames(f"{n}-{part}", fn, steps) for n, fn in (("et-beam", rot), ("et-pan-l", mv(-1)), ("et-pan-r", mv(1)))
+                   for part, steps in (("swing", SWING), ("rock", ROCK))) +
          '@media (prefers-reduced-motion: reduce){.et-beam,.et-pan-l,.et-pan-r{animation:none}'
          f'.et-beam{{transform:{rot(REST)}}}.et-pan-l{{transform:{mv(-1)(REST)}}}.et-pan-r{{transform:{mv(1)(REST)}}}}}'
          '</style>')
@@ -117,12 +120,17 @@ for i, dx in enumerate((-96, -48, 0, 48, 96)):
 o.append("</g>")
 # right pan: a closed box, the system, with its inner workings dotted
 rpy = pan(rx, ry, 1)
-bx, by, s = rx, rpy - 4, 82
+bx, by, s = rx, rpy - 4, 104
 front = f"M{bx-s/2:.1f} {by:.1f} V{by-s:.1f} H{bx+s/2:.1f} V{by:.1f} Z"
 top = f"M{bx-s/2:.1f} {by-s:.1f} L{bx-s/2+30:.1f} {by-s-24:.1f} H{bx+s/2+30:.1f} L{bx+s/2:.1f} {by-s:.1f} Z"
 side = f"M{bx+s/2:.1f} {by:.1f} V{by-s:.1f} L{bx+s/2+30:.1f} {by-s-24:.1f} V{by-24:.1f} Z"
 for d in (side, top, front): Pth(o, d, 2.2, fill=BG)
-Pth(o, f"M{bx-s/2+16:.1f} {by-s/2:.1f} H{bx+s/2-16:.1f} M{bx:.1f} {by-s+16:.1f} V{by-16:.1f}", 1.2, DOTS)
+# the algorithm: a flowchart decision (a diamond), a line coming in from above, two branches going out
+cx_, cy_ = bx, by - s / 2 + 2; dw, dh = 20, 15
+Pth(o, f"M{cx_:.1f} {cy_-dh:.1f} L{cx_+dw:.1f} {cy_:.1f} L{cx_:.1f} {cy_+dh:.1f} L{cx_-dw:.1f} {cy_:.1f} Z", 2.0)
+Pth(o, f"M{cx_:.1f} {by-s+14:.1f} V{cy_-dh:.1f}", 2.0)                                                     # in
+Pth(o, f"M{cx_-dw:.1f} {cy_:.1f} H{cx_-34:.1f} V{by-14:.1f} M{cx_+dw:.1f} {cy_:.1f} H{cx_+34:.1f} V{by-14:.1f}", 2.0)   # yes / no
+for ax_ in (cx_ - 34, cx_ + 34): Pth(o, f"M{ax_-5:.1f} {by-21:.1f} L{ax_:.1f} {by-14:.1f} L{ax_+5:.1f} {by-21:.1f}", 2.0)   # arrowheads
 o.append("</g>")
 # the beam with its end rings and the red needle, turning as one piece
 o.append(f'<g class="et-beam" style="transform-origin:{CX}px {FY}px;transform:{rot(REST)}">')
