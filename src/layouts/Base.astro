@@ -13,8 +13,9 @@ interface Props {
   description: string;
   alternate: string;       // the same page in the other language
   current?: RouteKey;      // which menu item to highlight
+  noindex?: boolean;       // true: search engines should not list this page (the 'not found' page)
 }
-const { lang, title, description, alternate, current } = Astro.props;
+const { lang, title, description, alternate, current, noindex } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === 'es' ? 'en' : 'es';
 const fullTitle = title ? `${title} · ${t.siteName}` : `${t.siteName} · ${t.fullName}`;
@@ -32,7 +33,7 @@ const shareAlt = `${t.siteName}: ${t.heroTitle} ${t.heroSubtitle}`;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={pageUrl} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={pageUrl} />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t.fullName} />
     <meta property="og:title" content={fullTitle} />
