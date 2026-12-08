@@ -12,6 +12,7 @@ export const routes = {
   home:     { es: '/',                     en: '/en/' },
   research: { es: '/investigacion/',       en: '/en/research/' },
   journal:  { es: '/revista/',             en: '/en/journal/' },
+  podcast:  { es: '/podcast/',             en: '/en/podcast/' },
   events:   { es: '/eventos/',             en: '/en/events/' },
   news:     { es: '/noticias/',            en: '/en/news/' },
   about:    { es: '/acerca/',              en: '/en/about/' },
@@ -38,7 +39,7 @@ export const ui = {
     footerInstitute: 'Instituto',
     footerContact: 'Contacto',
     footerLinks: {
-      program: 'Programa 2027-2028', sections: 'Ejes del programa', journal: 'Revista IdEA', events: 'Archivo de eventos',
+      program: 'Programa 2027-2028', sections: 'Ejes del programa', journal: 'Revista IdEA', podcast: 'Diálogos IdEA (podcast)', events: 'Archivo de eventos',
       about: 'Acerca', community: 'Comunidad', council: 'Consejo Científico', support: 'Apoyar al Instituto', contact: 'Contacto',
     },
     copyright: '© 2026 Instituto de Estudios Avanzados de Montevideo',
@@ -96,7 +97,7 @@ export const ui = {
     footerInstitute: 'Institute',
     footerContact: 'Contact',
     footerLinks: {
-      program: '2027-2028 program', sections: 'Program sections', journal: 'IdEA Journal', events: 'Event archive',
+      program: '2027-2028 program', sections: 'Program sections', journal: 'IdEA Journal', podcast: 'Diálogos IdEA (podcast)', events: 'Event archive',
       about: 'About', community: 'Community', council: 'Scientific Council', support: 'Support the Institute', contact: 'Contact',
     },
     copyright: '© 2026 Institute for Advanced Studies of Montevideo',
@@ -167,5 +168,9 @@ export const illustrationLabels = {
   about: {
     es: 'Montevideo desde el Palacio Salvo: la Plaza Independencia, la ciudad, el puerto y el Cerro, en un dibujo de líneas',
     en: 'Montevideo from the Palacio Salvo: Plaza Independencia, the city, the port and the Cerro, in a line drawing',
+  },
+  podcast: {
+    es: 'Varias voces como líneas que vienen de los dos lados, se entrelazan en el centro y vuelven a separarse',
+    en: 'Several voices as lines coming from both sides, weaving together in the middle and parting again',
   },
 } as const;

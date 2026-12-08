@@ -8,13 +8,13 @@ import { z } from 'astro/zod';
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
   schema: ({ image }) => z.object({
-    key: z.enum(['research', 'researchClosing', 'journal', 'events', 'news', 'about', 'community', 'support', 'contact']),
+    key: z.enum(['research', 'researchClosing', 'journal', 'events', 'news', 'about', 'community', 'support', 'contact', 'podcast']),
     label: z.string().optional(),   // small lowercase label above the title
     title: z.string(),
     description: z.string(),        // one sentence, shown in search results
     photo: image().optional(),      // optional wide photo shown under the title
     photoAlt: z.string().optional(),// what the photo shows, for screen readers
-    illustration: z.enum(['hero', 'program', 'journal', 'events', 'news', 'about']).optional(), // one of the design's drawings, under the title
+    illustration: z.enum(['hero', 'program', 'journal', 'events', 'news', 'about', 'podcast']).optional(), // one of the design's drawings, under the title
   }),
 });
 

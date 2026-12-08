@@ -4,6 +4,7 @@
 // =====================================================================
 export const visible = {
   journal: true,   // Revista IdEA: page, menu and footer links
+  podcast: false,  // Diálogos IdEA (the podcast): page and footer link; on when the first episode is out
   journalOnHomepage: false, // Revista IdEA card and articles on the homepage
   news: true,      // Noticias: page and menu link
   support: true,   // Apoyar al Instituto: page and footer link
