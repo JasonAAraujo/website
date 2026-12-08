@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "headline": "New York Times sues Musk's SpaceXSI over Grok AI copyright infringement",
+      "headlineLang": "en",
+      "outlet": "The Jerusalem Post",
+      "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917464",
+      "published": "2026-12-08T06:18:24.000Z",
+      "themes": [
+        "ethics",
+        "digital"
+      ],
+      "summary_es": "Según The Jerusalem Post, The New York Times acusó a SpaceXSI de usar ilegalmente sus artículos para entrenar a Grok, desviar tráfico web y amenazar la viabilidad financiera de la industria periodística.",
+      "summary_en": "The Jerusalem Post reports that The New York Times accused SpaceXSI of unlawfully using its articles to train Grok, diverting web traffic and threatening the financial viability of the news industry."
+    },
+    {
+      "headline": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+      "headlineLang": "en",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+      "published": "2026-12-08T12:00:38.000Z",
+      "themes": [
+        "digital"
+      ],
+      "summary_es": "Según The Guardian, cada vez más personas piden consejos de pareja a chatbots, y los modelos de lenguaje también se están convirtiendo en un detonante de rupturas.",
+      "summary_en": "The Guardian reports that people increasingly ask chatbots for relationship advice, and that language models are also becoming a trigger for couples breaking up."
+    },
+    {
+      "headline": "Suno prepara una insignia de «autoría humana»",
+      "headlineLang": "es",
+      "outlet": "Hispasonic",
+      "url": "https://www.hispasonic.com/noticias/suno-prepara-insignia-autoria-humana-canciones/49503",
+      "published": "2026-12-08T10:04:51.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según Hispasonic, el director ejecutivo de Suno prepara unas Liner Notes privadas que mostrarán el trabajo humano de cada tema y una insignia opcional de autoría humana. También apoya que YouTube excluya del reparto de las suscripciones las canciones hechas íntegramente con IA.",
+      "summary_en": "Hispasonic reports that Suno's CEO is preparing private Liner Notes showing the human work behind each track and an optional human authorship badge. He also supports YouTube excluding songs made entirely with AI from subscription revenue sharing."
+    },
+    {
+      "headline": "Harvard estudia si la inteligencia artificial perjudica el aprendizaje",
+      "headlineLang": "es",
+      "outlet": "Impacto Castex",
+      "url": "https://impactocastex.com.ar/sociedad/21464/harvard-estudia-si-la-inteligencia-artificial-perjudica-el-aprendizaje",
+      "published": "2026-12-08T10:30:10.000Z",
+      "themes": [
+        "digital",
+        "human"
+      ],
+      "summary_es": "Según Impacto Castex, un experimento con estudiantes de álgebra lineal compara el trabajo con tutores humanos y el uso de IA; resultados preliminares, con una muestra reducida, sugieren que resolver problemas con IA podría afectar el aprendizaje.",
+      "summary_en": "Impacto Castex reports that an experiment with linear algebra students compares work with human tutors and AI use; preliminary results from a small sample suggest solving problems with AI could affect learning."
+    },
+    {
+      "headline": "Delhi HC allows intervenors to participate in ANI-OpenAI copyright matter",
+      "headlineLang": "en",
+      "outlet": "Livemint",
+      "url": "https://www.livemint.com/companies/news/delhi-hc-ani-openai-copyright-matter-digital-news-content-11796716483019.html",
+      "published": "2026-12-08T08:57:10.000Z",
+      "themes": [
+        "ethics",
+        "diversity"
+      ],
+      "summary_es": "Según Livemint, un tribunal colegiado admitió una solicitud de intervención en la disputa por el uso de contenido periodístico publicado por ANI para entrenar los modelos de ChatGPT.",
+      "summary_en": "Livemint reports that a division bench allowed an intervention application in the dispute over the use of news content published by ANI to train ChatGPT's AI models."
+    },
+    {
+      "headline": "Apple accused of scanning physical books for AI training in US copyright lawsuit",
+      "headlineLang": "en",
+      "outlet": "The Bookseller",
+      "url": "https://www.thebookseller.com/news/apple-accused-of-scanning-physical-books-for-ai-training-in-us-copyright-lawsuit",
+      "published": "2026-12-08T08:46:22.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según The Bookseller, documentos presentados en una demanda por derechos de autor en EE. UU. acusan a Apple de ampliar un proyecto para escanear libros impresos y entrenar sus modelos de IA, tras concluir que comprarlos y digitalizarlos era más barato que licenciar libros electrónicos.",
+      "summary_en": "The Bookseller reports that documents filed in a US copyright lawsuit accuse Apple of expanding a project to scan physical books to train its AI models, after finding buying and digitising them cheaper than licensing e-books."
+    },
+    {
+      "headline": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "headlineLang": "en",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+      "published": "2026-12-08T07:00:53.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según The Guardian, organizaciones de libertades civiles advirtieron que el futuro Servicio Nacional de Policía, que supervisará la policía antiterrorista y el uso de IA para identificar sospechosos, podría quedar fuera de las leyes de acceso a la información.",
+      "summary_en": "The Guardian reports that civil liberties groups warned the planned National Police Service, which will oversee counter-terrorism policing and the use of AI to identify suspects, may be shielded from freedom of information laws."
+    },
+    {
+      "headline": "LPF explores using AI to enhance film censorship process",
+      "headlineLang": "en",
+      "outlet": "The Sun Malaysia",
+      "url": "https://thesun.my/news/lpf-explores-ai-to-enhance-film-censorship-process/",
+      "published": "2026-12-08T06:50:32.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según The Sun Malaysia, la Junta de Censura Cinematográfica explora usar IA para ayudar a identificar escenas que requieren revisión, como contenido sexual y violencia, aunque no reemplazará a los miembros de la LPF.",
+      "summary_en": "The Sun Malaysia reports that the Film Censorship Board is exploring AI to help identify scenes needing scrutiny, such as sexual content and violence, but it will not replace LPF members."
+    },
+    {
+      "headline": "Chariot Open-Sources Indic Shift to Reduce Token Usage Across Indian Languages",
+      "headlineLang": "en",
+      "outlet": "CIOL",
+      "url": "https://www.ciol.com/tech/chariot-open-sources-indic-shift-tokenizer-indian-languages-12876119",
+      "published": "2026-12-08T06:26:08.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según CIOL, Chariot liberó como código abierto Indic Shift, un tokenizador diseñado para reducir el uso de tokens en 22 lenguas indias al compartir vocabulario entre diez escrituras brahmánicas.",
+      "summary_en": "CIOL reports that Chariot open-sourced Indic Shift, a tokenizer designed to reduce token usage across 22 Indian languages by sharing vocabulary across ten Brahmic scripts."
+    },
+    {
+      "headline": "El oráculo de la IA: ¿por qué deberíamos desconfiar más de las predicciones?",
+      "headlineLang": "es",
+      "outlet": "la diaria",
+      "url": "https://ladiaria.com.uy/cotidiana/articulo/2026/12/el-oraculo-de-la-ia-por-que-deberiamos-desconfiar-mas-de-las-predicciones/",
+      "published": "2026-12-08T03:43:42.000Z",
+      "themes": [
+        "concepts",
+        "ethics"
+      ],
+      "summary_es": "Según la diaria, una nota aborda el nuevo libro de la filósofa mexicano-británica Carissa Véliz, sobre la historia de los vaticinios y cómo las narrativas actuales de la IA quitan libertad y socavan la democracia.",
+      "summary_en": "la diaria reports on the new book by Mexican-British philosopher Carissa Véliz, about the history of predictions and how current AI narratives take away freedom and undermine democracy."
+    },
+    {
+      "headline": "Netflix defiende la IA en el cine de Fincher ante las críticas",
+      "headlineLang": "es",
+      "outlet": "Anmo Sugoi",
+      "url": "https://anmosugoi.com/netflix-defiende-ia-cine-fincher-cliff-booth/",
+      "published": "2026-12-08T06:51:37.000Z",
+      "themes": [
+        "human",
+        "concepts"
+      ],
+      "summary_es": "Según Anmo Sugoi, Sarandos defiende la IA que hizo posible el filme de Fincher, cuyo uso está confirmado en el montaje de diálogos, mientras la polémica sigue sin planos identificados.",
+      "summary_en": "Anmo Sugoi reports that Sarandos defends the AI that made Fincher's film possible, its use confirmed in dialogue editing, while the controversy continues without any identified shots."
+    },
+    {
+      "headline": "Hainan festival spotlights emerging AI film talent",
+      "headlineLang": "en",
+      "outlet": "China Daily",
+      "url": "https://www.chinadaily.com.cn/a/202612/08/WS6b17cecce4b03ebf851a0fe1.html",
+      "published": "2026-12-08T09:32:59.000Z",
+      "themes": [
+        "human"
+      ],
+      "summary_es": "Según China Daily, la gala de cine con IA del 8.º Festival Internacional de Cine de la Isla de Hainan, un evento paralelo dedicado al cine basado en tecnología, se inauguró el 7 de diciembre y sigue hasta el 9 en Sanya.",
+      "summary_en": "China Daily reports that the AI Film Gala of the 8th Hainan Island International Film Festival, a subsidiary event on technology-driven cinema, opened on Dec 7 and runs until Dec 9 in Sanya."
+    }
+  ]
+}
