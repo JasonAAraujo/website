@@ -238,6 +238,14 @@ a:hover { color: var(--color-link-hover); }
 .panel { background: var(--color-panel); }
 .panel .two-columns { padding-bottom: 88px; }
 .panel-text { margin: 0; max-width: 440px; color: var(--color-body); }
+/* Podcast: the band on the homepage (text and cover) and the note on the research page. */
+.podcast-cover { justify-self: end; align-self: center; width: 100%; max-width: 320px; }
+.podcast-cover img { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+.podcast-note { display: flex; flex-direction: column; gap: 8px; max-width: 760px; margin-bottom: 88px; padding: 24px 28px;
+  border-left: 3px solid #C8102E; background: var(--color-panel); text-decoration: none; color: var(--color-ink); }
+.podcast-note-title { font-family: var(--font-display); font-weight: 500; font-size: 22px; }
+.podcast-note-text { color: var(--color-body); }
+@media (max-width: 700px) { .podcast-cover { justify-self: start; max-width: 240px; } }
 
 /* The five program sections, each under a black line. */
 .section-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0 32px; }
