@@ -3,10 +3,10 @@
 // A drawing that contains words has one file per language (name.es.svg, name.en.svg);
 // the others have a single file (name.svg) shared by both languages.
 import { illustrationLabels, type Lang } from '../i18n/ui';
-interface Props { name: 'hero' | 'program' | 'journal' | 'events' | 'news' | 'about'; lang: Lang }
+interface Props { name: 'hero' | 'program' | 'journal' | 'events' | 'news' | 'about' | 'podcast'; lang: Lang }
 const { name, lang } = Astro.props;
 const files = import.meta.glob<string>('../assets/illustrations/*.svg', { query: '?raw', import: 'default', eager: true });
-const file = { hero: 'hero-salvo', program: 'program-punchcard', journal: 'revista-contours', events: 'events-seminar', news: 'news-sources', about: 'about-view' }[name];
+const file = { hero: 'hero-salvo', program: 'program-punchcard', journal: 'revista-contours', events: 'events-seminar', news: 'news-sources', about: 'about-view', podcast: 'podcast-voices' }[name];
 const raw = files[`../assets/illustrations/${file}.${lang}.svg`] ?? files[`../assets/illustrations/${file}.svg`];
 const svg = raw.replace(/aria-label="[^"]*"/, `aria-label="${illustrationLabels[name][lang]}"`);
 ---

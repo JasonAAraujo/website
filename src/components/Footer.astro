@@ -27,6 +27,7 @@ const l = t.footerLinks;
       <a href={url(routes.research[lang])}>{l.program}</a>
       <a href={url(routes.research[lang]) + '#ejes'}>{l.sections}</a>
       {visible.journal && <a href={url(routes.journal[lang])}>{l.journal}</a>}
+      {visible.podcast && <a href={url(routes.podcast[lang])}>{l.podcast}</a>}
       <a href={url(routes.events[lang])}>{l.events}</a>
     </div>
     <div class="footer-column">
