@@ -1,0 +1,36 @@
+---
+// The page GitHub Pages shows when an address does not exist. Visitors may have come from either
+// language, so it speaks both: Spanish first, then English, each with links to the main sections.
+// The drawing: the receding arches of the first homepage, a passage that leads nowhere.
+import Base from '../layouts/Base.astro';
+import { ui, routes, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+import arches from '../assets/illustrations/not-found-arches.svg?raw';
+const text = {
+  es: { title: 'Página no encontrada', lead: 'La dirección que buscás no existe o cambió de lugar.', home: 'Inicio' },
+  en: { title: 'Page not found', lead: 'The address you are looking for does not exist or has moved.', home: 'Home' },
+};
+const sections = ['research', 'journal', 'events', 'news', 'about'] as const;
+const svg = arches.replace('aria-label=""', 'aria-hidden="true"');
+---
+<Base lang="es" title="Página no encontrada · Page not found" description="Página no encontrada · Page not found" alternate="/en/" noindex>
+  <section class="container page-head">
+    <p class="section-label">404</p>
+    <h1 class="page-title">{text.es.title}</h1>
+  </section>
+  <figure class="container page-photo"><div class="page-illustration" set:html={svg} /></figure>
+  <section class="container page-body">
+    <div class="prose not-found">
+      {(['es', 'en'] as Lang[]).map((lang) => (
+        <div lang={lang}>
+          {lang === 'en' && <h2>{text.en.title}</h2>}
+          <p>{text[lang].lead}</p>
+          <p class="not-found-links">
+            <a href={url(routes.home[lang])}>{text[lang].home}</a>
+            {sections.map((k) => <> · <a href={url(routes[k][lang])}>{ui[lang].nav[k]}</a></>)}
+          </p>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>
