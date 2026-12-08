@@ -5,6 +5,8 @@ import Base from '../layouts/Base.astro';
 import ProgramSections from './ProgramSections.astro';
 import Illustration from './Illustration.astro';
 import { ui, routes, type Lang } from '../i18n/ui';
+import { visible } from '../config/visible';
+import { url } from '../lib/url';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang];
@@ -28,6 +30,15 @@ const Closing = closing ? (await render(closing)).Content : null;
     <p class="section-label">{t.sectionsTitle}</p>
     <ProgramSections lang={lang} />
   </section>
+  {visible.podcast && (
+    <aside class="container">
+      <a class="podcast-note" href={url(routes.podcast[lang])}>
+        <span class="podcast-note-title">{t.podcastNoteTitle}</span>
+        <span class="podcast-note-text">{t.podcastNoteText}</span>
+        <span class="strong-link">{t.podcastNoteLink}</span>
+      </a>
+    </aside>
+  )}
   {Closing && (
     <section class="container page-body">
       <div class="prose"><Closing /></div>

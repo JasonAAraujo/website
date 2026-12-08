@@ -1,7 +1,8 @@
 // The cover of the podcast Diálogos IdEA for podcast apps (Spotify, Apple Podcasts…):
 // a square 3000 × 3000 image (Apple accepts 1400 to 3000) with the name in large letters, readable
 // as a small thumbnail, over the voices drawing (src/assets/illustrations/podcast-cover-art.svg).
-// The words are the same in every language. Needs Playwright: node scripts/podcast/cover.mjs
+// It also makes the preview image shown when the Podcast page is shared (public/og/podcast.png,
+// 1200 × 630). The words are the same in every language. Needs Playwright: node scripts/podcast/cover.mjs
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -28,4 +29,26 @@ const tab = await browser.newPage({ viewport: { width: 1000, height: 1000 }, dev
 await tab.setContent(html, { waitUntil: 'networkidle' });
 await tab.evaluate(() => document.fonts.ready);
 await tab.screenshot({ path: 'src/assets/podcast/dialogos-idea-cover.png' });
+
+// the preview card for shared links: the name on the left, the voices weaving together on the right
+const voices = readFileSync('src/assets/illustrations/podcast-voices.svg', 'utf8');
+const card = `<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box} body{width:1200px;height:630px;display:flex;background:#fff;font-family:Inter,sans-serif;color:#111}
+.text{width:630px;padding:64px 0 52px 64px;display:flex;flex-direction:column}
+.label{font-family:'IBM Plex Mono',monospace;font-size:20px;letter-spacing:.18em;color:#6b6b66}
+h1{font-family:'Inter Tight';font-weight:500;font-size:96px;line-height:.95;letter-spacing:-.04em;margin-top:28px} h1 span{color:#C8102E}
+p{font-size:23px;line-height:1.35;color:#6b6b66;margin-top:28px;max-width:500px}
+.by{margin-top:auto;display:flex;align-items:center;gap:14px;font-family:'Inter Tight';font-weight:600;font-size:24px} .by img{width:48px;height:48px}
+.cover{width:570px;height:630px;background:#F4F4F0;overflow:hidden} .cover svg{width:100%;height:100%;display:block}
+</style></head><body>
+<div class="text"><div class="label">PODCAST</div><h1>Diálogos<br>IdEA<span>.</span></h1>
+<p>Un podcast del Instituto de Estudios Avanzados de Montevideo · A podcast from the Institute for Advanced Studies of Montevideo</p>
+<div class="by"><img src="data:image/png;base64,${logo}">IEA Montevideo</div></div>
+<div class="cover">${voices}</div></body></html>`;
+const cardTab = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: 'reduce' });   // the red voice fully drawn
+await cardTab.setContent(card, { waitUntil: 'networkidle' });
+await cardTab.evaluate(() => document.fonts.ready);
+await cardTab.screenshot({ path: 'public/og/podcast.png' });
 await browser.close();

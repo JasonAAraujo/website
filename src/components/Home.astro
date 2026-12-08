@@ -1,5 +1,7 @@
 ---
 // The homepage, shared by / (Spanish) and /en/ (English).
+import { Image } from 'astro:assets';
+import podcastCover from '../assets/podcast/dialogos-idea-cover.png';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Illustration from './Illustration.astro';
@@ -82,6 +84,22 @@ const featuredEvent = upcoming ?? events.at(-1);
       <ProgramSections lang={lang} />
     </div>
   </section>
+
+  {visible.podcast && (
+  <section class="container section-block podcast-band">
+    <div class="two-columns no-rule">
+      <div class="stack">
+        <p class="section-label">{t.podcastLabel}</p>
+        <h2 class="section-title">Diálogos IdEA</h2>
+        <p class="panel-text">{t.podcastText}</p>
+        <a class="strong-link" href={url(routes.podcast[lang])}>{t.podcastLink}</a>
+      </div>
+      <a class="podcast-cover" href={url(routes.podcast[lang])} aria-hidden="true" tabindex="-1">
+        <Image src={podcastCover} alt="" widths={[320, 640]} sizes="320px" />
+      </a>
+    </div>
+  </section>
+  )}
 
   <section class="container section-block">
     <div class="section-head">

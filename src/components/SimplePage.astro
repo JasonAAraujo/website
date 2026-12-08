@@ -13,7 +13,7 @@ const { Content } = await render(entry);
 const other: Lang = lang === 'es' ? 'en' : 'es';
 const { key, label, title, description, photo, photoAlt, illustration } = entry.data;
 ---
-<Base lang={lang} title={title} description={description} alternate={routes[key][other]} current={key}>
+<Base lang={lang} title={title} description={description} alternate={routes[key][other]} current={key} shareImage={key === 'podcast' ? '/og/podcast.png' : undefined}>
   <section class="container page-head">
     {label && <p class="section-label">{label}</p>}
     <h1 class="page-title">{title}</h1>
