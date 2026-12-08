@@ -9,19 +9,19 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const art = readFileSync('src/assets/illustrations/podcast-cover-art.svg', 'utf8');
 const logo = readFileSync('src/assets/brand/logo-iea.png').toString('base64');
 const html = `<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 *{margin:0;box-sizing:border-box} body{width:1000px;height:1000px;position:relative;font-family:'Inter Tight',sans-serif;color:#111}
 .art{position:absolute;inset:0} .art svg{width:100%;height:100%;display:block}
 .label{position:absolute;left:70px;top:76px;font-family:'IBM Plex Mono',monospace;font-size:26px;letter-spacing:.18em;color:#6b6b66}
 h1{position:absolute;left:62px;top:130px;font-weight:500;font-size:178px;line-height:.92;letter-spacing:-.04em}
-h1 span{color:#C8102E}
+h1 span{color:#C8102E} h1 i{font-style:italic}
 .by{position:absolute;left:70px;bottom:62px;display:flex;align-items:center;gap:18px;font-weight:600;font-size:34px;letter-spacing:-.01em}
 .by img{width:64px;height:64px}
 </style></head><body>
 <div class="art">${art}</div>
 <div class="label">PODCAST</div>
-<h1>Diálogos<br>IdEA<span>.</span></h1>
+<h1>Diálogos<br>I<i>d</i>EA<span>.</span></h1>
 <div class="by"><img src="data:image/png;base64,${logo}">IEA Montevideo</div>
 </body></html>`;
 const browser = await chromium.launch();
@@ -33,17 +33,17 @@ await tab.screenshot({ path: 'src/assets/podcast/dialogos-idea-cover.png' });
 // the preview card for shared links: the name on the left, the voices weaving together on the right
 const voices = readFileSync('src/assets/illustrations/podcast-voices.svg', 'utf8');
 const card = `<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,600;1,500&family=Inter:wght@400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 *{margin:0;box-sizing:border-box} body{width:1200px;height:630px;display:flex;background:#fff;font-family:Inter,sans-serif;color:#111}
 .text{width:630px;padding:64px 0 52px 64px;display:flex;flex-direction:column}
 .label{font-family:'IBM Plex Mono',monospace;font-size:20px;letter-spacing:.18em;color:#6b6b66}
-h1{font-family:'Inter Tight';font-weight:500;font-size:96px;line-height:.95;letter-spacing:-.04em;margin-top:28px} h1 span{color:#C8102E}
+h1{font-family:'Inter Tight';font-weight:500;font-size:96px;line-height:.95;letter-spacing:-.04em;margin-top:28px} h1 span{color:#C8102E} h1 i{font-style:italic}
 p{font-size:23px;line-height:1.35;color:#6b6b66;margin-top:28px;max-width:500px}
 .by{margin-top:auto;display:flex;align-items:center;gap:14px;font-family:'Inter Tight';font-weight:600;font-size:24px} .by img{width:48px;height:48px}
 .cover{width:570px;height:630px;background:#F4F4F0;overflow:hidden} .cover svg{width:100%;height:100%;display:block}
 </style></head><body>
-<div class="text"><div class="label">PODCAST</div><h1>Diálogos<br>IdEA<span>.</span></h1>
+<div class="text"><div class="label">PODCAST</div><h1>Diálogos<br>I<i>d</i>EA<span>.</span></h1>
 <p>Un podcast del Instituto de Estudios Avanzados de Montevideo · A podcast from the Institute for Advanced Studies of Montevideo</p>
 <div class="by"><img src="data:image/png;base64,${logo}">IEA Montevideo</div></div>
 <div class="cover">${voices}</div></body></html>`;

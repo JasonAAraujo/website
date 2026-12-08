@@ -1,6 +1,7 @@
 // Site settings: the site's address on the internet.
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import ideaItalic from './src/lib/idea-italic.mjs';
 
 // Old addresses that forward to new pages (below); they stay out of the sitemap.
 const redirects = {
@@ -21,5 +22,6 @@ export default defineConfig({
   redirects,
   // A list of all pages for search engines (sitemap-index.xml), without the 'not found' page
   // and the forwarding addresses.
-  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !Object.keys(redirects).some((r) => page.endsWith(r + '/')) })],
+  // ideaItalic: the "d" of IdEA in italic in all visible text (src/lib/idea-italic.mjs).
+  integrations: [ideaItalic(), sitemap({ filter: (page) => !page.endsWith('/404/') && !Object.keys(redirects).some((r) => page.endsWith(r + '/')) })],
 });

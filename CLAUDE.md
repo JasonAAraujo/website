@@ -31,6 +31,9 @@ not just a product.
 - **Confidential matters stay out of GitHub entirely.** The repository is
   public, including proposal descriptions and commit messages. Never name
   prospective Council members or other unannounced people.
+- **House style: the "d" of IdEA is italic** (Revista I*d*EA, Diálogos I*d*EA); upright inside italic
+  text. On the site it is automatic at build time (`src/lib/idea-italic.mjs`, visible text only; tab
+  titles and share details stay plain). Apply it by hand in images and documents.
 - **Spanish is Uruguayan** (Río de la Plata usage, voseo for direct address,
   e.g. "Recibí", "Suscribite"; job titles lower case in running text).
 - Avoid merge conflicts: add CSS rules next to related rules, not at the end of

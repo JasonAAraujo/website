@@ -50,6 +50,9 @@ body {
 
 a { color: var(--color-ink); }
 a:hover { color: var(--color-link-hover); }
+/* IdEA: the "d" in italic (added at build time, src/lib/idea-italic.mjs); upright inside italic text. */
+.idea-d { font-style: italic; }
+em .idea-d, i .idea-d, cite .idea-d { font-style: normal; }
 
 /* A centred column used by every section. */
 .container {
