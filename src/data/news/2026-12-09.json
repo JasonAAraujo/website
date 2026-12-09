@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "headline": "Korean publisher pulls AI-translated book over fake translator",
+      "headlineLang": "en",
+      "outlet": "Aju Press",
+      "url": "https://www.ajupress.com/view/20261209110140250",
+      "published": "2026-12-09T02:41:00.000Z",
+      "themes": [
+        "concepts",
+        "ethics"
+      ],
+      "summary_es": "Según Aju Press, la editorial surcoreana Geulhangari admitió que tradujo con inteligencia artificial el libro de un periodista estadounidense y atribuyó el trabajo a un traductor que no existe. El medio señala que es el primer caso conocido en el país y que presiona a la industria editorial para que informe cómo usa la IA.",
+      "summary_en": "Aju Press reports that the South Korean publisher Geulhangari admitted it used artificial intelligence to translate an American journalist's book and credited the work to a translator who does not exist. The outlet says it is the country's first known case and that it pressures the book industry to disclose how it uses AI."
+    },
+    {
+      "headline": "The New York Times vs. Grok: de qué trata la demanda que enfrenta al diario con SpaceX",
+      "headlineLang": "es",
+      "outlet": "CR Hoy",
+      "url": "https://crhoy.com/mundo/the-new-york-times-vs-grok-de-que-trata-la-demanda-que-enfrenta-al-diario-con-spacex/",
+      "published": "2026-12-09T09:27:38.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según CR Hoy, The New York Times presentó una demanda por infracción de derechos de autor contra la unidad de inteligencia artificial de SpaceX, a la que acusa de reproducir sin autorización y de forma literal el contenido de millones de artículos para entrenar e implementar IA.",
+      "summary_en": "CR Hoy reports that The New York Times filed a copyright infringement lawsuit against SpaceX's artificial intelligence unit, accusing it of reproducing the content of millions of articles verbatim and without authorization to train and deploy AI."
+    },
+    {
+      "headline": "NUML Conference Calls for Indigenous Languages in AI and Stronger AI Literacy",
+      "headlineLang": "en",
+      "outlet": "UrduPoint",
+      "url": "https://www.urdupoint.com/en/technology/numl-explores-the-human-dimension-of-ai-call-2308037.html",
+      "published": "2026-12-09T12:20:03.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según UrduPoint, una conferencia de dos días en Islamabad reunió a académicos de seis países y recomendó pautas nacionales para las lenguas regionales en los modelos de IA, cambios curriculares y normas transparentes de atribución en la investigación académica.",
+      "summary_en": "UrduPoint reports that a two-day conference in Islamabad brought together scholars from six countries and recommended national guidelines for regional languages in AI models, curriculum changes and transparent attribution standards in academic research."
+    },
+    {
+      "headline": "Alconost Publishes Scores Showing Best AI Model Varies by Language and Content Type",
+      "headlineLang": "en",
+      "outlet": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/09/alconost-ai-translation-model-scores",
+      "published": "2026-12-09T12:09:00.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Wisevoter, lingüistas profesionales evaluaron cinco familias de modelos en 17 idiomas y ningún modelo resultó el mejor en todas las lenguas.",
+      "summary_en": "Wisevoter reports that professional linguists scored five model families across 17 languages, and no single model came out best in every language."
+    },
+    {
+      "headline": "NTU launches AI tool for exploring Taiwan's history",
+      "headlineLang": "en",
+      "outlet": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/sci-tech/202612090015",
+      "published": "2026-12-09T09:17:00.000Z",
+      "themes": [
+        "digital",
+        "diversity"
+      ],
+      "summary_es": "Según Focus Taiwan, la Universidad Nacional de Taiwán lanzó una plataforma gratuita de inteligencia artificial que permite hacer preguntas en lenguaje cotidiano y recibir respuestas basadas en registros históricos de Taiwán, con citas que vinculan cada afirmación con sus fuentes.",
+      "summary_en": "Focus Taiwan reports that National Taiwan University launched a free AI platform that lets users ask questions in everyday language and receive answers based on Taiwan's historical records, with citations linking statements to their sources."
+    },
+    {
+      "headline": "Carlo Ratti and the algorithmic curator at Seoul Biennale",
+      "headlineLang": "en",
+      "outlet": "DesignWanted",
+      "url": "https://designwanted.com/carlo-ratti-open-seoul-biennale-architecture-ai/",
+      "published": "2026-12-09T06:04:00.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según DesignWanted, Carlo Ratti llevará adelante un experimento curatorial conducido por inteligencia artificial en la Bienal de Seúl de 2027, extendiendo el papel de la IA de la producción a la curaduría.",
+      "summary_en": "DesignWanted reports that Carlo Ratti will run an AI-led curatorial experiment at the 2027 Seoul Biennale, extending the role of artificial intelligence from production to curation."
+    },
+    {
+      "headline": "“Ghost in the Machine” Is a Documentary — but It’s Also an Urgent Technological Horror Story",
+      "headlineLang": "en",
+      "outlet": "sundance.org - sundance.org",
+      "url": "https://www.sundance.org/blogs/2026-sundance-film-festival-ghost-in-the-machine/",
+      "published": "2026-12-09T04:21:05.000Z",
+      "themes": [
+        "concepts"
+      ],
+      "summary_es": "Según sundance.org - sundance.org, un ensayo documental de 110 minutos sobre inteligencia artificial se exhibe en el Festival de Cine de Sundance 2026.",
+      "summary_en": "sundance.org - sundance.org reports that a 110-minute essay film about artificial intelligence is playing at the 2026 Sundance Film Festival."
+    },
+    {
+      "headline": "Dubai Rental Disputes Centre to introduce AI-powered court translation in over 80 languages in 2027",
+      "headlineLang": "en",
+      "outlet": "Emirates 24|7",
+      "url": "https://www.emirates247.com/uae/dubai-rental-disputes-centre-to-introduce-ai-powered-court-translation-in-over-80-languages-in-2027/8638",
+      "published": "2026-12-09T12:07:00.000Z",
+      "themes": [
+        "ethics",
+        "diversity"
+      ],
+      "summary_es": "Según Emirates 24|7, el Centro de Disputas de Alquiler de Dubái lanzó un sistema con inteligencia artificial llamado Voice of the Courts, que ofrece traducción instantánea en más de 80 idiomas.",
+      "summary_en": "Emirates 24|7 reports that Dubai's Rental Disputes Centre launched an AI-powered system called Voice of the Courts, offering instant translation in more than 80 languages."
+    },
+    {
+      "headline": "NTU offers ‘GenAI Filmmaking’ course to students, clarifies that AI film project is ‘not ...",
+      "headlineLang": "en",
+      "outlet": "Must Share News",
+      "url": "https://mustsharenews.com/ntu-art-design-media-school-ai-course/",
+      "published": "2026-12-09T08:41:05.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según Must Share News, la Escuela de Arte, Diseño y Medios de NTU ofrece un curso de animación en el que los estudiantes pueden ayudar a producir un largometraje de ciencia ficción con inteligencia artificial.",
+      "summary_en": "Must Share News reports that NTU's School of Art, Design and Media is offering an animation course in which students can help produce a science-fiction feature film using AI."
+    }
+  ]
+}
