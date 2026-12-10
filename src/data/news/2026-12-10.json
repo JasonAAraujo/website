@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "headline": "AI Translation Scandal Shakes Korea's Publishing Industry",
+      "headlineLang": "en",
+      "outlet": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/opinion/2026/12/10/ai-translation-scandal-shakes-koreas-publishing-industry",
+      "published": "2026-12-10T08:30:11.000Z",
+      "themes": [
+        "human",
+        "concepts"
+      ],
+      "summary_es": "Según Seoul Economic Daily, una editorial coreana usó IA para hacer una traducción preliminar que atribuyó a un traductor ficticio, lo que generó un debate sobre el papel de los traductores humanos.",
+      "summary_en": "Seoul Economic Daily reports that a Korean publisher used AI for a rough translation credited to a fictitious translator, sparking debate over the role of human translators."
+    },
+    {
+      "headline": "11 países piden a la UE nuevas normas para proteger los derechos de autor en la era de la IA",
+      "headlineLang": "es",
+      "outlet": "CEDRO | Centro Español de Derechos Reprográficos",
+      "url": "https://www.cedro.org/sala-de-prensa/noticias/noticia/2026/12/10/11-paises-piden-a-la-ue-nuevas-normas-para-proteger-los-derechos-de-autor-en-la-era-de-la-ia",
+      "published": "2026-12-10T10:46:37.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según CEDRO | Centro Español de Derechos Reprográficos, España, Alemania, Polonia y Portugal, entre otros países, pidieron el 18 de noviembre a la Comisión Europea actualizar las normas de propiedad intelectual para proteger las obras con derechos de autor ante el avance de la IA.",
+      "summary_en": "CEDRO | Centro Español de Derechos Reprográficos reports that Spain, Germany, Poland and Portugal, among other countries, asked the European Commission on November 18 to update intellectual property rules to protect copyrighted works as AI advances."
+    },
+    {
+      "headline": "La pedagogía en tiempos de inteligencia artificial",
+      "headlineLang": "es",
+      "outlet": "Revista Anfibia",
+      "url": "https://www.revistaanfibia.com/la-pedagogia-en-tiempos-de-inteligencia-artificial/",
+      "published": "2026-12-10T09:01:56.000Z",
+      "themes": [
+        "digital",
+        "ethics"
+      ],
+      "summary_es": "Según Revista Anfibia, una investigación de la Defensoría del Pueblo de la CABA indaga qué puede hacer la escuela para incorporar la IA sin resignar su autoridad pedagógica ni el derecho al conocimiento. La nota señala que los adolescentes usan la IA para informarse, estudiar y hacer tareas, y que desconfían de sus contenidos.",
+      "summary_en": "Revista Anfibia reports that research by the Buenos Aires City Ombudsman's Office examines what schools can do to incorporate AI without giving up their pedagogical authority or the right to knowledge. The article notes that teenagers use AI to get information, study and do homework, and that they distrust its content."
+    },
+    {
+      "headline": "¿Hasta dónde la IA hace de juez? El peligro de la inteligencia artificial en la justicia - Culturacr.net",
+      "headlineLang": "es",
+      "outlet": "Culturacr.net",
+      "url": "https://culturacr.net/inteligencia-artificial-en-la-justicia/",
+      "published": "2026-12-10T06:42:19.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según Culturacr.net, la IA clasifica miles de escritos en la justicia de Costa Rica, pero también inventa jurisprudencia, y ya suma más de 2.200 fallos con citas falsas.",
+      "summary_en": "Culturacr.net reports that AI sorts thousands of filings in Costa Rica's justice system but also invents case law, with more than 2,200 rulings containing false citations so far."
+    },
+    {
+      "headline": "YouTube Music deja de pagar royalties por música con IA",
+      "headlineLang": "es",
+      "outlet": "Planeta Red",
+      "url": "https://planetared.com/2026/12/youtube-music-deja-pagar-royalties-musica-ia/",
+      "published": "2026-12-10T06:41:55.000Z",
+      "themes": [
+        "human",
+        "concepts"
+      ],
+      "summary_es": "Según Planeta Red, YouTube Music y YouTube Premium excluyen del pago por reproducción a las canciones creadas íntegramente mediante inteligencia artificial.",
+      "summary_en": "Planeta Red reports that YouTube Music and YouTube Premium exclude songs created entirely with artificial intelligence from per-play payments."
+    },
+    {
+      "headline": "Brazil’s data centres cluster in South and Southeast as AI drives demand, says study",
+      "headlineLang": "en",
+      "outlet": "IntelliNews",
+      "url": "https://www.intellinews.com/brazils-data-centres-cluster-in-south-and-southeast-as-ai-drives-demand-says-study/",
+      "published": "2026-12-10T04:58:00.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según IntelliNews, Brasil tiene 535 centros de datos operativos en 128 ciudades, y cerca del 70% se concentra en las regiones Sur y Sudeste, donde las redes de internet, energía y agua son más sólidas.",
+      "summary_en": "IntelliNews reports that Brazil has 535 operational data centres in 128 cities, about 70% of them in the South and Southeast, where internet, power and water networks are strongest."
+    },
+    {
+      "headline": "AI Authorship Warnings Do Not Significantly Reduce Persuasive Effect of AI Comments, KAIST Study Finds",
+      "headlineLang": "en",
+      "outlet": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/10/kaist-study-ai-comment-warnings-persuasion",
+      "published": "2026-12-10T00:43:00.000Z",
+      "themes": [
+        "digital",
+        "ethics"
+      ],
+      "summary_es": "Según Wisevoter, comentarios organizados generados por varias IA redujeron alrededor de 12% la diversidad de opiniones entre lectores con posturas opuestas.",
+      "summary_en": "Wisevoter reports that organized comments from multiple AIs reduced opinion diversity by about 12% among readers with opposing views."
+    },
+    {
+      "headline": "NTU launches Taiwan-focused AI platform",
+      "headlineLang": "en",
+      "outlet": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869208",
+      "published": "2026-12-10T03:37:50.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Taipei Times, la Universidad Nacional de Taiwán lanzó una plataforma que combina archivos históricos con IA generativa para convertir recursos históricos y culturales de Taiwán en un servicio de conocimiento interactivo, accesible y verificable.",
+      "summary_en": "Taipei Times reports that National Taiwan University launched a platform combining historical archives with generative AI, turning Taiwan's historical and cultural resources into an interactive, accessible and verifiable knowledge service."
+    },
+    {
+      "headline": "Val Kilmer’s AI-Generated Film Performance Reopens Hollywood Debate Over Digital Actors",
+      "headlineLang": "en",
+      "outlet": "Arise News",
+      "url": "https://www.arise.tv/val-kilmers-ai-generated-film-performance-reopens-hollywood-debate-over-digital-actors/",
+      "published": "2026-12-10T10:28:07.000Z",
+      "themes": [
+        "human",
+        "ethics"
+      ],
+      "summary_es": "Según Arise News, una nueva película incluirá una versión generada por IA del fallecido actor Val Kilmer, lo que reabre preguntas sobre el consentimiento y los derechos digitales de los intérpretes.",
+      "summary_en": "Arise News reports that a new film will feature an AI-generated version of the late actor Val Kilmer, renewing questions about consent and performers' digital rights."
+    },
+    {
+      "headline": "Pocas películas me parecen hoy tan pertinentes y necesarias para intentar explicar el mundo en el que vivimos ahora mismo como 'Artificial'",
+      "headlineLang": "es",
+      "outlet": "SensaCine.com",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236437/",
+      "published": "2026-12-10T11:15:00.000Z",
+      "themes": [
+        "concepts"
+      ],
+      "summary_es": "Según SensaCine.com, Guadagnino dirige un thriller tecnológico y corporativo sobre el origen de OpenAI y ChatGPT, protagonizado por Andrew Garfield y Yura Borisov, que se estrena en cines el 12 de febrero.",
+      "summary_en": "SensaCine.com reports that Guadagnino directs a tech and corporate thriller about the origins of OpenAI and ChatGPT, starring Andrew Garfield and Yura Borisov, opening in cinemas on February 12."
+    },
+    {
+      "headline": "Copyright Bill Meeting: AI Platforms Urged to Pay Licensing Fees to Media",
+      "headlineLang": "en",
+      "outlet": "Kompas.com",
+      "url": "https://go.kompas.com/read/2026/12/10/153130974/copyright-bill-meeting-ai-platforms-urged-to-pay-licensing-fees-to-media",
+      "published": "2026-12-10T08:34:36.000Z",
+      "themes": [
+        "diversity",
+        "ethics"
+      ],
+      "summary_es": "Según Kompas.com, AMSI recomendó modificar la ley de derechos de autor para que las empresas de IA paguen licencias a los medios por el uso de datos periodísticos.",
+      "summary_en": "Kompas.com reports that AMSI recommended revising the Copyright Law to require AI companies to pay licensing fees to media companies for using journalistic data."
+    },
+    {
+      "headline": "The more AI there is, the more we need AI-free learning sessions.",
+      "headlineLang": "en",
+      "outlet": "Vietnam.vn",
+      "url": "https://www.vietnam.vn/en/cang-co-ai-cang-can-nhung-gio-hoc-khong-ai",
+      "published": "2026-12-10T02:26:22.000Z",
+      "themes": [
+        "digital",
+        "human"
+      ],
+      "summary_es": "Según Vietnam.vn, 180 estudiantes se postularon para 90 cupos en un curso sin computadoras en la Universidad de Harvard.",
+      "summary_en": "Vietnam.vn reports that 180 students applied for 90 places in a computer-free course at Harvard University."
+    }
+  ]
+}
