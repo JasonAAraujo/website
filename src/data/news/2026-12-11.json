@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "headline": "Uso de IA en Colombia: Solo el 18 % de los adultos la usó en 2024, el nivel más bajo de la Ocde",
+      "headlineLang": "es",
+      "outlet": "Impacto TIC",
+      "url": "https://impactotic.co/micrositios-tic/inteligencia-artificial/uso-ia-colombia-ocde/",
+      "published": "2026-12-10T21:56:00.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Impacto TIC, solo el 18 % de los adultos en Colombia usó inteligencia artificial en 2024, el nivel más bajo de la Ocde.",
+      "summary_en": "Impacto TIC reports that only 18% of adults in Colombia used artificial intelligence in 2024, the lowest level in the OECD."
+    },
+    {
+      "headline": "The New York Times demanda a filial de SpaceX por uso no autorizado de artículos para entrenar inteligencia artificial",
+      "headlineLang": "es",
+      "outlet": "Diario Constitucional",
+      "url": "https://www.diarioconstitucional.cl/actualidad-internacional/the-new-york-times-demanda-a-filial-de-spacex-por-uso-no-autorizado-de-articulos-para-entrenar",
+      "published": "2026-12-11T08:45:45.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según Diario Constitucional, se acusa a una compañía tecnológica de copiar millones de textos periodísticos y eludir sistemas de suscripción para alimentar sus sistemas de IA, y se reclaman indemnizaciones y la destrucción de los modelos entrenados con ese material.",
+      "summary_en": "Diario Constitucional reports that a technology company is accused of copying millions of journalistic texts and bypassing subscription systems to feed its AI systems, with damages and the destruction of models trained on that material being sought."
+    },
+    {
+      "headline": "TIME's Person of the Year Accused of Personally Approving Book Piracy in $3 Billion AI Copyright Lawsuit",
+      "headlineLang": "en",
+      "outlet": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/amodei-time-person-year-copyright-lawsuit-1838027",
+      "published": "2026-12-10T21:46:12.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según International Business Times UK, editoriales musicales sostienen que Dario Amodei, director ejecutivo de Anthropic y persona del año 2026 de TIME, aprobó la descarga por torrent de libros de LibGen y autorizó conductas vinculadas a letras protegidas por derechos de autor.",
+      "summary_en": "International Business Times UK reports that music publishers allege that Anthropic chief executive Dario Amodei, TIME's 2026 Person of the Year, approved torrenting LibGen books and authorised conduct linked to copyrighted lyrics."
+    },
+    {
+      "headline": "Translators in France launch a counterattack against the AI revolution",
+      "headlineLang": "en",
+      "outlet": "RFI",
+      "url": "https://www.rfi.fr/en/france/20261211-translators-in-france-launch-a-counterattack-against-the-ai-revolution-stef",
+      "published": "2026-12-11T06:00:49.000Z",
+      "themes": [
+        "ethics",
+        "human"
+      ],
+      "summary_es": "Según RFI, traductores franceses se movilizan para defender sus empleos frente a la inteligencia artificial con campañas, un nuevo sindicato y la recuperación de un método de los trabajadores del siglo XIX.",
+      "summary_en": "RFI reports that French translators are mobilising to defend their jobs against artificial intelligence with campaigns, a new union and the revival of a 19th-century workers' method."
+    },
+    {
+      "headline": "The next frontier of AI assistants: Can agents become fluent in multiple Indian languages?",
+      "headlineLang": "en",
+      "outlet": "Livemint",
+      "url": "https://www.livemint.com/mint-lounge/business-of-life/ai-assistants-indian-languages-gen-ai-11796904543546.html",
+      "published": "2026-12-11T03:31:08.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Livemint, OpenAI y empresas indias de IA intentan lanzar modelos de lenguaje multilingües, más allá del inglés y el hindi, que cualquier persona en India pueda usar.",
+      "summary_en": "Livemint reports that OpenAI and Indian AI firms are trying to roll out multilingual language models, beyond English and Hindi, that anyone in India can use."
+    },
+    {
+      "headline": "Netflix defends the use of AI in Fincher's film about Cliff Booth",
+      "headlineLang": "en",
+      "outlet": "Foro3D",
+      "url": "https://foro3d.com/en/2026/diciembre/netflix-defiende-el-uso-de-ia-en-la-pelicula-de-fincher-sobre-cliff-bo.html",
+      "published": "2026-12-11T00:39:20.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según Foro3D, Netflix defiende el uso de IA generativa en la película de Fincher sobre Cliff Booth; Ted Sarandos afirmó en Nueva York que los críticos no pueden identificar en qué momentos se usó esa tecnología.",
+      "summary_en": "Foro3D reports that Netflix defends the use of generative AI in Fincher's film about Cliff Booth; Ted Sarandos said in New York that critics cannot identify at which moments the technology was used."
+    },
+    {
+      "headline": "Karan Malhotra explores a new way of filmmaking with AI-powered short film Kesar",
+      "headlineLang": "en",
+      "outlet": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/entertainment/karan-malhotra-explores-a-new-way-of-filmmaking-with-ai-powered-short-film-kesar/",
+      "published": "2026-12-11T09:31:07.000Z",
+      "themes": [
+        "concepts"
+      ],
+      "summary_es": "Según The Tribune, el cineasta Karan Malhotra, director de Agneepath y Shamshera, afirma que hacer Kesar, un cortometraje realizado con IA, cambió su manera de encarar el cine.",
+      "summary_en": "The Tribune reports that filmmaker Karan Malhotra, director of Agneepath and Shamshera, says making Kesar, an AI-powered short film, has changed how he wants to approach filmmaking."
+    },
+    {
+      "headline": "He uses a flip phone, vowed to beat AI and aced the Suneung",
+      "headlineLang": "en",
+      "outlet": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10966959",
+      "published": "2026-12-11T06:15:29.000Z",
+      "themes": [
+        "ethics",
+        "human"
+      ],
+      "summary_es": "Según The Korea Herald, el temor a acusaciones de trampa con IA hizo que algunos de los mejores puntajes del examen de ingreso universitario de Corea del Sur se resistan a revelar su identidad.",
+      "summary_en": "The Korea Herald reports that fears of AI-assisted cheating accusations have made some of South Korea's top college entrance exam scorers reluctant to reveal their identities."
+    },
+    {
+      "headline": "Expertos advierten sobre estafas con IA que generan urgencia en América Latina",
+      "headlineLang": "es",
+      "outlet": "Columna Digital",
+      "url": "https://columnadigital.com/expertos-advierten-estafas-ia-generan-urgencia-america-latina/",
+      "published": "2026-12-10T21:55:56.000Z",
+      "themes": [
+        "digital",
+        "ethics"
+      ],
+      "summary_es": "Según Columna Digital, ciberdelincuentes en América Latina usan inteligencia artificial para generar presión y urgencia en llamadas, correos y páginas web fraudulentas.",
+      "summary_en": "Columna Digital reports that cybercriminals in Latin America use artificial intelligence to create pressure and urgency in fraudulent calls, emails and websites."
+    }
+  ]
+}
