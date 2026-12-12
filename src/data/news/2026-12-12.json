@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "headline": "40% de los uruguayos siente que la IA les da la razón: un laboratorio estudiará sus efectos en la democracia",
+      "headlineLang": "es",
+      "outlet": "la diaria",
+      "url": "https://ladiaria.com.uy/futuro/articulo/2026/12/40-de-los-uruguayos-siente-que-la-ia-les-da-la-razon-un-laboratorio-estudiara-sus-efectos-en-la-democracia/",
+      "published": "2026-12-12T03:21:06.000Z",
+      "themes": [
+        "digital",
+        "ethics"
+      ],
+      "summary_es": "Según la diaria, un laboratorio buscará rastrear contenidos sintéticos y estudiar cómo las conversaciones con chatbots pueden influir en las decisiones de los ciudadanos. La nota agrega que una encuesta mostró que el 78% de los uruguayos utilizó IA durante este año.",
+      "summary_en": "la diaria reports that a laboratory will seek to track synthetic content and study how conversations with chatbots can influence citizens' decisions. The article adds that a survey showed 78% of Uruguayans used AI this year."
+    },
+    {
+      "headline": "Festival del Nuevo Cine Latinoamericano aborda los desafíos que propone la IA",
+      "headlineLang": "es",
+      "outlet": "teleSUR",
+      "url": "https://www.telesurtv.net/festival-cine-latinoamericano-desafios-ia/",
+      "published": "2026-12-12T03:04:46.000Z",
+      "themes": [
+        "concepts",
+        "human",
+        "diversity"
+      ],
+      "summary_es": "Según teleSUR, Tania Delgado afirmó que la elección de la IA como eje temático buscó examinar, desde una pregunta filosófica, las consecuencias del uso de esta tecnología en el medio audiovisual y cinematográfico.",
+      "summary_en": "teleSUR reports that Tania Delgado said choosing AI as the thematic axis aimed to examine, from a philosophical question, the consequences of using this technology in audiovisual media and cinema."
+    },
+    {
+      "headline": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
+      "headlineLang": "en",
+      "outlet": "Variety",
+      "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+      "published": "2026-12-12T07:32:00.000Z",
+      "themes": [
+        "concepts",
+        "diversity"
+      ],
+      "summary_es": "Según Variety, la China Film Archive presentó en Hainan un software de restauración asistida por IA, mientras que la Thai Film Archive advirtió que la IA puede inventar detalles.",
+      "summary_en": "Variety reports that the China Film Archive presented AI-assisted restoration software in Hainan, while the Thai Film Archive warned that AI can invent details."
+    },
+    {
+      "headline": "AI could distort Holocaust history as survivors dwindle, Israeli study finds",
+      "headlineLang": "en",
+      "outlet": "The Jerusalem Post",
+      "url": "https://www.jpost.com/history/article-917791",
+      "published": "2026-12-12T06:09:34.000Z",
+      "themes": [
+        "ethics",
+        "human"
+      ],
+      "summary_es": "Según The Jerusalem Post, un estudio de la Universidad de Tel Aviv advierte que la digitalización con IA puede ocultar las huellas físicas que hacen de los objetos del Holocausto una prueba histórica irremplazable.",
+      "summary_en": "The Jerusalem Post reports that a Tel Aviv University study warns AI digitization can obscure the physical traces that make Holocaust artifacts irreplaceable historical evidence."
+    },
+    {
+      "headline": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
+      "headlineLang": "en",
+      "outlet": "Deadline",
+      "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
+      "published": "2026-12-12T03:58:00.000Z",
+      "themes": [
+        "human"
+      ],
+      "summary_es": "Según Deadline, mientras cineastas como David Fincher, Steven Soderbergh y Martin Scorsese normalizan la IA, Beyond Fest asume una postura a favor del arte hecho por personas.",
+      "summary_en": "Deadline reports that, as filmmakers such as David Fincher, Steven Soderbergh and Martin Scorsese normalize AI, Beyond Fest is taking a stand for human-made art."
+    },
+    {
+      "headline": "El cine convierte a los líderes tecnológicos en villanos de pantalla",
+      "headlineLang": "es",
+      "outlet": "Foro3D",
+      "url": "https://foro3d.com/2026/diciembre/el-cine-convierte-a-los-lideres-tecnologicos-en-villanos-de-pantalla.html",
+      "published": "2026-12-12T03:41:11.000Z",
+      "themes": [
+        "concepts"
+      ],
+      "summary_es": "Según Foro3D, Euronews Culture incluyó en su diccionario 2026 el término The Techening, que describe el escepticismo hacia los barones tecnológicos y la IA. La nota señala que el cine y las series retratan a Musk, Zuckerberg, Holmes y Altman como villanos o estafadores.",
+      "summary_en": "Foro3D reports that Euronews Culture included the term The Techening in its 2026 dictionary, describing skepticism toward tech barons and AI. The article notes that film and series portray Musk, Zuckerberg, Holmes and Altman as villains or swindlers."
+    },
+    {
+      "headline": "Proyecto de gasto podría dar a Trump control sobre la Oficina de Derechos de Autor",
+      "headlineLang": "es",
+      "outlet": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/regulacion/proyecto-de-gasto-podria-dar-a-trump-control-sobre-la-oficina-de-derechos-de-autor/",
+      "published": "2026-12-12T03:01:47.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según DiarioBitcoin, una cláusula de un proyecto de financiamiento del gobierno podría transferir al presidente la facultad de designar al director de la Oficina de Derechos de Autor. La propuesta llega tras la destitución de Shira Perlmutter y mientras sigue abierto el debate legal sobre el uso de obras protegidas para entrenar sistemas de IA.",
+      "summary_en": "DiarioBitcoin reports that a clause in a government funding bill could transfer to the president the power to appoint the director of the Copyright Office. The proposal follows the removal of Shira Perlmutter, while the legal debate over using protected works to train AI systems remains open."
+    },
+    {
+      "headline": "Getty Images pierde la apelación contra Stability AI en el Reino Unido",
+      "headlineLang": "es",
+      "outlet": "Foro3D",
+      "url": "https://foro3d.com/2026/diciembre/getty-images-pierde-la-apelacion-contra-stability-ai-en-el-reino-unido.html",
+      "published": "2026-12-12T02:51:11.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según Foro3D, el Tribunal de Apelación británico desestimó el 10 de diciembre el recurso de Getty Images contra Stability AI. Getty insiste en reclamar transparencia sobre el uso de obras protegidas en el entrenamiento de modelos generativos.",
+      "summary_en": "Foro3D reports that the UK Court of Appeal dismissed Getty Images' appeal against Stability AI on December 10. Getty continues to demand transparency about the use of protected works in training generative models."
+    },
+    {
+      "headline": "Traductores literarios catalanes exigen criterio humano y derechos frente a la IA",
+      "headlineLang": "es",
+      "outlet": "Foro3D",
+      "url": "https://foro3d.com/2026/diciembre/traductores-literarios-catalanes-exigen-criterio-humano-y-derechos-fre.html",
+      "published": "2026-12-12T02:51:11.000Z",
+      "themes": [
+        "concepts",
+        "human",
+        "diversity"
+      ],
+      "summary_es": "Según Foro3D, traductores literarios catalanes defienden el criterio humano frente a la IA y advierten que la máquina no reproduce estrategias creativas, simplifica el estilo y diluye la voz de los autores. También denuncian el entrenamiento sin permiso.",
+      "summary_en": "Foro3D reports that Catalan literary translators defend human judgment against AI, warning that the machine does not reproduce creative strategies, simplifies style and dilutes authors' voices. They also denounce training without permission."
+    },
+    {
+      "headline": "Orientaciones para el uso de inteligencia artificial escolar",
+      "headlineLang": "es",
+      "outlet": "Gobierno de Canarias",
+      "url": "https://www3.gobiernodecanarias.org/medusa/ecoblog/lsdiarod/2026/12/11/uso-inteligencia-artificial-centros-educativos/",
+      "published": "2026-12-12T00:45:22.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según Gobierno de Canarias, las nuevas pautas sobre IA en los centros educativos fijan criterios pedagógicos, supervisión docente y autorización familiar desde 3.º de ESO.",
+      "summary_en": "Gobierno de Canarias reports that new guidelines on AI in schools set pedagogical criteria, teacher supervision and family authorization from the third year of ESO."
+    },
+    {
+      "headline": "Latin America data center capacity reaches 12.7 GW amid power limits",
+      "headlineLang": "en",
+      "outlet": "ET Datacenters",
+      "url": "https://datacenters.economictimes.indiatimes.com/news/market-insights-analysis/latin-america-data-center-capacity-reaches-12-7-gw-amid-power-limits/136670816",
+      "published": "2026-12-12T02:30:02.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según ET Datacenters, un informe de DC Byte indica que la capacidad de centros de datos de América Latina llegó a 12,7 GW entre instalaciones en operación y en desarrollo. La escasez de energía, los costos de financiamiento y una demanda desigual están frenando nuevas instalaciones.",
+      "summary_en": "ET Datacenters reports that a DC Byte report puts Latin America's data center capacity at 12.7 GW across operating facilities and development stages. Power shortages, financing costs and uneven demand are slowing new deployments."
+    },
+    {
+      "headline": "“Toto y el Picaflor Azul”: el cortometraje peruano que une Navidad andina, tradición e inteligencia artificial",
+      "headlineLang": "es",
+      "outlet": "Altavoz",
+      "url": "https://altavoz.pe/culturales/toto-y-el-picaflor-azul-el-cortometraje-peruano-que-une-navidad-andina-tradicion-e-inteligencia-artificial/",
+      "published": "2026-12-11T23:56:22.000Z",
+      "themes": [
+        "diversity",
+        "concepts"
+      ],
+      "summary_es": "Según Altavoz, el cortometraje peruano Toto y el Picaflor Azul, de Claudia Uccelli, reúne inteligencia artificial, música original y tradición navideña andina.",
+      "summary_en": "Altavoz reports that the Peruvian short film Toto y el Picaflor Azul, by Claudia Uccelli, combines artificial intelligence, original music and Andean Christmas tradition."
+    },
+    {
+      "headline": "La Dama de las Camelias: La primera producción de ViX Micro hecha con Inteligencia Artificial en México",
+      "headlineLang": "es",
+      "outlet": "TVyNovelas",
+      "url": "https://www.tvynovelas.com/series-cine/la-dama-de-las-camelias-la-primera-produccion-de-vix-micro-hecha-con-inteligencia-artificial-en-mexico",
+      "published": "2026-12-11T22:21:30.000Z",
+      "themes": [
+        "human",
+        "concepts"
+      ],
+      "summary_es": "Según TVyNovelas, el productor Roberto Miquel defiende la IA como aliada de la creatividad y relata los desafíos detrás de la primera micronovela de ViX realizada con esa tecnología.",
+      "summary_en": "TVyNovelas reports that producer Roberto Miquel defends AI as an ally of creativity and describes the challenges behind ViX's first micro-soap made with that technology."
+    },
+    {
+      "headline": "IA en RD: décimo puesto regional en el ILIA 2026",
+      "headlineLang": "es",
+      "outlet": "Tecnología Geek",
+      "url": "https://tecnologiageek.com/inteligencia-artificial-en-republica-dominicana-ilia-2026/",
+      "published": "2026-12-11T21:47:29.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Tecnología Geek, República Dominicana suma 45,1 puntos en el ILIA 2026, con 73,2 en gobernanza y 27,1 en producción e investigación.",
+      "summary_en": "Tecnología Geek reports that the Dominican Republic scored 45.1 points in ILIA 2026, with 73.2 in governance and 27.1 in production and research."
+    }
+  ]
+}
