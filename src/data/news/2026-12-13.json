@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "headline": "US Senate Funding Bill Gives Trump Power to Appoint Copyright Office Director, Raising Stakes for AI Disputes",
+      "headlineLang": "en",
+      "outlet": "Tekedia",
+      "url": "https://www.tekedia.com/us-senate-funding-bill-gives-trump-power-to-appoint-copyright-office-director-raising-stakes-for-ai-disputes/",
+      "published": "2026-12-12T20:02:01.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según Tekedia, el Senado de EE. UU. aprobó una ley de financiamiento provisorio que daría al presidente Donald Trump la facultad de designar al director de la Oficina de Derechos de Autor, lo que podría cambiar la posición del gobierno sobre el uso de obras protegidas para entrenar sistemas de IA.",
+      "summary_en": "Tekedia reports that the US Senate passed a stopgap funding bill that would give President Donald Trump authority to appoint the director of the US Copyright Office, which could reshape the government's position on using copyrighted material to train AI systems."
+    },
+    {
+      "headline": "Beyond Fest rechaza las películas generadas por inteligencia artificial y defiende la creatividad humana",
+      "headlineLang": "es",
+      "outlet": "KarloBag.eu",
+      "url": "https://karlobag.eu/es/entretenimiento/beyond-fest-rechaza-las-peliculas-generadas-por-inteligencia-artificial-y-defien-iwn9y/",
+      "published": "2026-12-12T20:11:17.000Z",
+      "themes": [
+        "human",
+        "ethics"
+      ],
+      "summary_es": "Según KarloBag.eu, el festival Beyond Fest de Los Ángeles rechaza promocionar películas creadas con IA y denuncia la apropiación del trabajo creativo ajeno.",
+      "summary_en": "KarloBag.eu reports that the Los Angeles festival Beyond Fest refuses to promote films created with AI and denounces the appropriation of other people's creative work."
+    },
+    {
+      "headline": "AI Predicts Memorable Art Better Than The Artists Who Made It",
+      "headlineLang": "en",
+      "outlet": "StudyFinds",
+      "url": "https://studyfinds.com/ai-predicts-memorable-art-better-than-artists/",
+      "published": "2026-12-12T18:22:10.000Z",
+      "themes": [
+        "human"
+      ],
+      "summary_es": "Según StudyFinds, un concurso de arte mostró que la IA predijo qué obras serían memorables mejor que los propios artistas, y que hacer una obra olvidable resultó mucho más difícil que hacerla memorable.",
+      "summary_en": "StudyFinds reports that an art contest found AI predicted which artworks would be memorable better than the artists who made them, and that making art forgettable proved much harder than making it stick."
+    },
+    {
+      "headline": "La IA a través del mito de Orfeo",
+      "headlineLang": "es",
+      "outlet": "Ajuntament de Barcelona",
+      "url": "https://ajuntament.barcelona.cat/ciutatdelaliteratura/es/actualitat/la-ia-traves-del-mito-de-orfeo",
+      "published": "2026-12-13T06:04:19.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según Ajuntament de Barcelona, el ensayo L’algorisme d’Orfeu: Música, ètica i intel·ligència artificial, de Rafel Jaume i Venys, que explora el poder de la IA sobre las emociones a través del mito de Orfeo, ganó el 42.º Premio de Ensayo Josep Vallverdú.",
+      "summary_en": "Ajuntament de Barcelona reports that the essay L’algorisme d’Orfeu: Música, ètica i intel·ligència artificial, by Rafel Jaume i Venys, which explores AI's power over emotions through the myth of Orpheus, won the 42nd Josep Vallverdú Essay Prize."
+    },
+    {
+      "headline": "Der Spiegel publica un archivo sobre el nazismo consultable con inteligencia artificial",
+      "headlineLang": "es",
+      "outlet": "Foro3D",
+      "url": "https://foro3d.com/2026/diciembre/der-spiegel-publica-un-archivo-sobre-el-nazismo-consultable-con-inteli.html",
+      "published": "2026-12-13T06:59:22.000Z",
+      "themes": [
+        "digital"
+      ],
+      "summary_es": "Según Foro3D, Der Spiegel lanzó el 10 de diciembre un archivo sobre el nazismo que conecta 17 millones de páginas históricas con un chatbot que responde preguntas a partir de expedientes y artículos de contexto.",
+      "summary_en": "Foro3D reports that Der Spiegel launched on December 10 an archive on Nazism that connects 17 million historical pages to a chatbot answering questions using files and context articles."
+    },
+    {
+      "headline": "Street art appears in Glasgow showing ‘wise man’ following AI star",
+      "headlineLang": "en",
+      "outlet": "ScottishNews.com",
+      "url": "https://www.scottishnews.com/articles/street-art-appears-in-glasgow-showing-wise-man-following-ai-star",
+      "published": "2026-12-12T18:58:47.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según ScottishNews.com, apareció en un callejón de Glasgow la obra de arte callejero Wise Man?, que advierte sobre los peligros de seguir a la estrella de la IA y muestra a un hombre en camello señalando la luz de un farol.",
+      "summary_en": "ScottishNews.com reports that the street artwork Wise Man?, warning of the dangers of following the AI star, appeared in a Glasgow alley, showing a man on a camel pointing toward a street lamp's light."
+    },
+    {
+      "headline": "AI-generated Val Kilmer featured in new clip for upcoming film",
+      "headlineLang": "en",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://abcnews.com/GMA/News/ai-generated-val-kilmer-featured-new-clip-upcoming/story?id=138629027",
+      "published": "2026-12-13T09:28:12.000Z",
+      "themes": [
+        "human",
+        "ethics"
+      ],
+      "summary_es": "Según ABC News - Breaking News, Latest News and Videos, First Line Films difundió un nuevo fragmento de la película histórica As Deep as the Grave en el que aparece una versión de Val Kilmer generada con IA.",
+      "summary_en": "ABC News - Breaking News, Latest News and Videos reports that First Line Films released a new clip from the historical film As Deep as the Grave featuring an AI-generated Val Kilmer."
+    },
+    {
+      "headline": "How AI deepfakes are being used against Arab women",
+      "headlineLang": "en",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women",
+      "published": "2026-12-13T12:04:35.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según Al Jazeera, mujeres árabes afirman que cuentan con pocas protecciones legales cuando se usan deepfakes en su contra.",
+      "summary_en": "Al Jazeera reports that Arab women say they have few legal protections when deepfakes are used against them."
+    }
+  ]
+}
