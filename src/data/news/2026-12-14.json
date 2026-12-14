@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "headline": "Valparaíso inaugura Autómatas B, una exposición que invita a repensar nuestra relación con la tecnología",
+      "headlineLang": "es",
+      "outlet": "G5noticias",
+      "url": "https://g5noticias.cl/2026/12/14/valparaiso-inaugura-automatas-b-una-exposicion-que-invita-a-repensar-nuestra-relacion-con-la-tecnologia/",
+      "published": "2026-12-14T12:51:10.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según G5noticias, una exposición colectiva en Cerro Concepción reúne a 17 artistas con obras de robótica, inteligencia artificial y piezas interactivas.",
+      "summary_en": "G5noticias reports that a group exhibition in Cerro Concepción brings together 17 artists with works involving robotics, artificial intelligence and interactive pieces."
+    },
+    {
+      "headline": "AI Girlfriend Horror ‘Love Experience’ From ‘New Group’ Director Shimotsu Yuta, Joins EFM Frontières Focus",
+      "headlineLang": "en",
+      "outlet": "Variety",
+      "url": "https://variety.com/2026/film/markets-festivals/ai-girlfriend-horror-love-experience-efm-frontieres-focus-1236972394/",
+      "published": "2026-12-14T12:18:00.000Z",
+      "themes": [
+        "concepts"
+      ],
+      "summary_es": "Según Variety, Love Experience, un thriller de Shimotsu Yuta en el que la novia artificial de un joven recluido en Tokio se vuelve violenta, irá a EFM Frontières Focus 2027.",
+      "summary_en": "Variety reports that Love Experience, a thriller by Shimotsu Yuta in which a Tokyo shut-in's AI girlfriend turns violent, is heading to EFM Frontières Focus 2027."
+    },
+    {
+      "headline": "Screenwriter Joe Carnahan used Claude AI to create Bad Boys 5",
+      "headlineLang": "en",
+      "outlet": "Film-News.co.uk",
+      "url": "https://www.film-news.co.uk/news/UK/131024/Screenwriter-Joe-Carnahan-used-Claude-AI-to-create-Bad-Boys-5",
+      "published": "2026-12-14T10:09:55.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según Film-News.co.uk, Joe Carnahan admitió haber usado Claude AI para desarrollar Bad Boys 5, la nueva película de acción y comedia.",
+      "summary_en": "Film-News.co.uk reports that Joe Carnahan has admitted to using Claude AI to develop Bad Boys 5, the new action-comedy film."
+    },
+    {
+      "headline": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "headlineLang": "en",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+      "published": "2026-12-14T12:00:22.000Z",
+      "themes": [
+        "ethics",
+        "diversity"
+      ],
+      "summary_es": "Según The Guardian, los líderes de Australia, Canadá, Alemania y México se reunieron el domingo con directivos tecnológicos como Sam Altman, Dario Amodei y Sundar Pichai, antes de la cumbre del G20 en Miami, para pedirles ayuda frente a ciberataques potenciados por modelos de IA de frontera.",
+      "summary_en": "The Guardian reports that the leaders of Australia, Canada, Germany and Mexico met on Sunday with tech chiefs including Sam Altman, Dario Amodei and Sundar Pichai, ahead of the G20 summit in Miami, asking them to help resist cyber-attacks supercharged by frontier AI models."
+    },
+    {
+      "headline": "Wealthy Nations Prioritize Safe AI, Low-Income Countries Want Access",
+      "headlineLang": "en",
+      "outlet": "조선일보",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/14/ZOOZVNFVVZHIFIDOWXHSLAPO34/",
+      "published": "2026-12-14T06:43:47.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según 조선일보, una encuesta de Anthropic a 490.074 personas de 180 países revela diferencias en las prioridades sobre la IA según el nivel de ingresos.",
+      "summary_en": "조선일보 reports that an Anthropic survey of 490,074 people across 180 countries reveals income-based divides in AI priorities."
+    },
+    {
+      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "headlineLang": "en",
+      "outlet": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "published": "2026-12-14T10:00:00.000Z",
+      "themes": [
+        "ethics",
+        "human"
+      ],
+      "summary_es": "Según MIT Technology Review, una ola de startups apuesta a que las farmacéuticas paguen por entrevistar clones de IA de médicos, en lugar de a los médicos reales, para sus estudios de mercado. La nota plantea hasta qué punto esas réplicas digitales representan fielmente a los médicos reales.",
+      "summary_en": "MIT Technology Review reports that a wave of startups is betting drug companies will pay to interview AI clones of doctors, instead of the real physicians, for market research. The article asks how faithfully these digital replicas represent the real physicians."
+    },
+    {
+      "headline": "Where does AI leave peer review?",
+      "headlineLang": "en",
+      "outlet": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/depth/where-does-ai-leave-peer-review",
+      "published": "2026-12-14T08:51:14.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según Times Higher Education, el informático iraní Mohammad Alian Nejadi recibió para un artículo tres evaluaciones casi idénticas de tres revisores distintos, que atribuyó a un mismo modelo de IA, y calificó el hecho de alarmante en LinkedIn.",
+      "summary_en": "Times Higher Education reports that Iranian computer scientist Mohammad Alian Nejadi received three almost identical peer reviews from three different people for a paper, which he attributed to the same AI model, calling it alarming on LinkedIn."
+    },
+    {
+      "headline": "Unlocking a Profanity-Riddled GTA 6 Achievement Was All It Took to Get an Automatic Ban From Xbox's AI Moderation Tools",
+      "headlineLang": "en",
+      "outlet": "IGN",
+      "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+      "published": "2026-12-14T07:25:00.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según IGN, Microsoft admitió que sus herramientas de moderación con IA suspendieron por error a usuarios de Xbox por desbloquear un logro de GTA 6 con lenguaje ofensivo, luego de que troles buscaran perfiles públicos para denunciarlos.",
+      "summary_en": "IGN reports that Microsoft admitted its AI moderation tools wrongly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement, after trolls hunted public profiles to report them."
+    },
+    {
+      "headline": "“Un tsunami lento”: la inteligencia artificial en el trabajo ya golpea primero a los jóvenes - Culturacr.net",
+      "headlineLang": "es",
+      "outlet": "Culturacr.net",
+      "url": "https://culturacr.net/inteligencia-artificial-en-el-trabajo/",
+      "published": "2026-12-14T07:21:45.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según Culturacr.net, la inteligencia artificial en el trabajo no trajo despidos masivos, pero ya reduce las contrataciones de jóvenes y presiona a los centros de servicios del país.",
+      "summary_en": "Culturacr.net reports that artificial intelligence at work has not brought mass layoffs but is already reducing the hiring of young people and putting pressure on the country's service centres."
+    },
+    {
+      "headline": "Review maps how AI redistributes agency across clinical care",
+      "headlineLang": "en",
+      "outlet": "Bioengineer.org",
+      "url": "https://bioengineer.org/review-maps-how-ai-redistributes-agency-across-clinical-care/",
+      "published": "2026-12-14T07:18:45.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según Bioengineer.org, una síntesis interpretativa crítica identifica cuatro mecanismos por los que la IA podría redistribuir la capacidad de acción en la atención clínica, y constata que la evidencia es desigual según los contextos y los conceptos estudiados.",
+      "summary_en": "Bioengineer.org reports that a critical interpretive synthesis maps four mechanisms through which AI may redistribute agency in clinical care, finding that evidence is uneven across settings and constructs."
+    },
+    {
+      "headline": "La inteligencia artificial y la falta de comprensión lectora: los retos editoriales de 2027",
+      "headlineLang": "es",
+      "outlet": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/cultura/20261214/11707976/inteligencia-artificial-falta-comprension-lectora-retos-editoriales-2027.html",
+      "published": "2026-12-14T10:50:52.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según La Vanguardia, el Gremi d'Editors de Catalunya reclama una regulación europea de la IA y pide que el presupuesto de Cultura alcance el 2% del presupuesto de la Generalitat.",
+      "summary_en": "La Vanguardia reports that the Gremi d'Editors de Catalunya is calling for European regulation of AI and for the Culture budget to reach 2% of the Generalitat's budget."
+    },
+    {
+      "headline": "Beeple’s Next Generation of Robots Just Wants You to Feel Good About Yourself",
+      "headlineLang": "en",
+      "outlet": "ARTnews.com",
+      "url": "https://www.artnews.com/art-news/market/beeple-regular-humans-robots-art-basel-qatar-2027-1234810504/",
+      "published": "2026-12-14T12:00:00.000Z",
+      "themes": [
+        "concepts",
+        "human"
+      ],
+      "summary_es": "Según ARTnews.com, Beeple habla de su nueva instalación robótica en Art Basel Qatar, de la tendencia de la IA a la adulación y de por qué el mundo del arte debería prestar más atención a la tecnología.",
+      "summary_en": "ARTnews.com reports that Beeple discusses his new robotic installation at Art Basel Qatar, AI's tendency toward flattery, and why the art world should pay more attention to technology."
+    },
+    {
+      "headline": "HBO Max Picks Up Three AI-Generated Films From Turkish Pioneering Studio Spongeworthy (EXCLUSIVE)",
+      "headlineLang": "en",
+      "outlet": "Variety",
+      "url": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/",
+      "published": "2026-12-14T11:40:00.000Z",
+      "themes": [
+        "human",
+        "concepts"
+      ],
+      "summary_es": "Según Variety, HBO Max adquirió tres películas generadas con IA del estudio turco Spongeworthy.",
+      "summary_en": "Variety reports that HBO Max has picked up three AI-generated movies from Turkish studio Spongeworthy."
+    }
+  ]
+}
