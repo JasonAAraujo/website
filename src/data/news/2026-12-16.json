@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "headline": "Izquierda latinoamericana propone crear una agencia regional de IA y un impuesto a las grandes tecnológicas",
+      "headlineLang": "es",
+      "outlet": "la diaria",
+      "url": "https://ladiaria.com.uy/futuro/articulo/2026/12/izquierda-latinoamericana-propone-crear-una-agencia-regional-de-ia-y-un-impuesto-a-las-grandes-tecnologicas/",
+      "published": "2026-12-16T03:35:46.000Z",
+      "themes": [
+        "diversity",
+        "ethics"
+      ],
+      "summary_es": "Según la diaria, el Grupo de Puebla, un foro que reúne a presidentes y líderes progresistas de la región, presentó un documento con diez propuestas para regular el desarrollo de la IA y limitar el poder de las grandes tecnológicas.",
+      "summary_en": "la diaria reports that the Grupo de Puebla, a forum of progressive presidents and leaders from the region, presented a document with ten proposals to regulate AI development and limit the power of big tech companies."
+    },
+    {
+      "headline": "Empresas de América Latina casi triplican la adopción de IA en cinco años, según la CEPAL",
+      "headlineLang": "es",
+      "outlet": "Tour Innovación",
+      "url": "https://www.tourinnovacion.cl/transformacion-digital/empresas-de-america-latina-casi-triplican-la-adopcion-de-ia-en-cinco-anos-segun-la-cepal/",
+      "published": "2026-12-16T09:58:35.000Z",
+      "themes": [
+        "diversity"
+      ],
+      "summary_es": "Según Tour Innovación, datos de la CEPAL indican que la adopción de IA en empresas de América Latina pasó de 3,36% en 2020 a 9,06% en 2025.",
+      "summary_en": "Tour Innovación reports that, according to ECLAC (CEPAL), AI adoption among Latin American companies rose from 3.36% in 2020 to 9.06% in 2025."
+    },
+    {
+      "headline": "La inteligencia artificial arrasó la matemática, ¿y ahora?",
+      "headlineLang": "es",
+      "outlet": "la diaria",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/la-inteligencia-artificial-arraso-la-matematica-y-ahora/",
+      "published": "2026-12-16T03:06:04.000Z",
+      "themes": [
+        "human"
+      ],
+      "summary_es": "Según la diaria, desde mayo los modelos de inteligencia artificial produjeron una avalancha histórica de resultados que supera ampliamente la capacidad matemática humana.",
+      "summary_en": "la diaria reports that since May, artificial intelligence models have produced a historic avalanche of results far exceeding human mathematical ability."
+    },
+    {
+      "headline": "La UE criminaliza la creación con IA de imágenes de agresiones a menores",
+      "headlineLang": "es",
+      "outlet": "France 24",
+      "url": "https://www.france24.com/es/minuto-a-minuto/20261216-la-ue-criminaliza-la-creaci%C3%B3n-con-ia-de-im%C3%A1genes-de-agresiones-a-menores",
+      "published": "2026-12-16T10:49:33.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según France 24, los diseñadores de sistemas de IA que crean imágenes de agresiones sexuales a menores se expondrán a penas de cárcel en virtud de un nuevo reglamento aprobado por el Parlamento.",
+      "summary_en": "France 24 reports that designers of AI systems that create images of sexual abuse of minors will face prison sentences under a new regulation approved by Parliament."
+    },
+    {
+      "headline": "South Korea Police Set AI Ethics Code, Keep Final Decisions Human",
+      "headlineLang": "en",
+      "outlet": "파이낸셜뉴스",
+      "url": "https://en.fnnews.com/news/202612152211261802",
+      "published": "2026-12-16T03:00:00.000Z",
+      "themes": [
+        "ethics"
+      ],
+      "summary_es": "Según 파이낸셜뉴스, en una nota sobre la Agencia Nacional de Policía, con sede en Seúl, un código establece que, aun cuando la policía use IA para analizar información sobre sospechosos, los agentes deben tomar la decisión final.",
+      "summary_en": "파이낸셜뉴스 reports, in a piece on the National Police Agency in Seoul, that under a code, even when police use AI to analyze information about suspects, officers must make the final decision."
+    },
+    {
+      "headline": "AIMICI, Production Guild UK, Bafta partner on responsible AI framework for film and TV",
+      "headlineLang": "en",
+      "outlet": "C21media",
+      "url": "https://www.c21media.net/news/aimici-production-guild-uk-bafta-partner-on-responsible-ai-framework-for-film-and-tv/",
+      "published": "2026-12-16T10:06:25.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según C21media, la organización británica AIMICI se asoció con Production Guild UK y Bafta para crear el primer marco de garantía de IA responsable y de divulgación de su uso impulsado por la industria del cine y la televisión en el país.",
+      "summary_en": "C21media reports that UK-based AIMICI is partnering with Production Guild UK and Bafta to build the country's first industry-led responsible AI assurance framework and disclosure approach for film and television."
+    },
+    {
+      "headline": "[Big read] ‘China’s Hollywood’ reinvents itself as AI takes over production",
+      "headlineLang": "en",
+      "outlet": "ThinkChina",
+      "url": "https://www.thinkchina.sg/society/big-read-chinas-hollywood-reinvents-itself-ai-takes-over-production",
+      "published": "2026-12-16T09:35:57.000Z",
+      "themes": [
+        "human",
+        "ethics"
+      ],
+      "summary_es": "Según ThinkChina, el llamado Hollywood de China se reconvierte en atracción turística inmersiva mientras los estudios están casi vacíos y los microdramas hechos con IA desplazan a los equipos de rodaje con actores.",
+      "summary_en": "ThinkChina reports that the so-called China's Hollywood is reinventing itself as an immersive tourist attraction as film studios stand nearly empty and AI microdramas displace live-action crews."
+    },
+    {
+      "headline": "Russian Recruitment Network Used AI Chatbots, Coding Agents & Spyware To Lure Young Africans Into Ukraine War:",
+      "headlineLang": "en",
+      "outlet": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/tech/russian-recruitment-network-used-ai-chatbots-coding-agents-spyware-to-lure-young-africans-into-ukraine-war-anthropic-openai-meta",
+      "published": "2026-12-16T03:52:44.000Z",
+      "themes": [
+        "ethics",
+        "diversity"
+      ],
+      "summary_es": "Según Free Press Journal, Anthropic, OpenAI y Meta expusieron una campaña basada en IA que presuntamente atrajo a hombres jóvenes de África y América Latina a combatir por Rusia en Ucrania mediante falsas ofertas de empleo, chatbots y software espía.",
+      "summary_en": "Free Press Journal reports that Anthropic, OpenAI and Meta exposed an AI-driven campaign that allegedly lured young men from Africa and Latin America to fight for Russia in Ukraine through fake job offers, chatbots and spyware."
+    },
+    {
+      "headline": "Congress Restructures Leadership of the US Copyright Office, With Significant Implications for Copyright and AI Policy",
+      "headlineLang": "en",
+      "outlet": "Latham & Watkins LLP",
+      "url": "https://www.lw.com/en/insights/congress-restructures-leadership-of-the-us-copyright-office",
+      "published": "2026-12-16T00:11:54.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según Latham & Watkins LLP, una ley recién aprobada convierte al titular del Registro de Derechos de Autor en un cargo designado por el presidente, lo que tendrá implicancias significativas para la regulación del derecho de autor, en particular en relación con la IA.",
+      "summary_en": "Latham & Watkins LLP reports that newly enacted legislation makes the Register of Copyright a presidential appointee, with significant implications for copyright regulation and policy, particularly as they relate to AI."
+    },
+    {
+      "headline": "COPYRIGHT NEWS: Snowflake is latest AI developer to be sued over pirated books (Dec 15, 2026)",
+      "headlineLang": "en",
+      "outlet": "VitalLaw.com",
+      "url": "https://www.vitallaw.com/news/copyright-news-snowflake-is-latest-ai-developer-to-be-sued-over-pirated-books/ipm0141913557953b425aae3cd749a078da61",
+      "published": "2026-12-16T04:20:57.000Z",
+      "themes": [
+        "ethics",
+        "concepts"
+      ],
+      "summary_es": "Según VitalLaw.com, la empresa responsable de la familia de modelos de lenguaje Arctic habría utilizado el contenido de una biblioteca pirata en línea para desarrollar sus productos de IA.",
+      "summary_en": "VitalLaw.com reports that the company behind the Arctic family of large language models allegedly used the contents of an online pirate library in developing its AI products."
+    },
+    {
+      "headline": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "headlineLang": "en",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "published": "2026-12-16T04:24:00.000Z",
+      "themes": [
+        "human",
+        "ethics"
+      ],
+      "summary_es": "Según The Guardian, el primer ministro australiano usó en un video, luego eliminado, una versión de Sweet Disposition, cuya grabación original musicaliza la campaña contra la IA No AI's to Take.",
+      "summary_en": "The Guardian reports that the Australian prime minister used, in a since-deleted video, a cover of Sweet Disposition, whose original version soundtracks the anti-AI campaign No AI's to Take."
+    }
+  ]
+}
