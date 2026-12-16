@@ -6,3 +6,6 @@ news-review.md
 
 # Temporary files Python creates when running the drawing programs
 __pycache__/
+
+# Fonts downloaded by the logo program (scripts/brand/make-logo.py)
+scripts/brand/.fonts/

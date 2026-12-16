@@ -1,7 +1,6 @@
 ---
-import { Image } from 'astro:assets';
 import LangSwitch from './LangSwitch.astro';
-import logo from '../assets/brand/logo-iea.png';
+import logo from '../assets/brand/idea-mark.svg';  // made by scripts/brand/make-logo.py
 import { ui, routes, type Lang, type RouteKey } from '../i18n/ui';
 import { url } from '../lib/url';
 import { visible } from '../config/visible';
@@ -17,8 +16,8 @@ const menu = (['research', 'journal', 'events', 'news', 'about'] as const)
     <div class="header-top">
     <div class="brand">
       <a class="brand-name brand-with-logo" href={url(routes.home[lang])}>
-        <Image src={logo} alt="" height={48} densities={[1, 2]} class="brand-logo" loading="eager" />
-        <span>{t.siteName}</span>
+        <img src={logo.src} alt="IdEA" width={logo.width} height={logo.height} class="brand-logo" />
+        <span class="brand-full">{t.fullNameLines[0]}<br />{t.fullNameLines[1]}</span>
       </a>
       <span class="brand-cities">{t.cities}</span>
     </div>

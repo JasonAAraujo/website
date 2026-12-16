@@ -63,6 +63,7 @@ not just a product.
 | Colours, fonts, spacing | `src/styles/global.css` |
 | Show/hide whole sections | `src/config/visible.ts` |
 | Photos / logo / icons | `src/assets/{photos,people,brand,icons}/` |
+| The logo (stacked IdEA, ink blue `#1C2B4A`) and favicons | `src/assets/brand/idea-*.svg`, `public/favicon*`; made by `scripts/brand/make-logo.py` then `favicons.mjs` (old round seal kept, still used by the podcast cover) |
 | Drawings (SVG) under page titles | `src/assets/illustrations/` (axes: `.../sections/<key>.svg`) |
 | The programs that make the drawings | `scripts/illustrations/*.py` (see "Drawings" below) |
 | Preview card when a page is shared | `public/og/iea-{es,en}.png`, made by `scripts/share/preview-images.mjs`; tags in `src/layouts/Base.astro` |

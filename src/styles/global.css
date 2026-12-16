@@ -18,6 +18,7 @@
   --color-rule:       #E4E4E0;   /* thin dividing lines */
   --color-panel:      #F4F4F0;   /* pale grey panels */
   --color-link-hover: #555555;   /* links when the mouse is over them */
+  --color-brand:      #1C2B4A;   /* the logo's ink blue */
 
   /* Fonts */
   --font-display: 'Inter Tight', Inter, system-ui, sans-serif; /* headings */
@@ -407,8 +408,15 @@ em .idea-d, i .idea-d, cite .idea-d { font-style: normal; }
    --------------------------------------------------------------------- */
 .brand { align-items: center; }
 .brand-with-logo { display: inline-flex; align-items: center; gap: 12px; }
-.brand-logo { display: block; height: 48px; width: auto; }
-.footer-logo { display: block; width: 130px; height: auto; margin-bottom: 8px; }
+.brand-logo { display: block; height: 52px; width: auto; }
+/* The full name in two lines beside the logo, in the logo's ink blue. */
+.brand-full { font-size: 14px; line-height: 1.25; letter-spacing: -0.005em; color: var(--color-brand); }
+.footer-logo { display: block; height: 72px; width: auto; margin-bottom: 8px; }
+@media (max-width: 700px) {
+  .brand-logo { height: 44px; }
+  .brand-with-logo { gap: 10px; }
+  .brand-full { font-size: 12px; }
+}
 
 /* ---------------------------------------------------------------------
    12. Wide photo under a page title (set with "photo:" in a page file)

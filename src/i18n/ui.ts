@@ -30,6 +30,7 @@ export const ui = {
   es: {
     siteName: 'IEA Montevideo',
     fullName: 'Instituto de Estudios Avanzados de Montevideo',
+    fullNameLines: ['Instituto de Estudios', 'Avanzados de Montevideo'], // beside the logo in the header
     cities: 'Montevideo · Los Ángeles',
     announcement: 'Programa de investigación 2027-2028:',
     announcementLink: 'Inteligencia artificial y cultura',
@@ -95,6 +96,7 @@ export const ui = {
   en: {
     siteName: 'IEA Montevideo',
     fullName: 'Institute for Advanced Studies of Montevideo',
+    fullNameLines: ['Institute for Advanced', 'Studies of Montevideo'],
     cities: 'Montevideo · Los Angeles',
     announcement: '2027-2028 research program:',
     announcementLink: 'Artificial Intelligence and Culture',
