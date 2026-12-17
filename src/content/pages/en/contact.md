@@ -5,7 +5,7 @@ title: Contact
 description: How to get in touch with the Institute for Advanced Studies of Montevideo.
 ---
 
-Email: [info@ieamontevideo.org](mailto:info@ieamontevideo.org)
+Email: [info@ideamontevideo.org](mailto:info@ideamontevideo.org)
 
 X: [@ieamontevideo](https://x.com/ieamontevideo)
 

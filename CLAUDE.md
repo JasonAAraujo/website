@@ -6,7 +6,7 @@ repository. Keep it up to date when something important changes.
 ## The project
 
 Website of the **Instituto de Estudios Avanzados de Montevideo (IdEA)**,
-live at **https://ieamontevideo.org**. Bilingual: Spanish (default, `/`) and
+live at **https://ideamontevideo.org** (the old address ieamontevideo.org forwards to it). Bilingual: Spanish (default, `/`) and
 English (`/en/`). Built with **Astro** (static), published by **GitHub Pages**
 through GitHub Actions. Domain and email forwarding are at **Porkbun**.
 
@@ -163,7 +163,9 @@ Open / next:
 
 - Node 22; `npm ci`; `npm run build`; preview with `npx astro preview`.
 - Commit author "Claude", with the session attribution lines.
-- The site base is `/` (custom domain). `site` is `https://ieamontevideo.org`.
+- The site base is `/` (custom domain). `site` is `https://ideamontevideo.org`. The old domain
+  ieamontevideo.org forwards to it (Porkbun URL forwarding); its email forwarding still works. Keep
+  renewing both domains. X and YouTube are still @ieamontevideo.
 - Screenshots and the preview images use the pre-installed Playwright: load it with `require`
   (`createRequire` in `.mjs` files), as `import` does not find the global install.
 - The session's clone fetches only `main`: after pushing a new branch, add
