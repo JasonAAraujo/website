@@ -12,6 +12,9 @@ ieamontevideo.org. They make email work.
 
 ## Part 1: preparation (any day, nothing visible changes)
 
+**Part 1 never uses Porkbun's "URL Forwarding" page.** Forwarding is for the *old* domain, on switch
+day (step 7). On the new domain it would stop the site from ever appearing there.
+
 ### 1. Check the new domain in Porkbun
 - [ ] Porkbun → **Domain Management**. Make sure **ideamontevideo.org** is there,
       with **auto-renew** on. Turn auto-renew on for **ieamontevideo.org** too.
@@ -69,10 +72,13 @@ security warning. Both clear up within this hour (rarely up to a day).
 Porkbun → **ieamontevideo.org** → **DNS**:
 - [ ] Delete **only** the four **A** records (`185.199.…`) and the **CNAME** `www`.
       **Not** MX, **not** TXT.
-- [ ] Porkbun → **Domain Management** → **ieamontevideo.org** → **URL Forwarding**. Add:
-  - *Hostname* empty → *Forward to* `https://ideamontevideo.org` · type **Permanent (301)**
-    · **Include URI path: on** · wildcard off
-  - *Hostname* `www` → the same.
+- [ ] Porkbun → **Domain Management** → **Details** under **ieamontevideo.org** (the *old* one, check
+      that the form says `.ieamontevideo.org` next to the Hostname box) → **URL Forwarding** → **Add New**:
+  - *Hostname:* leave empty
+  - *Forward Traffic To:* `https://ideamontevideo.org`
+  - *Use wildcard URL forwarding:* leave **ticked** (this also covers www)
+  - **Toggle Advanced Settings**: choose **Permanent (301)** (Porkbun uses "302 / temporary"
+    by default) and switch **on** the option to **include the path** → **Submit**
 
 "Include path" means that ieamontevideo.org/acerca/ lands on ideamontevideo.org/acerca/,
 not just the homepage.
