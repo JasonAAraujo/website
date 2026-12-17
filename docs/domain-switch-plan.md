@@ -31,17 +31,7 @@ This stops anyone else from attaching it to their own site.
 - [ ] Back on GitHub → **Verify**. If it says it cannot find it yet, wait 10 minutes and
       try again.
 
-### 3. Point the new domain at GitHub
-Still in Porkbun, **ideamontevideo.org** → **DNS**:
-- [ ] Delete Porkbun's default records (they point to a "parked" page, usually an
-      **ALIAS** and a **CNAME** with the answer `pixie.porkbun.com`). Keep the TXT you just added.
-- [ ] Add four records of type **A**, *Host* left empty, one *Answer* each:
-      `185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153`
-- [ ] Add one record of type **CNAME**, *Host* = `www`, *Answer* = `jasonaaraujo.github.io`
-
-(Visiting ideamontevideo.org now shows a GitHub error page. That is expected until Part 2.)
-
-### 4. Email for the new domain
+### 3. Email for the new domain
 - [ ] Porkbun → **Domain Management** → the envelope icon on **ieamontevideo.org**: note
       where info@, jason@ and giucci@ are forwarded.
 - [ ] The envelope icon on **ideamontevideo.org** → add the same three forwards.
@@ -57,6 +47,23 @@ Tell Claude when Part 1 is done.
 
 For a short while, the old address shows an error page and the new one may show a
 security warning. Both clear up within this hour (rarely up to a day).
+
+### 4. Point the new domain at GitHub
+Until now ideamontevideo.org forwards visitors to the current site (Porkbun records with the answer
+`uixie.porkbun.com`). Today it starts showing the site itself.
+- [ ] Porkbun → **Details** under **ideamontevideo.org** → **URL Forwarding**: delete the forward
+      listed there (trash bin). Then open **DNS**: the records with the answer `uixie.porkbun.com`
+      (an **ALIAS** and a **CNAME** `*`) and the two **TXT** `_acme-challenge` should be gone; delete
+      any that remain. Keep the TXT `_github-pages-challenge-…` and anything for email (MX, TXT with `spf`).
+- [ ] **+ Add record**, five times (*Host* left empty means the bare name):
+
+| Type | Host | Answer |
+|---|---|---|
+| A | *(empty)* | `185.199.108.153` |
+| A | *(empty)* | `185.199.109.153` |
+| A | *(empty)* | `185.199.110.153` |
+| A | *(empty)* | `185.199.111.153` |
+| CNAME | `www` | `jasonaaraujo.github.io` |
 
 ### 5. Tell the site its new address
 - [ ] GitHub → **JasonAAraujo/website** → **Settings** → **Pages** → **Custom domain**:
@@ -95,9 +102,9 @@ not just the homepage.
 - [ ] An email to **info@ieamontevideo.org** (the old one) still arrives
 - [ ] An email to **info@ideamontevideo.org** arrives
 
-If an **old** address shows a security warning, Porkbun's forwarding does not cover
-"https" there. Tell Claude: the fallback is a tiny second GitHub site whose only job
-is to forward.
+Porkbun's forwarding comes with its own padlock (the `_acme-challenge` records it creates are
+its proof of ownership for that). If an old address still shows a security warning an hour
+later, tell Claude.
 
 ---
 
