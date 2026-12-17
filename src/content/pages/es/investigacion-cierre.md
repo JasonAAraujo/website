@@ -8,7 +8,7 @@ description: Texto que se muestra al final de la página del programa, después 
 
 Los problemas del programa requieren un diálogo sostenido entre disciplinas. Las humanidades y las ciencias sociales aportan métodos para estudiar la formación histórica de los conceptos y sus usos en contextos específicos. El conocimiento de los sistemas computacionales permitirá precisar sus capacidades efectivas y evaluar las interpretaciones que circulan sobre ellas.
 
-El trabajo compartido se organizará en torno a preguntas que puedan ser examinadas desde perspectivas diferentes. El IEAM promoverá la discusión de los conceptos empleados y la confrontación de los resultados de investigación. El análisis atenderá a las capacidades de estas tecnologías y a sus consecuencias culturales, sin adoptar de antemano una valoración general de su desarrollo.
+El trabajo compartido se organizará en torno a preguntas que puedan ser examinadas desde perspectivas diferentes. El IdEA promoverá la discusión de los conceptos empleados y la confrontación de los resultados de investigación. El análisis atenderá a las capacidades de estas tecnologías y a sus consecuencias culturales, sin adoptar de antemano una valoración general de su desarrollo.
 
 El Instituto procurará organizar seminarios de investigación y encuentros abiertos al intercambio académico. También impulsará publicaciones que permitan dar a conocer los resultados, en función de los recursos obtenidos. Desde Montevideo, buscará fortalecer los vínculos internacionales con especial atención a las perspectivas latinoamericanas.
 

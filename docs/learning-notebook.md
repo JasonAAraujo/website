@@ -1,6 +1,6 @@
 # Learning notebook
 
-A record of what we learn while building the IEA Montevideo website.
+A record of what we learn while building the IdEA website.
 Reread it any time. New terms are collected in the glossary at the end.
 
 ---

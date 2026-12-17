@@ -1,5 +1,5 @@
 /* =====================================================================
-   IEA Montevideo — site styles
+   IdEA — site styles
    This one file controls how EVERY page looks.
    Change a value here and it changes everywhere.
    ===================================================================== */
@@ -299,7 +299,7 @@ em .idea-d, i .idea-d, cite .idea-d { font-style: normal; }
 .lang-current { color: var(--color-ink); font-weight: 600; }
 
 /* Language switch: at the end of the menu on computers,
-   across from "IEA Montevideo" on phones. */
+   across from the site name on phones. */
 .header-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .lang-on-phone { display: none; }
 @media (max-width: 700px) {
