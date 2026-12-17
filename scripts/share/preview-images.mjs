@@ -26,7 +26,7 @@ p{font-size:24px;line-height:1.3;color:#6b6b66;margin-top:20px}
 .art{width:560px;height:630px;background:#F4F4F0;overflow:hidden} .art svg{width:100%;height:100%;display:block}
 </style></head><body>
 <div class="text"><div class="brand"><img src="data:image/svg+xml;base64,${logo}"></div>
-<h1>${title}</h1><p>${sub}</p><div class="foot">${name}<br>ieamontevideo.org · ${place}</div></div>
+<h1>${title}</h1><p>${sub}</p><div class="foot">${name}<br>ideamontevideo.org · ${place}</div></div>
 <div class="art">${svg}</div></body></html>`;
 };
 const browser = await chromium.launch();

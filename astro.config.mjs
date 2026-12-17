@@ -16,7 +16,7 @@ const redirects = {
 };
 
 export default defineConfig({
-  site: 'https://ieamontevideo.org',
+  site: 'https://ideamontevideo.org',
   // Pages of the earlier program axes (until December 2026) forward to the closest new page,
   // so old links keep working.
   redirects,

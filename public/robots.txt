@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ieamontevideo.org/sitemap-index.xml
+Sitemap: https://ideamontevideo.org/sitemap-index.xml

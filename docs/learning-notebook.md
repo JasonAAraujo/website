@@ -247,11 +247,22 @@ passed on to personal inboxes. To add an address: Porkbun → Domain
 Management → the envelope icon on ieamontevideo.org → add a forward.
 After any change, test by sending a message from another account.
 
+### The second address (ideamontevideo.org)
+
+With the rename to I*d*EA, the site moved to **ideamontevideo.org**. A website can
+only live at one address on GitHub, so the old one became a **forward**: Porkbun
+answers visits to ieamontevideo.org with "this page has moved permanently"
+(a *301 redirect*) and sends the visitor to the same page on the new address.
+Old links, bookmarks and search results keep working, and search engines learn
+the new address. Email forwarding works per domain, so both info@ addresses
+reach the same inbox. **Keep renewing both domains**: if the old one lapsed,
+someone else could buy it and catch every old link.
+
 **Our accounts, for the record:**
 
 | | Address |
 |---|---|
-| Website | https://ieamontevideo.org |
+| Website | https://ideamontevideo.org (the old ieamontevideo.org forwards to it) |
 | Domain and email forwarding | Porkbun |
 | Code and publishing | github.com/JasonAAraujo/website |
 | LinkedIn | linkedin.com/company/instituto-de-estudios-avanzados-de-montevideo |
