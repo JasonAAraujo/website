@@ -5,7 +5,7 @@ repository. Keep it up to date when something important changes.
 
 ## The project
 
-Website of the **Instituto de Estudios Avanzados de Montevideo (IEA Montevideo)**,
+Website of the **Instituto de Estudios Avanzados de Montevideo (IdEA)**,
 live at **https://ieamontevideo.org**. Bilingual: Spanish (default, `/`) and
 English (`/en/`). Built with **Astro** (static), published by **GitHub Pages**
 through GitHub Actions. Domain and email forwarding are at **Porkbun**.

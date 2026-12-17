@@ -20,7 +20,7 @@ export function loadThemes(root: string): Theme[] {
 
 export function selectionSystemPrompt(themes: Theme[], maxSelected: number): string {
   const themeList = themes.map((t, i) => `${i + 1}. ${t.key}: "${t.title}"\n${t.text}`).join('\n\n');
-  return `You are the news editor for the Instituto de Estudios Avanzados de Montevideo (IEA Montevideo).
+  return `You are the news editor for the Instituto de Estudios Avanzados de Montevideo (IdEA).
 Its 2027-2028 research program, "Inteligencia artificial y cultura", studies the cultural assumptions behind artificial intelligence and the transformations its adoption brings about in social life.
 
 Each day you receive candidate news items. Each has an id, a headline, an outlet, a date, a language and "source_text": text published by the outlet itself (its feed description and/or its page description). Select the items that a reader following this program would want to know about, and summarize each in Spanish and in English.

@@ -28,7 +28,7 @@ export const researchBase = { es: '/investigacion/', en: '/en/research/' } as co
 
 export const ui = {
   es: {
-    siteName: 'IEA Montevideo',
+    siteName: 'IdEA',
     fullName: 'Instituto de Estudios Avanzados de Montevideo',
     fullNameLines: ['Instituto de Estudios', 'Avanzados de Montevideo'], // beside the logo in the header
     cities: 'Montevideo · Los Ángeles',
@@ -94,7 +94,7 @@ export const ui = {
     pending: 'Pendiente',
   },
   en: {
-    siteName: 'IEA Montevideo',
+    siteName: 'IdEA',
     fullName: 'Institute for Advanced Studies of Montevideo',
     fullNameLines: ['Institute for Advanced', 'Studies of Montevideo'],
     cities: 'Montevideo · Los Angeles',
