@@ -140,6 +140,8 @@ December 2026 (proposals #34-#58):
   program as the *pregunta central* (`central: true` in its file; `ProgramSections.astro` shows it
   first and larger, the other four below as "Ejes del programa", still numbered 1-4). The header no
   longer shows "Montevideo · Los Ángeles"; the footer still does.
+- The top bar names the central question and links to its page; the program's closing heading is
+  "Lo que está en juego" / "What Is at Stake" (was "Consideraciones finales", too report-like for the owner).
 
 Hidden until content exists (`src/config/visible.ts`): homepage "destacado"
 row, journal cards on the homepage, newsletter band. Revista IdEA and Apoyar
