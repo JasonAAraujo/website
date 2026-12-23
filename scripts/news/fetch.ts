@@ -6,7 +6,7 @@
 import { XMLParser } from 'fast-xml-parser';
 import type { Lang } from './types';
 
-const USER_AGENT = 'IEA-Montevideo-news-robot/1.0 (+https://ieamontevideo.org)';
+const USER_AGENT = 'IdEA-news-robot/1.0 (+https://ideamontevideo.org)';
 const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_', textNodeName: '#text' });
 
 export interface RawItem {

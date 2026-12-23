@@ -5,7 +5,7 @@ title: Contacto
 description: Cómo comunicarse con el Instituto de Estudios Avanzados de Montevideo.
 ---
 
-Correo electrónico: [info@ieamontevideo.org](mailto:info@ieamontevideo.org)
+Correo electrónico: [info@ideamontevideo.org](mailto:info@ideamontevideo.org)
 
 X: [@ieamontevideo](https://x.com/ieamontevideo)
 

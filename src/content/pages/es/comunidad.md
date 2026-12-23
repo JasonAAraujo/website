@@ -15,7 +15,7 @@ description: La dirección y el Consejo Científico del Instituto de Estudios Av
 
 Guillermo es director del Instituto de Estudios Avanzados de Montevideo. Obtuvo su doctorado en la Universidad de Stanford y dictó clases en Estados Unidos, América Latina y Europa. Recientemente publicó *El viaje interior* (Fondo de Cultura Económica, Argentina). En 2023 fue investigador residente sénior en el Instituto de Estudios Avanzados del Litoral (Santa Fe, Argentina). Su investigación actual se centra en lo que nos hace humanos.
 
-Contacto: [giucci@ieamontevideo.org](mailto:giucci@ieamontevideo.org)
+Contacto: [giucci@ideamontevideo.org](mailto:giucci@ideamontevideo.org)
 
 ### Jason Araújo
 
@@ -25,7 +25,7 @@ Contacto: [giucci@ieamontevideo.org](mailto:giucci@ieamontevideo.org)
 
 Jason es director internacional del Instituto de Estudios Avanzados de Montevideo. Se doctoró en Literatura Comparada en la UCLA y se desempeña como subdirector del Undergraduate Research Center–Humanities, Arts, and Social Sciences de la UCLA. Trabaja en campos como la literatura mundial, los estudios de traducción, las humanidades de la salud, la pedagogía y la inteligencia artificial.
 
-Contacto: [jason@ieamontevideo.org](mailto:jason@ieamontevideo.org)
+Contacto: [jason@ideamontevideo.org](mailto:jason@ideamontevideo.org)
 
 ## Consejo Científico
 
