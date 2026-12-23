@@ -1,6 +1,7 @@
 ---
 key: human
 order: 5
+central: true
 title: "¿Qué significa ser humano en la era de la inteligencia artificial?"
 summary: "Durante siglos, la figura del «animal racional» condensó la idea de que la razón distinguía al ser humano."
 ---

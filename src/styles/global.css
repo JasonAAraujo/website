@@ -99,7 +99,6 @@ em .idea-d, i .idea-d, cite .idea-d { font-style: normal; }
   letter-spacing: -0.01em;
   text-decoration: none;
 }
-.brand-cities { font-size: 14px; color: var(--color-muted); }
 .main-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-size: 15px; }
 .main-nav a { text-decoration: none; }
 
@@ -252,6 +251,12 @@ em .idea-d, i .idea-d, cite .idea-d { font-style: normal; }
 @media (max-width: 700px) { .podcast-cover { justify-self: start; max-width: 240px; } }
 
 /* The five program sections, each under a black line. */
+/* The program's central question, above the four axes. */
+.program-sections { display: flex; flex-direction: column; gap: 20px; }
+.section-lead { display: flex; flex-direction: column; gap: 10px; padding: 24px 0 28px; border-top: 2px solid var(--color-ink); text-decoration: none; }
+.section-lead-title { font-family: var(--font-display); font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+.section-lead-summary { color: #4A4A46; font-size: 17px; max-width: 60ch; }
+.section-lead:hover .section-lead-title { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .section-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0 32px; }
 .section-list li { padding: 22px 0; border-top: 1px solid var(--color-ink); }
 .section-list a { display: flex; flex-direction: column; gap: 6px; text-decoration: none; }

@@ -1,20 +1,34 @@
 ---
-// The list of the program's five sections, each linking to its page.
+// The program: its central question first and larger, then the four axes, each linking to its page.
 import { getCollection } from 'astro:content';
-import { researchBase, type Lang } from '../i18n/ui';
+import { ui, researchBase, type Lang } from '../i18n/ui';
 import { url } from '../lib/url';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; labels?: boolean }
+const { lang, labels = true } = Astro.props;
+const t = ui[lang];
 const sections = (await getCollection('program', (e) => e.id.startsWith(lang + '/')))
   .sort((a, b) => a.data.order - b.data.order);
+const central = sections.find((s) => s.data.central);
+const axes = sections.filter((s) => !s.data.central);
+const href = (s: (typeof sections)[number]) => url(researchBase[lang] + s.id.split('/')[1] + '/');
 ---
-<ul class="section-list">
-  {sections.map((s) => (
-    <li>
-      <a href={url(researchBase[lang] + s.id.split('/')[1] + '/')}>
-        <span class="section-list-title">{s.data.title}</span>
-        <span class="section-list-summary">{s.data.summary}</span>
-      </a>
-    </li>
-  ))}
-</ul>
+<div class="program-sections">
+  {central && (
+    <a class="section-lead" href={href(central)}>
+      <span class="section-label">{t.centralLabel}</span>
+      <span class="section-lead-title">{central.data.title}</span>
+      <span class="section-lead-summary">{central.data.summary}</span>
+    </a>
+  )}
+  {labels && <p class="section-label">{t.sectionsTitle}</p>}
+  <ul class="section-list">
+    {axes.map((s) => (
+      <li>
+        <a href={href(s)}>
+          <span class="section-list-title">{s.data.title}</span>
+          <span class="section-list-summary">{s.data.summary}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>

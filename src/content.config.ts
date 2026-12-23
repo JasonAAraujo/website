@@ -18,7 +18,7 @@ const pages = defineCollection({
   }),
 });
 
-// The five sections of the 2027-2028 research program.
+// The 2027-2028 research program: a central question and four axes.
 const program = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/program' }),
   schema: z.object({
@@ -26,6 +26,7 @@ const program = defineCollection({
     order: z.number(),    // position in the list (1 to 5)
     title: z.string(),
     summary: z.string(),  // one line, shown in lists
+    central: z.boolean().optional(), // the program's central question, shown first and larger
   }),
 });
 

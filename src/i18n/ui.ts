@@ -83,6 +83,7 @@ export const ui = {
     newsletterSubject: 'Suscripción a las novedades',
     // Other pages
     sectionLabel: 'eje del programa',
+    centralLabel: 'pregunta central',
     sectionsTitle: 'Ejes del programa',
     backToProgram: '← Programa 2027-2028',
     noEvents: 'Todavía no hay eventos publicados.',
@@ -147,6 +148,7 @@ export const ui = {
     newsletterButton: 'Subscribe by email',
     newsletterSubject: 'Newsletter subscription',
     sectionLabel: 'program section',
+    centralLabel: 'central question',
     sectionsTitle: 'Program sections',
     backToProgram: '← 2027-2028 program',
     noEvents: 'No events have been published yet.',

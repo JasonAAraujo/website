@@ -19,7 +19,6 @@ const menu = (['research', 'journal', 'events', 'news', 'about'] as const)
         <img src={logo.src} alt="IdEA" width={logo.width} height={logo.height} class="brand-logo" />
         <span class="brand-full">{t.fullNameLines[0]}<br />{t.fullNameLines[1]}</span>
       </a>
-      <span class="brand-cities">{t.cities}</span>
     </div>
     <!-- On phones, the language switch sits here, across from the name. -->
     <span class="lang-on-phone"><LangSwitch lang={lang} alternate={alternate} /></span>
