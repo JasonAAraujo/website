@@ -1,6 +1,7 @@
 ---
 key: human
 order: 5
+central: true
 title: "What Does It Mean to Be Human in the Age of Artificial Intelligence?"
 summary: "For centuries, the figure of the “rational animal” condensed the idea that reason set human beings apart."
 ---

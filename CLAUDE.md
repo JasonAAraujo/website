@@ -136,6 +136,10 @@ December 2026 (proposals #34-#58):
 - **Eventos is empty**: the only event (November 2024) was removed at the owner's request (#47);
   do not mention it again. The page shows its "no events yet" message.
 - **Preview card** for shared links (#58).
+- **Central question** (owner's request, Dec 2026): axis 5 "¿Qué significa ser humano…?" leads the
+  program as the *pregunta central* (`central: true` in its file; `ProgramSections.astro` shows it
+  first and larger, the other four below as "Ejes del programa", still numbered 1-4). The header no
+  longer shows "Montevideo · Los Ángeles"; the footer still does.
 
 Hidden until content exists (`src/config/visible.ts`): homepage "destacado"
 row, journal cards on the homepage, newsletter band. Revista IdEA and Apoyar
