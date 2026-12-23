@@ -12,7 +12,7 @@ El trabajo compartido se organizará en torno a preguntas que puedan ser examina
 
 El Instituto procurará organizar seminarios de investigación y encuentros abiertos al intercambio académico. También impulsará publicaciones que permitan dar a conocer los resultados, en función de los recursos obtenidos. Desde Montevideo, buscará fortalecer los vínculos internacionales con especial atención a las perspectivas latinoamericanas.
 
-## Consideraciones finales
+## Lo que está en juego
 
 Comprender la inteligencia artificial exige situarla en la cultura de la que surge y en la que adquiere significado. Su desarrollo responde a decisiones e intereses que orientan sus usos, mientras su incorporación transforma las prácticas de quienes la utilizan. Estudiar estas relaciones en perspectiva histórica permitirá precisar el alcance de los cambios actuales.
 

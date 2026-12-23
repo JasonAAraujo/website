@@ -34,7 +34,7 @@ not just a product.
 - **House style: the "d" of IdEA is italic** (Revista I*d*EA, Diálogos I*d*EA); upright inside italic
   text. On the site it is automatic at build time (`src/lib/idea-italic.mjs`, visible text only; tab
   titles and share details stay plain). Apply it by hand in images and documents.
-- **Spanish is Uruguayan** (Río de la Plata usage, voseo for direct address,
+- **Spanish is Uruguayan, "platense"** (Río de la Plata usage, voseo for direct address,
   e.g. "Recibí", "Suscribite"; job titles lower case in running text).
 - Avoid merge conflicts: add CSS rules next to related rules, not at the end of
   `src/styles/global.css`, and avoid two open proposals touching the same lines.
@@ -140,6 +140,8 @@ December 2026 (proposals #34-#58):
   program as the *pregunta central* (`central: true` in its file; `ProgramSections.astro` shows it
   first and larger, the other four below as "Ejes del programa", still numbered 1-4). The header no
   longer shows "Montevideo · Los Ángeles"; the footer still does.
+- The top bar names the central question and links to its page; the program's closing heading is
+  "Lo que está en juego" / "What Is at Stake" (was "Consideraciones finales", too report-like for the owner).
 
 Hidden until content exists (`src/config/visible.ts`): homepage "destacado"
 row, journal cards on the homepage, newsletter band. Revista IdEA and Apoyar

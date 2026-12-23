@@ -12,7 +12,7 @@ Shared work will be organized around questions that can be examined from differe
 
 The Institute will seek to organize research seminars and meetings open to academic exchange. It will also promote publications to make the results known, depending on the resources obtained. From Montevideo, it will seek to strengthen international ties, with particular attention to Latin American perspectives.
 
-## Concluding Remarks
+## What Is at Stake
 
 Understanding artificial intelligence requires placing it within the culture from which it emerges and in which it acquires meaning. Its development responds to decisions and interests that steer its uses, while its adoption transforms the practices of those who use it. Studying these relations in historical perspective will make it possible to specify the scope of current changes.
 
